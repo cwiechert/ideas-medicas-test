@@ -1,0 +1,1247 @@
+1.1
+
+                Documento de Trabajo
+
+     Análisis Estadístico del
+         Sistema Isapre con
+
+      Perspectiva de Género
+                 Año 2025
+
+           Departamento de Estudios y Desarrollo
+                                   Mayo 2026
+Presentación
+
+En este documento se analizan, desde una perspectiva de género, un conjunto de indicadores
+que reflejan el funcionamiento del sistema privado de salud, y permiten describir la situación
+de hombres y mujeres en aspectos de acceso, utilización, cobertura financiera y precios dentro
+del Sistema Isapre, así como también, detectar las brechas de género existentes en estos
+ámbitos.
+
+El análisis se basa en datos disponibles a diciembre de 2025 en la Superintendencia de Salud y
+
+su propósito principal es dar visibilidad a las diferencias y/o brechas de género que se
+presentan en el Sistema Privado de Salud, que puedan ser atribuibles a inequidades o barreras
+de género, y que, en consecuencia, permitan identificar espacios en los cuales sea posible
+corregir prácticas discriminatorias por parte de las Isapres.
+
+                                                                                                                                             2
+Contenido
+
+Capítulo 1: Acceso al Sistema Isapre………………………………………………………………………......... 4
+Provee un análisis de la composición y evolución de la cartera de personas beneficiarias
+del Sistema Isapre según sexo, identificando brechas de género en diciembre de 2025 y
+su tendencia en los últimos 10 años.
+Capítulo 2: Uso del Sistema de Salud……………………………………………………………………………... 11
+Proporciona información sobre la utilización y gasto de hombres y mujeres en
+prestaciones de salud y subsidios por incapacidad laboral (SIL) durante el año 2025,
+identificando brechas de género e índices de gasto relacionales.
+Capítulo 3: Coberturas y Planes de Salud……………………………………………………………........... 15
+Entrega información sobre las coberturas efectivas obtenidas por hombres y mujeres en
+el año 2025 y de su participación en los diferentes planes de salud contratados.
+Capítulo 4: Precios de los Planes de Salud…………………………………………………………………...... 21
+Describe el sistema tarifario de los planes de salud en Isapres y provee información de
+las cotizaciones realizadas por hombres y mujeres sin cargas y por edad en diciembre de
+2025.
+Principales conclusiones……………………………………………………………………………………………............ 23
+
+                                                                                                                                             3
+Capítulo 1: Acceso al Sistema Isapre
+
+1.1 Distribución de la cartera de personas beneficiarias por sexo según subsistema
+        (Fonasa/público e Isapres/privado)
+
+La conformación del sistema de salud chileno considera una estructura de coberturas y precios
+diferente entre el subsistema público (Fonasa) y el privado (Isapres). En Fonasa, el plan de
+salud es único y se financia con el 7% de la renta imponible, independientemente del número
+de integrantes del grupo familiar. En Isapres, en cambio, existen múltiples planes cuyos
+precios dependen del riesgo sanitario de cada integrante del contrato de salud y pueden
+considerar para su financiamiento una cotización adicional al 7% de la renta imponible (10,1%
+en promedio en diciembre 2025). Estas diferencias determinan que personas con mayores
+riesgos y menores ingresos se concentren en el subsistema público de salud. De ahí que,
+históricamente, el Fonasa reúna la mayor cantidad de población dando cobertura a 5 de cada
+6 habitantes del país.
+
+En diciembre 2025, las personas     Cantidad de Mujeres y                        Índice de Feminidad
+                                    Hombres
+beneficiarias  del  Fonasa                                                       Mide la cantidad de mujeres por
+                                    Total cotizantes y sus cargas beneficiarias  cada 100 hombres
+
+(17.132.611) representaban          8.903.586                                    Fonasa  Isapre
+                                                  8.227.554
+85,2% de la población residente
+
+en Chile, mientras las personas
+
+afiliadas a Isapres (2.517.305)
+
+alcanzaban 12,5%. El porcentaje
+
+restante de la población (2,2%)
+
+incluye al personal de FF.AA. y
+
+otras personas particulares no
+
+afiliadas ni a Fonasa ni a
+
+Isapres 1.                                             1.325.323
+                                            1.191.808
+El índice de feminidad (número
+de mujeres por cada 100             Fonasa  Isapres                              108     90
+hombres) fue de 108 en Fonasa
+de 90 en Isapres.
+
+La brecha de género (distancia en   Participación por Sexo                       Participación por Sexo
+puntos porcentuales (pp.) entre
+las tasas de participación          Porcentaje sobre el total beneficiarios/as   Porcentaje sobre el total beneficiarios/as
+femenina y masculina) fue de
++3,9 pp. en Fonasa y de -5,3 pp.                         Brecha de Género                        Brecha de Género
+en Isapres. Cuanto más cercana                                  +3,9 pp                                  -5,3 pp
+a cero es esta cifra, más cerca se
+está de la igualdad. Valores        52,0%           48,0% 47,3%                                                   52,7%
+negativos de la brecha indican
+que la participación de las                 Fonasa                                       Isapres
+mujeres es menor a la de los
+hombres.                            Fuentes: (1) Fonasa. Datos Abiertos en Web. (2) Superintendencia
+                                    de Salud. Archivo Maestro de Beneficiarios/as de diciembre 2025.
+
+1 Cifras calculadas sobre 20.097.562 personas residentes en Chile, obtenidas de las Estimaciones y Proyecciones de población del INE
+al 1/01/2026. Cuadros Estadísticos. Proyección base 2024. “Estimaciones y proyecciones 1992-2070_Base 2024_Tabulados”, país,
+publicadas el 28/01/2026.
+
+                                                                                                                  4
+1.2 Participación de hombres y mujeres en el Sistema Isapre según tipo de persona
+        beneficiaria (cotizante o carga)
+
+En diciembre 2025, la cartera de        Índice Feminidad            Índice Feminidad
+cotizantes del Sistema Isapre                      70                         134
+contaba con 70 mujeres por cada
+100 hombres, mientras que la                        915.957      550.072
+cartera de cargas beneficiarias        641.736                                409.366
+contaba con 134 mujeres por cada
+100 hombres. En la cartera global           Cotizantes                  Cargas
+(cotizantes y sus cargas) el índice
+de feminidad fue de 90.                 Brecha de Género             Brecha de Género
+                                               -17,6 pp                    +14,7 pp
+Asimismo, la brecha de género
+alcanzó un valor de -17,6 pp. en la    41,2%              58,8%  57,3%                 42,7%
+cartera de cotizantes y de +14,7                                        Cargas
+pp. en la cartera de cargas, lo que           Cotizantes
+indica que las mujeres tuvieron
+mayor participación que los
+hombres como cargas beneficiarias
+que como cotizantes. En la cartera
+global (cotizantes y sus cargas) la
+brecha de género fue de -5,3 pp.
+
+Con respecto al año anterior, se
+
+observa que las mujeres
+
+aumentaron  levemente  su                     2024                      2025
+
+participación relativa en la cartera
+
+de cotizantes, pasando de 40,7%
+
+en diciembre de 2024 a 41,2% en
+
+diciembre 2025. Asimismo, el                  40,7%                     41,2%
+
+índice de feminidad en esta cartera
+
+aumentó, pasando de 69 a 70
+
+mujeres por cada 100 hombres y la
+
+brecha de género, disminuyó 1 pp.                                  Cotizantes
+
+(en términos absolutos) pasando        Fuente: Superintendencia de Salud. Archivo Maestro de
+                                                      Beneficiarios/as de diciembre 2025.
+de -18,6 pp. a -17,6 pp. Pese a ello,
+
+la participación masculina en esta
+
+cartera continuó siendo superior a
+
+la de las mujeres.
+
+Las desafiliaciones en el año 2025 muestran un porcentaje levemente superior en hombres
+(14%) que en mujeres (12%) mientras las suscripciones de contratos muestran un porcentaje
+similar (10,8% en hombres y 10,3% en mujeres), lo que explicaría en parte la disminución
+de la brecha de género en la cartera de cotizantes (-1 pp.). Esta disminución también puede
+atribuirse a otros factores, entre ellos, la vigencia de la Tabla de Factores Única, que no
+distingue precios por sexo en planes comercializados desde abril 2020, estimulando el ingreso
+de mujeres cotizantes al Sistema. Pese a lo anterior, la participación de los hombres continuó
+siendo superior a la de mujeres en la cartera de cotizantes.
+
+                                                                                              5
+1.3 Participación de hombres y mujeres por Isapre según tipo de persona
+        beneficiaria (cotizante o carga)
+
+En diciembre de 2025, la cartera de cotizantes de las Isapres abiertas, salvo en Esencial
+(53%), era predominantemente masculina. La participación relativa de mujeres fluctuó entre
+53% (Esencial) y 37% (Nueva Masvida). La cartera de cargas beneficiarias, en cambio, era
+predominantemente femenina. La participación relativa de mujeres en esta cartera fluctuó
+entre 59% (Consalud) y 55% (Esencial).
+
+        Esen c i al  Co l men a  Vi d a Tr es Cr u z Bl an c a Ban méd i c a Co n sal u d N. Masv i d a Fu n d ac i ó n I sal u d  C. No r t e
+
+                                      Isapres Abiertas                                Isapres Cerradas
+
+Cotizantes 53%       47%         44%  41%               40%  37%  37%          53%           23%                                         20%
+
+Cargas  55%          56%         56%  58%               57%  59%  56%          59%           75%                                         65%
+
+        Fuente: Superintendencia de Salud. Archivo Maestro de Beneficiarios/as de diciembre 2025.
+
+En las Isapres cerradas, las mujeres mostraron una baja participación relativa como
+cotizantes salvo en Fundación (53%). Las otras dos Isapres cerradas están vinculadas al
+sector minero, lo que podría explicar que sólo 2% del total de mujeres cotizantes estén
+concentradas en este tipo de Isapres. Por su parte, la cartera de cargas beneficiarias en estas
+Isapres era predominantemente femenina. La participación relativa de mujeres en esta
+cartera, fluctuó entre 75% (Isalud) y 59% (Fundación).
+
+1.4 Brechas de género en la cartera de cotizantes por Isapre
+
+Las brechas de género en las personas cotizantes                  Brechas de Género en la Cartera de
+muestran magnitudes heterogéneas entre las Isapres,                 Cotizantes por Isapre. Dic. 2025
+aunque, en 8 de ellas fueron negativas, reflejando
+una menor participación relativa de mujeres                       Esencial                                                         +6,2
+cotizantes en el Sistema Isapre.
+                                                                  Colmena             -6,8
+Entre las Isapres abiertas destaca Esencial con una
+brecha de género positiva (+6,2 pp.). Asimismo,                   Vida Tres           -11,3
+destacan Nueva Masvida (-26,4 pp.) y Consalud (-26
+pp.) con las brechas negativas más amplias.                       Cruz Blanca         -17,5
+
+Entre las Isapres cerradas destaca Fundación (Isapre              Banmédica           -19,7
+del Banco Estado) con una brecha de género positiva
+(+5,7 pp.), mientras las otras dos Isapres cerradas,              Consalud     -26,0
+vinculadas al sector minero, presentaron carteras
+mayoritariamente masculinas con brechas de -54,8             Nva. Masvida      -26,4
+pp. (Isalud) y -59,2 pp. (Cruz del Norte).
+                                                                  Fundación                       +5,7
+
+                                                                  Isalud       -54,8
+
+                                                             Cruz del Norte    -59,2
+
+                                                                               -100 -50 0 50 100
+
+                                                                                   Menor              Mayor
+                                                                               participación      participación
+
+                                                                                  mujeres            mujeres
+
+                                                               Fuente: Superintendencia de Salud. Archivo
+                                                             Maestro de Beneficiarios/as de diciembre 2025.
+
+                                                                                                                                              6
+1.5 Brechas de género por tramos de edad en la cartera de personas beneficiarias
+
+En diciembre 2025, la cartera global de personas beneficiarias de Isapres (cotizantes y cargas)
+era predominantemente masculina. La participación relativa de las mujeres era de 47,3% y,
+esta menor participación en relación a los hombres se observó en todos los tramos etarios
+salvo en la edad avanzada (65 años y más), donde alcanzó 52,8%. La menor participación
+relativa de mujeres se presentó en el tramo etario de 25 a 44 años (44,8%) con un índice de
+feminidad de 81 por cada 100 hombres.
+
+Índice Feminidad                  Índice Feminidad           Índice Feminidad         Índice Feminidad
+           95                                81                         90                     112
+
+48,6%                51,4%        44,8%               55,2%  47,3%             52,7%  52,8%            47,2%
+
+            00 - 24                          25 - 44                  45 - 64                65 y más
+
+         Fuente: Superintendencia de Salud. Archivo Maestro de Beneficiarios/as de diciembre 2025.
+
+     Brechas de Género en la Cartera de                      Las brechas de género por edad en la cartera
+Personas Beneficiarias por Edad. Dic. 2025                   de personas beneficiarias toman valores
+                                                             negativos hasta los 64 años. Sólo a partir de
+65 y +                            +5,5                       los 65 años la participación relativa de las
+                                                             mujeres supera a la de los hombres (52,8%)
+55 - 64                     -2,9                             lo que se ve reflejado en la brecha positiva de
+                                                             este último tramo etario (+5,5 pp.).
+45 - 54              -7,2
+                                                             Las brechas de género más amplias se
+35 - 44              -11,5                                   presentaron entre los 25 y 44 años, edad fértil
+                                                             de la mujer, con un máximo de -11,5 pp. en el
+25 - 34              -9,0                                    tramo de 35 a 44 años.
+
+20 - 24                     -3,6                             La menor participación relativa de las mujeres
+                                                             en la edad fértil se atribuye a los precios de los
+00 - 19                     -2,6                             planes de salud que, antes de la entrada en
+                                                             vigencia de la Tabla de Factores Única, a esa
+         -30 -20 -10 +0 +10 +20 +30                          edad, presentaban las mayores diferencias
+                                                             (entre 0,7 y 2,3 veces más que los hombres,
+                     Menor        Mayor                      dependiendo de la Isapre y del plan
+                                                             contratado).
+         participación            participación
+
+                     mujeres      mujeres
+Fuente: Superintendencia de Salud. Archivo
+
+Maestro de Beneficiarios/as de diciembre 2025.
+
+Al comparar las brechas de género de diciembre 2025 con respecto a diciembre 2024, se
+observan leves disminuciones en la mayoría de los tramos etarios salvo entre los 55 y 64 años
+(+0,2 pp.) y los 20 y 24 años (+0,1 pp.). Las disminuciones más importantes se presentan
+en el tramo 25-34 años (-1,2 pp.) y en el tramo 35-44 años (-0,7 pp.), lo que, entre otros
+factores, puede atribuirse a la vigencia de la Tabla de Factores Única que, al no discriminar
+precios por sexo, ha estimulado particularmente el ingreso de mujeres en edad fértil al
+Sistema, quienes presentaban los factores de riesgo más altos en las tablas antiguas.
+
+                                                                                                        7
+1.6 Evolución de la distribución porcentual por sexo en Isapres según tipo de
+        persona beneficiaria (cotizante o carga), 2016–2025 (cifras de diciembre de
+        cada año)
+
+Si bien la participación relativa de las mujeres en la cartera de cotizantes es inferior a la de
+los hombres, ésta muestra un paulatino incremento en la última década (+5,3 pp.), pasando
+de 35,9% en diciembre 2016 a 41,2% en diciembre 2025. Lo anterior, se debió a que la
+reducción en el número de mujeres en esta cartera (-7,7%) fue inferior a la de los hombres
+(-26,1%) durante el período, lo que generó una disminución de 10,5 pp. (en términos
+absolutos) en la brecha de género de esta cartera, pasando de -28,1 pp. en diciembre 2016
+a -17,6 pp. en diciembre 2025. En los últimos 6 años la disminución de la brecha fue de 9 pp.
+(en términos absolutos), lo que se atribuye presumiblemente a la entrada en vigencia de la
+Tabla de Factores Única que no discrimina precios por sexo desde abril de 2020.
+
+100%  64,1%   Evolución de la Distribución Porcentual de Cotizantes según Sexo
+ 80%                                   (cifras a diciembre de cada año)
+
+             63,7% 63,4% 63,3% 62,4% 61,1% 60,3% 59,7% 59,3% 58,8%
+
+60%          -28,1 pp.  -17,6 pp.
+40%
+
+20% 35,9% 36,3% 36,6% 36,7% 37,6% 38,9% 39,7% 40,3% 40,7% 41,2%
+
+      0%
+                2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+    Fuente: Superintendencia de Salud. Archivo Maestro de Beneficiarios/as de diciembre 2016 a diciembre 2025.
+
+Por otra parte, si bien la participación relativa de las mujeres en la cartera de cargas
+beneficiarias es superior a la de los hombres, ésta muestra en cambio, un progresivo descenso
+en la última década (-1 pp.), pasando de 58,3% en diciembre 2016 a 57,3% en diciembre
+2025. Durante el período, el número de mujeres en esta cartera se redujo (-36,8%) más que
+el de hombres (-34,1%), lo que generó una disminución de 2 pp. en la brecha de género a
+favor de las mujeres, pasando de +16,7 pp. en dic. 2016 a +14,7 pp. en dic. 2024.
+
+100%         Evolución de la Distribución Porcentual de Cargas Beneficiarias según Sexo
+ 80%                                          (cifras a diciembre de cada año)
+ 60%
+ 40%  58,3% 58,2% 58,0% 57,8% 57,6% 57,4% 57,3% 57,3% 57,3% 57,3%
+ 20%
+      +16,7 pp.         +14,7 pp.
+
+      41,7% 41,8% 42,0% 42,2% 42,4% 42,6% 42,7% 42,7% 42,7% 42,7%
+
+  0%
+            2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+Fuente: Superintendencia de Salud. Archivo Maestro de Beneficiarios/as de diciembre 2016 a diciembre 2025.
+
+                                                                                                            8
+A nivel global (cotizantes y cargas) la brecha de género en diciembre 2025 (-5,3 pp.) se
+presenta negativa lo que refleja una menor participación relativa de mujeres entre las
+personas beneficiarias, aunque, en los últimos 6 años mostró una reducción sostenida (-4 pp.
+en términos absolutos), pasando de -9,3 pp. en dic. 2019 a -5,3 pp. en dic. 2025, lo que es
+consistente con una leve disminución de la participación relativa de mujeres en la cartera de
+cargas (-0,5 pp.) y un importante incremento de su participación en la cartera de cotizantes
+(+4,5 pp.) desde dic. 2019.
+
+1.7 Evolución de la participación relativa de mujeres en la cartera de cotizantes de
+        Isapres y en la población ocupada del país. 2016– 2025
+        (cifras de diciembre de cada año / trimestre oct-dic).
+
+La participación relativa de mujeres en la cartera de cotizantes de Isapres se ha mantenido
+por debajo de la que presentan en la población ocupada del país2. No obstante, la brecha
+entre ambas curvas, luego de presentar un paulatino distanciamiento entre 2016 y 2019, en
+los últimos 6 años muestra una importante disminución, pasando de -3,6 pp. en 2019 a -1
+pp. en 2025. Esta reducción de la brecha se explica en gran medida por el aumento de 4,5
+pp. observado desde 2019 en la participación relativa de las mujeres cotizantes en el Sistema
+Isapre, como posible efecto de la entrada en vigencia de la Tabla de Factores Única, y en
+menor medida, al incremento (+1 pp.) observado el último año en la participación laboral de
+las mujeres.
+
+Se hace presente, que el año 2020 supone una condición excepcional debido a la Pandemia
+por Covid-19, donde la ocupación tanto de hombres como de mujeres bajó considerablemente
+por efecto de las medidas sanitarias introducidas. En años posteriores, las tasas de ocupación
+se fueron recuperando paulatinamente, salvo en 2024, año para el cual se desconocen causas.
+
+48%         Participación relativa mujeres en la cartera de cotizantes de Isapres
+46%
+44%         Participación relativa mujeres en la población ocupada del país
+42%
+40%                                                    42,2%
+38%
+36%             40,3%     40,3%                 41,2%
+34%
+32%  39,4%
+30%
+                          38,9%                            41,2%
+
+     35,9%      36,7%     Brecha                             Brecha
+     2016 2017            -1,4 pp.                           -1 pp.
+                Brecha
+                -3,6 pp.                        2024 2025
+
+                2018 2019 2020 2021 2022  2023
+
+      Fuente: (1) Superintendencia de Salud. Archivo Maestro de Beneficiarios de diciembre de cada año.
+(2) INE. Mercado Laboral. Ocupación y Desocupación. Cuadros Estadísticos. Serie: Personas ocupadas según
+
+                                             categoría en la ocupación (Oct-Dic de cada año).
+
+2 En este análisis, la población ocupada no incluye trabajadores de casa particular ni familiares de trabajadores
+independientes cuyos ingresos no les permiten acceder como cotizantes al Sistema Isapre.
+
+                                                                                                                                             9
+1.8 Características de las personas cotizantes del Sistema Isapre según sexo
+
+En diciembre de 2025, las mujeres cotizantes del Sistema Isapre informaron una renta
+imponible promedio inferior a los hombres (-10,4%) y se encontraban cotizando montos
+inferiores (-8,8%) aun cuando presentaban la misma edad y una cantidad similar de cargas
+beneficiarias que los hombres, en promedio, lo que es consistente con la incorporación de la
+Tabla de Factores Única a todos los contratos de salud vigentes en septiembre 20243.
+
+        Renta, Cotización, Edad y Número de Cargas Promedio por Cotizante según Sexo
+                                       y Brechas de Género en diciembre 2025
+
+Renta Imponible                   Cotización Pactada            Edad                 Número de Cargas
+
+$1.980.809      $2.210.784        $228.803  $250.939
+
+        -10,4%                    -8,8%                     48       +0   48                   -0,2 0,7
+                                                                                     0,5
+
+Mujeres Hombres                   Mujeres   Hombres         Mujeres      Hombres     Mujeres Hombres
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Beneficiarios/as y Contratos de diciembre 2025.
+
+En efecto, la situación de hombres y mujeres comenzó a cambiar desde 2020 con la entrada
+en vigencia de la Tabla de Factores Única que no diferencia precios por sexo. La brecha de
+género en las cotizaciones no sólo disminuyó notablemente en los últimos 6 años, sino que se
+revirtió, pasando de +12,1% en diciembre 2019 a -8,8% en diciembre 2025.
+
+        Porcentaje Cotizantes por Tipo de Trabajo según Sexo y                Cotizantes hombres y
+                     Brechas de Género en diciembre 2025
+                                                                              mujeres presentaron una
+        -4,0                +0,5            +3,1            +0,4
+                                                                              distribución  porcentual
+81,5% 77,5%
+                                                                              similar en cuanto a su
+
+                                                                              condición laboral. No
+
+                                            8,2% 11,3%                        obstante, las mujeres
+
+                 3,7% 4,2%                                  6,6% 7,0%         mostraron una mayor
+
+                                                                              participación relativa como
+
+Dependiente      Independiente              Pensionado/a    Voluntario/a      pensionadas (+3,1 pp.), lo
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Beneficiarios/as      que podría atribuirse a su
+                                y Contratos de diciembre 2025.
+                                                                              mayor longevidad.
+
+Asimismo, tanto hombres como                      Porcentaje Cotizantes según Sexo por Tipo de Plan y
+                                                            Brechas de Género en diciembre 2025
+
+mujeres cotizantes presentaron                        -0,8                   -2,7           +3,5
+                                                                     84,2% 81,6%
+una distribución porcentual
+
+similar en cuanto al tipo de plan
+
+contratado. No obstante, las
+
+mujeres mostraron mayor                     8,3% 7,5%                                       7,5% 10,9%
+
+presencia relativa en planes
+
+compensados (+3,5 pp.), es                        Grupal                 Individual  Individual Compensado
+
+decir,         aquellos           cuyo
+
+financiamiento se comparte con              Fuente: Superintendencia de Salud. Archivos Maestros de
+                                                   Beneficiarios/as y Contratos de diciembre 2025.
+otro cotizante.
+
+3 Ley 21.674.
+
+                                                                                                         10
+Capítulo 2: Uso del Sistema de Salud
+
+2.1 Gasto en prestaciones de salud según sexo y edad
+
+El gráfico siguiente, representa el gasto facturado per cápita en prestaciones de salud del año
+2025, según tramos de edad y sexo de las personas beneficiarias. En este gráfico, se pueden
+identificar los grupos que presentan un gasto per cápita superior e inferior al promedio
+($1.855.159) y las diferencias que se producen entre hombres y mujeres en el ciclo de vida.
+
+En 2025, las mujeres ($2.042.060) generaron un gasto per cápita en prestaciones de salud
+equivalente a 1,2 veces el de los hombres ($1.687.573). La brecha de género alcanzó un
+valor de +$354.486 (+21%), en promedio.
+
+$8.000.000  Gasto Per Cápita en Prestaciones según Sexo y Tramos de Edad. Año 2025
+$6.000.000
+$4.000.000                                                                      Gasto promedio
+$2.000.000
+            Gasto en prestaciones per cápita hombres                              Hombres
+                                                                                $1.687.573
+
+            Gasto en prestaciones per cápita mujeres
+
+            Gasto en prestaciones per cápita general                            Gasto promedio
+                                                                                      Mujeres
+
+                                                                                $2.042.060
+
+                                                                                $1.855.159
+
+$0
+
+                                                                       Tramos de Edad
+Fuente: Superintendencia de Salud. Archivos Maestros de Prestaciones Bonificadas y Beneficiarios/as del año 2025.
+
+Las mujeres mostraron mayor gasto en prestaciones de       Índice de Gasto en Prestaciones por
+salud que los hombres entre los 15 y 59 años. Los         Tramos de Edad Año 2025 (en veces)
+hombres, en cambio, presentaron un mayor gasto que
+las mujeres entre los 0 y 14 años y desde los 65 años      80 - +  -0,3          +0,1
+y, en este último tramo, con una tasa de crecimiento      75 - 79    -0,2              +0,4
+superior a las mujeres.                                   70 - 74     -0,2               +0,4
+                                                          65 - 69       -0,1                 +0,6
+Las brechas de gasto más relevantes en prestaciones       60 - 64         -0,0                         +1,0
+de salud se presentaron entre los 25 y 44 años (edad      55 - 59                                      +1,0
+fértil de la mujer), con un índice máximo de +1 vez en    50 - 54        -0,1                +0,6
+los tramos entre 30 y 39 años. En el tramo 30-34 años,    45 - 49    -0,2
+las mujeres gastaron 103% más que los hombres y en        40 - 44                  +0,2
+el tramo 35–39 años gastaron 102% más, en promedio.       35 - 39      -0,2     +0,1
+                                                          30 - 34
+En la niñez, entre los 0 y 9 años, el índice de gasto es  25 - 29
+de -0,2 veces, lo que indica que las mujeres gastaron     20 - 24
+20% menos que los hombres, en promedio. Asimismo,         15 - 19
+en los tramos de 65 años y más, las mujeres realizaron    10 - 14
+un menor gasto con un índice máximo de -0,3 veces en      05 - 09
+el tramo de 80 años y más, en el que las mujeres          00 - 04
+gastaron 33% menos que los hombres, en promedio.
+                                                                   -1,2 -0,9 -0,6 -0,3 +0,0 +0,3 +0,6 +0,9 +1,2
+
+                                                                   Mayor Gasto  Mayor Gasto
+                                                                     Hombres       Mujeres
+
+                                                          Fuente: Superintendencia de Salud. Archivos
+                                                           Maestros de Beneficiarios/as y Prestaciones
+
+                                                                            Bonificadas de 2025.
+
+                                                                                             11
+2.2 Uso de prestaciones de salud según sexo
+
+En 2025, el uso promedio de prestaciones de salud en mujeres (41) fue superior al de los
+hombres (31). La brecha de género indica que las mujeres se realizaron en promedio 10
+prestaciones más que los hombres durante el año, incididas principalmente por prestaciones
+ambulatorias, por cuanto, el número de prestaciones hospitalarias es equivalente para ambos
+sexos (7). Lo anterior, podría estar relacionado, con una aproximación más preventiva por
+parte de las mujeres con los servicios de salud, que se refleja en un mayor uso de prestaciones
+menos complejas (ambulatorias) mientras la brecha de género en atenciones hospitalarias es
+nula.
+
+         Prestaciones de Salud per cápita por Modalidad de Atención según Sexo
+                     y Brechas de Género en el Uso de Prestaciones en 2025
+
+Prestaciones Ambulatorias   Prestaciones Hospitalarias      Total Prestaciones
+  anuales por beneficiario   anuales por beneficiario   anuales por beneficiario
+
+          +10 34                     0                           +10            41
+
+24                          7                7          31
+
+Hombres  Mujeres            Hombres     Mujeres         Hombres                 Mujeres
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Prestaciones Bonificadas y Beneficiarios/as del año 2025.
+
+2.3 Gasto en Subsidios por Incapacidad Laboral (SIL) según sexo y edad
+
+El gráfico siguiente muestra el gasto per cápita en SIL del año 2025, originado en licencias
+médicas de cargo Isapre4, según tramos de edad y sexo de las personas cotizantes. En este
+gráfico, se pueden identificar los grupos de cotizantes que presentan un gasto per cápita
+superior e inferior al promedio ($304.491), y las diferencias que se producen entre hombres
+y mujeres con el avance de la edad.
+
+En 2025, el gasto Isapre en SIL por licencias médicas de cargo Isapre, generado por las
+mujeres ($385.522) fue 1,5 veces el de los hombres ($250.556), en promedio. La brecha de
+género fue de +$134.965 en promedio, equivalente a +54%.
+
+Se hace presente que este análisis no considera los subsidios correspondientes a licencias
+maternales ni sus extensiones transitorias, tampoco considera subsidios derivados de
+licencias por enfermedad grave del hijo menor de un año, todas las cuales son financiadas
+por el Estado a través del Fondo Único de Prestaciones Familiares (FUPF). Pese a lo anterior,
+las mujeres recibieron más subsidio que los hombres en 2025.
+
+4 Las licencias médicas de cargo Isapre son aquellas que se derivan de enfermedades de tipo común (no del trabajo)
+y por patologías del embarazo (no maternales). En el gasto se incluye el subsidio líquido y los aportes previsionales
+de salud y pensiones. No incluye información de las licencias médicas reclamadas cuyo monto representa alrededor
+del 50% del total de gasto SIL de cargo Isapre en 2025.
+
+                                                                                                                                           12
+              Gasto Per Cápita en SIL según Sexo y Tramos de Edad. Año 2025
+
+$600.000      Gasto SIL per cápita hombres                                   Gasto promedio
+$500.000      Gasto SIL per cápita mujeres                                         Mujeres
+$400.000      Gasto SIL per cápita general
+$300.000                                                                         $385.522
+$200.000
+$100.000                                                                           $304.491
+
+          $0                                                                 Gasto promedio
+                                                                                  Hombres
+                                                                                  250.556
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Licencias Médicas y Cotizantes del año 2025.
+
+Las mujeres recibieron más subsidios que los    Índice de Gasto en SIL según Tramos de Edad
+hombres en la mayoría de los rangos etarios                        Año 2025 (en veces)
+salvo en los tramos 15-19 años (-0,3 veces)
+y 65 años y más (-0,1 veces), con diferencias    65 - +        -0,1           +0,3
+en los índices de gasto que fluctuaron entre    60 - 64  -0,3                  +0,3
++0,2 veces (tramo 20-24 años) y +0,9 veces      55 - 59
+(tramo 35 a 39 años).                           50 - 54                              +0,6
+                                                45 - 49                              +0,6
+Las brechas de género más relevantes en SIL     40 - 44
+de cargo Isapre, se presentaron entre los 30    35 - 39                                  +0,8
+y 44 años, es decir, durante la edad fértil de  30 - 34                                     +0,9
+la mujer, aun cuando el análisis no consideró   25 - 29
+las licencias de tipo maternal. Las brechas de  20 - 24                                   +0,8
+gasto más amplias en mujeres se                 15 - 19                              +0,6
+presentaron en los tramos de 35-39 años                                      +0,2
+(+0,9 veces), 30-34 años (+0,8 veces) y 40-
+44 años (+0,8 veces), con brechas de género              -1,6 -1,2 -0,8 -0,4 +0,0 +0,4 +0,8 +1,2 +1,6
+de +$185.815 (+91%), +$150.268 (+81%)
+y +$169.529 (+76%), respectivamente.                     Mayor Gasto         Mayor Gasto
+                                                           Hombres              Mujeres
+
+                                                Fuente: Superintendencia de Salud. Archivos Maestros
+                                                    de Licencias Médicas y Cotizantes del año 2025.
+
+2.4 Tasas de uso de licencias médicas de cargo Isapre según sexo
+
+Durante el año 2025, las mujeres hicieron mayor uso de licencias médicas que los hombres.
+Las brechas de género, medidas como la diferencia en la cantidad de licencias por cada 100
+cotizantes, fueron equivalentes a +61 en las licencias tramitadas; +47 en las licencias
+autorizadas y; +14 en las licencias rechazadas.
+
+                                                                                                      13
+   Licencias Médicas por cada 100 Cotizantes según Sexo y Tipo de Resolución
+              y Brechas de Género en el Uso de Licencias Médicas en 2025
+
+Total Licencias Tramitadas  Licencias Autorizadas   Licencias Rechazadas
+     por 100 cotizantes       por 100 cotizantes      por 100 cotizantes
+
+               +61 120                  +47 94               +14              26
+
+    59                        47                    12
+
+Hombres      Mujeres        Hombres      Mujeres    Hombres       Mujeres
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Licencias Médicas y Cotizantes del año 2025.
+
+Además de un mayor uso de licencias médicas, en 2025 se observó que las mujeres también
+utilizaron un mayor número de días con licencia médica, con brechas de género equivalentes
+a +8 en los días solicitados, +4 en los días autorizados y, +3 en los días rechazados.
+
+Días Promedio con Licencia Médica por Cotizante según Sexo y Tipo de Resolución
+             y Brechas de Género en el Número de Días con Licencia en 2025
+
+Total Días Solicitados      N° de Días Autorizados  N° de Días Rechazados
+                                   por cotizante           por cotizante
+   por cotizante
+
+         +8       15                 +4  8                   +3
+
+7                                                   4                         7
+
+                            4
+
+Hombres      Mujeres        Hombres      Mujeres    Hombres       Mujeres
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Licencias Médicas y Cotizantes del año 2025.
+
+                                                                                                      14
+Capítulo 3: Coberturas y Tipos de Planes de Salud Contratados
+
+3.1 Coberturas efectivas de los planes de salud de Isapres según sexo
+
+En 2025, las Isapres otorgaron una cobertura efectiva general de 66,8% del total facturado
+por prestaciones de salud5, en promedio. Las mujeres (65,1%) presentaron coberturas
+
+inferiores a los hombres (68,7%) lo que se atribuye a los planes de salud que ellas tienen
+
+contratados, por lo general más económicos que los de los hombres debido al mayor precio
+
+que ellas enfrentaban anteriormente, lo que les impedía acceder al mismo nivel de beneficios
+que los hombres6.
+
+La brecha de género en la cobertura      Brecha Género      Brecha Género      Brecha Género
+efectiva alcanzó un valor promedio            -3,6 pp             -0,6 pp            -3,5 pp
+para el Sistema Isapre de -3,5 pp.,
+reflejando la menor cobertura otorgada   64,8% 68,3%       72,8% 73,4%       65,1% 68,6%
+a las mujeres. No obstante, esta brecha
+es menor en 0,3 pp. (en términos         Abiertas          Cerradas          Sistema
+absolutos) a la que se presentaba en
+2024 (-3,8 pp.).
+
+                                         Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones
+                                                                      Bonificadas del año 2025.
+
+La cobertura otorgada por las Isapres cerradas fue, en promedio, superior a la de las abiertas,
+tanto para hombres (73,4%) como para mujeres (72,8%) y con una menor brecha de género
+(-0,6 pp. en términos absolutos). Lo anterior, debido a que estas Isapres se constituyeron en
+sus orígenes como parte de los servicios de bienestar de las empresas que las desarrollaron,
+considerando en su mayoría, planes al 7% y mayores beneficios que las Isapres abiertas.
+
+La cobertura otorgada a las                 Brecha Género     Brecha Género    Brecha Género
+prestaciones hospitalarias fue superior          -2,6 pp            -2,6 pp          -3,5 pp
+a la de las ambulatorias tanto para
+hombres (74,5%) como para mujeres        58,3% 61,0%       71,9% 74,5%       65,1% 68,6%
+(71,9%). Sin embargo, en ambos
+tipos de atención, se presentan          Ambulatorias      Hospitalarias     Total
+brechas de género equivalentes (-2,6
+pp.) que revelan una menor cobertura
+promedio para las mujeres.
+
+                                         Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones
+                                                                      Bonificadas del año 2025.
+
+5 Incluye prestaciones financiadas por las GES, CAEC y otros Beneficios Adicionales, además del Plan Complementario de Salud.
+6 Esta situación comenzó a cambiar a partir de abril 2020, con la entrada en vigencia de la Circular IF N° 343 de 2019, que establece
+el uso de una Tabla de Factores Única (TFU) que no distingue diferencias de precios por sexo en planes que se comercializan desde
+esa fecha. No obstante, en 2025 un porcentaje importante de mujeres cotizantes aun conservaban planes originalmente contratados
+con tablas de factores antiguas, los que, en septiembre de 2024 y en virtud de la Ley 21.674 (Ley Corta de Isapres), incorporaron la
+TFU.
+
+                                                                                                                                           15
+Entre las Isapres abiertas, destacan Colmena con la cobertura efectiva promedio más alta
+para hombres (70,1%) y Esencial con la cobertura efectiva promedio más alta para mujeres
+(66,3%) superior incluso a la de los hombres (64,7%). Por el contrario, destaca la Isapre
+Consalud con las coberturas efectivas promedio más bajas tanto para hombres (64,3%) como
+para mujeres (61,6%) junto a la Isapre Nueva Masvida.
+
+                                            Coberturas Efectivas de Hombres y Mujeres
+                                                        Isapres Abiertas. Año 2025
+
+Porcentaje de Cobertura         70,1%          69,4%  69,6%     69,5%
+
+                         66,1%                                         64,3%                        66,3%
+
+                                65,6%          65,1%  65,8%     66,0%                               64,7%
+
+                         61,6%                                         61,6%
+
+                  N. Masvida Colmena Vida Tres Banmédica Cruz Blanca Consalud Esencial
+
+               Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones Bonificadas del año 2025.
+
+Todas las Isapres abiertas, salvo Esencial (+1,6 pp.), presentaron brechas de género
+negativas que revelan una menor cobertura promedio para las mujeres. En este grupo, la
+menor brecha (en términos absolutos) se presentó en Consalud (-2,7 pp.) y la mayor en
+Nueva Masvida (-4,5 pp.).
+
+                                              Brechas de Género en las Coberturas Efectivas
+                                                           por Isapre Abierta. Año 2024
+
+                                     Esencial                                                 +1,6
+                                    Consalud                      -2,7
+                                Cruz Blanca                   -3,5
+                                 Banmédica                   -3,8
+                                   Vida Tres               -4,3
+                                    Colmena                -4,4
+                                 N. Masvida                -4,5
+
+                                               -9,0 -7,0 -5,0 -3,0 -1,0 +1,0 +3,0 +5,0 +7,0 +9,0
+
+                                               Menor Cobertura  Mayor Cobertura
+                                                     mujeres          mujeres
+
+Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones Bonificadas del año 2025.
+
+                                                                                                           16
+3.2 Evolución de las coberturas efectivas según sexo en Isapres Abiertas
+        2016-2025
+
+Entre 2016 y 2018, las coberturas efectivas promedio de las Isapres abiertas se mantuvieron
+relativamente estables para los hombres (con ligera alza) mientras que para las mujeres
+mostraron un paulatino descenso, lo que generó un incremento gradual en la brecha de
+género, pasando de -4,9 pp. en 2016 a -5,8 pp. en 2018.
+
+Entre 2018 y 2020, la cobertura efectiva promedio mostró una notable mejoría tanto para
+hombres como para mujeres, particularmente en 2020, considerado un año excepcional
+debido a la pandemia por Covid-19, donde el incremento de la cobertura promedio pudo estar
+relacionado con la contracción de la demanda por prestaciones ambulatorias, con
+bonificaciones inferiores a las de prestaciones hospitalarias, entre otras razones. En 2020 la
+brecha de género alcanzó un máximo de -6,1 pp. en favor de los hombres. Entre 2020 y 2025
+la cobertura de hombres muestra un paulatino descenso (salvo en 2024), mientras la
+cobertura de mujeres muestra un leve ascenso (salvo en 2023) hasta ubicarse en niveles
+superiores a los observados antes de la Pandemia. La brecha de género en 2025 fue de -3,6
+pp. reflejando un importante descenso (-2,5 pp.) en relación con aquella observada en 2020.
+
+Porcentaje de Cobertura  76%                   Evolución Coberturas Efectivas según Sexo. Isapres Abiertas
+                         74%                           (expresadas como porcentaje del valor facturado)
+                         72%
+                         70%                                                        71,7%
+                         68%
+                         66%                                      69,8%  68,5%
+                         64%
+                         62%  66,6%            67,3%                                                        68,3%
+                         60%
+                         58%                               -6,1 pp                                                   -3,6 pp
+
+                                                                         -4,7 pp                             64,8%
+
+                                      -4,9 pp  -5,8 pp     65,6%         64,5%
+
+                              61,7%                 62,3%         63,8%
+
+                              2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+                         Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones Bonificadas de 2016 a 2025.
+
+El incremento progresivo de la brecha de género, observado entre 2016 y 2020 (salvo en
+2019), se tradujo en un copago (gasto de la persona beneficiaria) superior para las mujeres
+con relación a los hombres, el que en años recientes ha disminuido, particularmente, desde
+2021.
+
+En la última década, el copago de las mujeres pasó de 38,3% del total facturado en 2016 a
+35,2% en 2025 mientras que el de los hombres pasó de 33,4% a 31,7% en igual período.
+
+                                                                                                                              17
+Con respecto a 2016, las mujeres han visto disminuido su copago en 3,1 pp. mientras que
+los hombres lo han visto disminuido en 1,7 pp. En consecuencia, la brecha de género del
+copago disminuyó en el período, pasando de +4,9 pp. en 2016 a +3,6 pp. en 2025. Se hace
+presente, que los porcentajes de copago muestran una caída atípica en 2019 junto con una
+disminución de la brecha de género a +5,1 pp., para lo cual se desconocen las causas,
+mientras la caída de la brecha observada desde 2020 podría atribuirse a la entrada en vigencia
+de la Tabla de Factores Única, que ha permitido a las mujeres acceder a planes similares en
+cobertura a los contratados por los hombres.
+
+            Evolución Brechas de Género en Copagos de Isapres Abiertas
+                              (expresadas en puntos porcentuales)
+
+      10,0            ∆ = -3,1 pp  +6,1  +6,0
+       8,0        +5,3 +5,8 +5,1
+       6,0  +4,9                                                  +4,7
+       4,0
+                                                                        +4,0  +3,9   +3,6
+
+      2,0                                                               ∆ = -1,7 pp
+
+      0,0
+               2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+      Fuente: Superintendencia de Salud. Archivo Maestro de Prestaciones Bonificadas de 2016 a 2025.
+
+3.3 Distribución de cotizantes por sexo según la situación comercial del plan
+
+De acuerdo con su situación comercial, los planes de salud vigentes pueden clasificarse en la
+"oferta" (7,7%), aquellos que se estaban comercializando en diciembre 2025, o en el
+"stock" (92,3%), aquellos que ya no se estaban comercializando pero que mantenían al
+menos una persona cotizante con beneficios vigentes en el mismo período.
+
+100%  Brecha de Género    Brecha de Género                        En diciembre 2025, la cartera de
+ 80%        -17,3 pp            -20,4 pp                          cotizantes contaba con 66 mujeres
+ 60%                                                              por cada 100 hombres en los planes
+ 40%               58,6%             60,2%                        comercializados (oferta) y con 71
+       41,4%                                                      mujeres por cada 100 hombres en
+                          39,8%                                   planes ya no comercializados
+                                                                  (stock).
+20%
+
+0%                                                                Las brechas de género negativas
+
+            Planes No     Planes En                               tanto en los planes de stock (-17,3
+
+      Comercializados (Stock) Comercialización (Oferta)           pp.) como en los de la oferta (-20,4
+
+      (92,3% del total de planes) (7,7% del total de planes)      pp.)  revelan      una              sub-
+
+                                                                  representación de las mujeres,
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Planes y  aunque la brecha es 3,1 puntos más
+                      Cotizantes de diciembre de 2025.
+                                                                  amplia en los planes de la oferta.
+
+                                                                                                      18
+3.4 Distribución de cotizantes por sexo según el tipo de plan
+
+De acuerdo con su tipo, los planes de salud vigentes pueden clasificarse como "individuales"
+(81,1%), aquellos que han sido contratados por las personas cotizantes en forma
+independiente, o "grupales" (18,9%), aquellos que han sido contratados en conjunto con
+otras personas cotizantes.
+
+En diciembre 2025, la cartera de cotizantes 100%          Brecha de Género         Brecha de Género
+
+del Sistema Isapre contaba con 71 mujeres                      -17,2 pp                 -22,0 pp
+por cada 100 hombres en planes 80%
+individuales y con 64 mujeres por cada 100 60%                       58,6%                    61,0%
+hombres en planes grupales. Esto indica                   41,4%                    39,0%
+que las mujeres tenían menor presencia 40%
+
+relativa en ambas categorías de planes,
+aunque inferior en los planes grupales. Las 20%
+
+brechas de género negativas en ambos 0%
+
+tipos de planes (-17,2 pp. en planes                      Planes Individuales      Planes Grupales
+
+individuales y -22 pp. en grupales) reflejan              (81,1% del total de planes) (18,9% del total de planes)
+
+una sub-representación de mujeres, más Fuente: Superintendencia de Salud. Archivos Maestros de
+
+pronunciada en los planes grupales.                       Planes y Cotizantes de diciembre de 2025.
+
+3.5 Distribución de cotizantes por sexo según la amplitud de la cobertura del plan
+
+De acuerdo con la amplitud de la cobertura, los planes vigentes pueden clasificarse con
+cobertura "general" (70,2%), aquellos que otorgan una cobertura equivalente a todas las
+prestaciones que pertenecen al mismo grupo genérico en el arancel de referencia; "reducida
+de parto" (29,6%), aquellos que consideran para la atención de parto, una cobertura inferior
+a la estipulada para el resto de las prestaciones del mismo grupo en el arancel; o "reducida
+para HHMM" (0,2%), aquellos que consideran para los honorarios médicos, una cobertura
+mínima similar a la que otorga el Fonasa en su modalidad de libre elección (planes médicos).
+
+En diciembre 2025, la cartera de cotizantes de Isapres contaba con 88 mujeres por cada 100
+hombres en planes con cobertura general, 42 mujeres por cada 100 hombres en planes con
+cobertura reducida de parto y 86 mujeres por cada 100 hombres en planes médicos.
+
+100%  Brecha Género             Brecha Género             Brecha Género            Las brechas de género revelan
+ 80%       -6,6 pp                  -40,8 pp                   -7,5 pp             que las mujeres estaban sub-
+ 60%                                                                               representadas en las tres
+ 40%             53,3%                    70,4%                      53,7%         categorías de planes, y con
+      46,7%                                               46,3%                    mayor magnitud en los planes
+                                29,6%                                              con cobertura reducida de
+                                                                                   parto (-40,8 pp.). Las brechas
+20%                                                                                de género en las categorías
+                                                                                   restantes, fueron de -6,6 pp.
+0%                                 Planes Cobertura         Planes Cobertura       en los planes con cobertura
+                                    Reducida Parto          Reducida HHMM          general y -7,5 pp. en aquellos
+          Planes Cobertura                                                         con cobertura reducida para
+                 General        (29,6% del total planes)  (0,2% del total planes)  honorarios médicos.
+
+      (70,2% del total planes)
+
+Fuente: Superintendencia de Salud. Archivos Maestros de Planes y Cotizantes
+                                     de diciembre de 2025.
+
+                                                                                                     19
+Destaca la menor presencia relativa de mujeres en los planes que restringen la bonificación
+del parto. Esta situación se explica porque estos planes fueron originalmente diseñados por
+las Isapres para personas que presentaban menor o nulo riesgo de parto (hombres sin cargas
+y familias consolidadas). Se hace presente que, conforme a instrucciones de esta
+Superintendencia, los planes con cobertura restringida de parto fueron retirados de la oferta
+a partir de diciembre de 2019, quedando en ellos sólo personas que los contrataron antes de
+esa fecha7.
+
+3.6 Distribución de cotizantes por sexo según la modalidad de atención del plan
+
+De acuerdo con la modalidad de atención, los planes de salud vigentes pueden clasificarse en
+la modalidad de "preferente" (69,4%), aquellos que orientan a las personas hacia
+prestadores médicos determinados pudiendo optar por otro prestador de su elección; "libre
+elección" (28,8%), aquellos en que las personas pueden elegir libremente el prestador de
+salud; o "cerrado" (1,8%), aquellos que orientan a las personas de manera exclusiva hacia
+prestadores médicos específicos, sin considerar la opción de libre elección.
+
+En diciembre 2025, la cartera de cotizantes de Isapres contaba con 77 mujeres por cada 100
+hombres en planes preferentes, 58 mujeres por cada 100 hombres en planes de libre elección
+y 40 mujeres por cada 100 hombres en planes cerrados. Esto indica que las mujeres tenían
+mayor presencia relativa en planes preferentes (43,4%) y menor en planes cerrados (28,6%).
+
+Las brechas de género         100%  Brecha Género             Brecha Género             Brecha Género
+                               80%      -13,2 pp                  -26,4 pp                  -42,8 pp
+revelan que las mujeres        60%
+                               40%            56,6%                      63,2%                    71,4%
+estaban sub-representadas      20%  43,4%
+                                                               36,8%                    28,6%
+en las tres categorías de
+
+planes, siendo de mayor
+
+magnitud en los planes
+
+cerrados (-42,8 pp.). En las
+
+categorías restantes las
+
+brechas       de  género      0%
+                                         Planes Preferentes
+alcanzaron valores de -26,4                                   Planes Libre Elección       Planes Cerrados
+                                    (69,4% del total planes)
+pp. en los planes de libre                                    (28,8% del total planes)  (1,8% del total planes)
+
+elección y -13,2 pp. en los
+
+preferentes.                  Fuente: Superintendencia de Salud. Archivos Maestros de Planes y Cotizantes
+                                                                   de diciembre de 2025.
+
+7 De acuerdo con las instrucciones impartidas por esta Superintendencia a través de la Circular IF/N°334, de 2019,
+los planes con cobertura reducida del parto dejaron de comercializarse en diciembre de 2019. En diciembre de 2025,
+permanecen 499.531 cotizantes en este tipo de planes, de los cuales, 23% (147.825) son mujeres.
+
+                                                                                                                                           20
+Capítulo 4: Precios de los Planes de Salud
+
+4.1 Precios de los planes de salud de Isapre
+
+En el Sistema Isapre, el precio de la gran mayoría de los planes de salud (98%), se fija
+considerando el riesgo o gasto esperado de cada persona beneficiaria, el cual se determina
+en función del sexo, edad y condición de cotizante o carga. Estas variables corresponden a
+las permitidas por la ley para establecer precios diferentes entre las personas beneficiarias de
+un mismo plan, diferencias que en la práctica se ven reflejadas en la Tabla de Factores Única8
+salvo el sexo.
+
+En efecto, con la dictación de la Circular IF/N°343 de 2019, esta Superintendencia estableció
+el uso de una tabla de factores única que no distingue diferencias de precios por sexo. Esta
+tabla entró en vigencia en abril de 2020 para todos los planes comercializados desde esa
+fecha. Las instrucciones de la Superintendencia no contemplaron la aplicación retroactiva de
+la nueva tabla de factores por lo que las personas beneficiarias mantuvieron sus precios
+conforme a las tablas correspondientes a los planes contratados antes de la vigencia de la
+citada Circular. No obstante, en noviembre de 2022, Fallos de la Excma. Corte Suprema
+dictaminaron que la Tabla de Factores Única debía aplicarse a todos los contratos de salud
+desde su entrada en vigencia en abril de 2020 y que, por tanto, los pagos percibidos en
+exceso, derivados de la aplicación de esta tabla, debían ser restituidos por las isapres a las
+personas cotizantes según les correspondía, desde esa fecha. Estas disposiciones quedaron
+plasmadas en la Ley 21.674 de mayo de 2024, y conforme a ella, todos los contratos de salud
+asumieron la Tabla de Factores Única desde septiembre 2024.
+
+Conforme a lo anterior, el precio final de un plan específico se obtiene a partir de un precio
+base, definido para un perfil tipo o pivote (cotizante entre 25 y 34 años) y un factor de riesgo
+definido en la Tabla de Factores Única, en la cual se reflejan las diferencias de precios
+establecidas para cada persona beneficiaria según su edad y condición de cotizante o carga,
+con relación al pivote, quien asume el factor unitario.
+
+Tramos          Cotizante   Carga
+
+de Edad Hombre Mujer Hombre Mujer
+
+00 - 01Tramo1s,80  C1o,t8i0zante 1,80  1C,8a0rga
+                ----------------y7765645343212100+9944994949494449d766574543322110008e505050050550052500E-----------------yd75676454332211000a+54433211111100000dT9499494449949449176675434532211000d,,,,,,,,,,,,,,,,,er0057324831008777850050505550005520a00000555050005000Em-----------------dH77664345532211000oadoT99444999449494941665544322311000s444123211110000020dem r500505500550520,,,,,,,,,,,,,,,,,,a905995425309887690Eb43432222211110004m 000000000000000000---------------dHr,,,,,,,,,,,,,,,,,37706803194538888665544322311000eoao00005500005000000944994949494941s33232111111111111dm,,,,,,,,,,,,,,,,,C00301326000000004bM00000000000000000o332233222231000024Hrute,,,,,,,,,,,,,,,,,,i170148227314966093ojz432111110000001e44331211110000005000000000000000000ma,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,r341C47310786679852703834017866680nbM00055000000555000000500000000000ot33322232322221111ruete,,,,,,,,,,,,,,,,,Hi00057550500000040jze00000000000000000oa434211001000000024rmn,,,,,,,,,,,,,,,,,,M504825099998687099t333223223100001b43431111111100004000000000000000000ue,,,,,,,,,,,,,,,Hr,,,,,,,,,,,,,,,,,57247043157558830779865340276688jee000500550550500o0000000000005000033312201111000010rm,,,,,,,,,,,,,,,,,00013602603444444bM00000000000000000333221212211000024CHrue,,,,,,,,,,,,,,,,,,a711641935089606903oj342111110000001er000000000000000000m,,,,,,,,,,,,,,,gr314471360655688abM00055008058530033311211111000001Crue,,,,,,,,,,,,,,,,,a00670666666644444jer00000000000000000graM322111111000001u,,,,,,,,,,,,,,,051965685965578je000005500025570r
+Cruz Blanca 1 02                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Tabla Única                               transparencia en los precios.
+
+05                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Tramos de Edad         Cotizante  Carga   Evita la discriminación de precios
+10                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              0,6  por sexo, lo que mejora el acceso
+15                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         0 a menos de 20 años   0,6           0,7  de las mujeres a las isapres.
+20                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              0,7
+25                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         20 a menos de 25 años  0,9           0,9  Restringe la discriminación de
+30                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              1,0  precios por edad, unificando
+35                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         25 a menos de 35 años  1,0           1,4  precios a partir de los 65 años.
+40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              2,2
+45                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         35 a menos de 45 años  1,3
+50
+55                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         45 a menos de 55 años  1,4
+60
+65                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         55 a menos de 65 años  2,0
+70
+75                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         65 y más años          2,4
+80
+
+                80 y +70 - 743,00 4,503,00 3,803,00 4,503,00 3,25
+
+                   75 - 79  5,50       4,50       5,50  4,50
+
+                   80 y +   5,50       4,90       5,50  4,50
+
+Fuente: Elaboración propia con base en la información de la Circular IF/N°343, del 11 de diciembre de 2019.
+
+8 Existen algunos planes cuyos precios se encuentran expresados al 7% de la renta imponible (no discriminan por
+sexo y edad). Estos planes no fueron considerados en este análisis y representan un 2% del total de planes vigentes
+en diciembre de 2025.
+
+                                                                                                                                           21
+4.2 Cotizaciones pactadas según sexo y edad de las personas que cotizan
+
+El gráfico siguiente, presenta las diferencias en la cotización pactada promedio mensual9 de
+cotizantes hombres y mujeres sin cargas según edad en Isapres abiertas, como proxy del
+precio que las personas pagan por los planes de salud contratados. La información
+corresponde al mes de diciembre de 2025 (cifras en color verde corresponden a la brecha de
+género de diciembre de 2024).
+
+          Cotizaciones Pactadas Promedio según Sexo y Edad de la Persona Cotizante
+                                      Isapres Abiertas en diciembre de 2025
+
+$260.000                            (5%)                                                                                                                                                    8%
+$240.000                                                                                                                                                                                    6%
+$220.000        (4%)        (5%)          (4%)                                                                                                                                              4%
+$200.000          4%                                                                                                                                                                        2%
+$180.000  (6%)        (3%)          5%                                      $231.863  $233.361                                                                                              0%
+$160.000    3%          3%                                                  $208.133  $222.949                                                                                              -2%
+$140.000                        4%        4%    (1%)  (5%) $209.819                                                                                                                         -4%
+$120.000                                                        $207.976                                                                                                                    -6%
+$100.000                                        2%                                                                                                                                          -8%
+Cotización Pactada                                                                                                                                                                          -10%
+                                                                                                                                                                            Brecha de Género
+                                    $195.573 $193.314 1%
+
+                      $179.217 $185.839 $189.800          -1%
+
+                      $174.726                                                           (-13%)
+
+                                                          (-5%)
+
+          $141.271                                                                       -4%
+          $137.439
+                                                                 (-8%)            (-7%)
+
+                                    Cotización Promedio Hombres             (-11%) -8%
+
+                                    Cotización Promedio Mujeres        -9%
+
+                                    Brecha de Género (brecha en 2024)       -10%
+
+$80.000                                                                                                                                                                                     -12%
+
+          25 30 35 40 45 50 55 60 65 70 75 80 85
+
+                                                Edad
+
+          Fuente: Superintendencia de Salud. Archivo Maestro de Cotizaciones de diciembre de 2025.
+
+Se observa que, en general, la cotización pactada va aumentando con el avance de la edad
+tanto en hombres como mujeres. En diciembre 2025, las mujeres presentaron precios
+promedio más altos que los hombres hasta los 60 años, particularmente, a los 30, 40, 45 y
+50 años de edad donde se visualizaron brechas de género en torno a 4% y 5%. Los hombres,
+por su parte, enfrentaron variaciones de precios con mayor pendiente desde los 55 años,
+asumiendo precios superiores a las mujeres a partir de los 65 años y con brechas de género
+con tendencia creciente hasta los 75 años.
+
+Al comparar las brechas de género de diciembre 2025 con las que se presentaron en diciembre
+2024 (cifras en color verde), se observan disminuciones en varias de las edades que se
+consideraron en el análisis, salvo a los 55, 70 y 80 años (+1 pp.). Las disminuciones más
+importantes de las brechas se presentaron a los 20 años (-3 pp.), 60 años (-4 pp.), 65 años
+(-4 pp.) y 85 años (-9 pp.). Estas variaciones se atribuyen a la incorporación de la Tabla de
+Factores Única a todos los contratos de salud, en septiembre de 2024, la que ha reducido los
+precios de los planes complementarios de salud de las mujeres cotizantes.
+
+9 La cotización pactada incluye el precio del Plan Complementario, GES, CAEC y Beneficios Adicionales contratados.
+
+                                                                                                                                           22
+Principales conclusiones
+
+En cuanto al acceso al Sistema Isapre
+
+ En diciembre de 2025, las mujeres mostraron mayor presencia en el Sistema Isapre como
+
+    cargas beneficiarias (134 por cada 100 hombres) que como cotizantes (70 por cada 100
+    hombres), lo que podría atribuirse a su menor participación relativa en el mercado laboral,
+    ingresos inferiores y precios más altos de los planes de salud (antes de la entrada en
+    vigencia de la TFU).
+
+ No obstante, con respecto a diciembre de 2024, destaca un leve aumento de la
+
+    participación de mujeres en la cartera de cotizantes, reflejado en una disminución de la
+    brecha de género en esta cartera (-1 pp.). Esta disminución de la brecha, estaría explicada,
+    en parte, por un mayor porcentaje de desafiliaciones de hombres (14%) que de mujeres
+    (12%), aunque también podría atribuirse a la vigencia de la Tabla de Factores Única que
+    no distingue diferencias de precios por sexo en planes que se están comercializando desde
+    abril 2020, lo que ha estimulado el ingreso de mujeres cotizantes al Sistema, y también,
+    al incremento observado el último año en la participación relativa de las mujeres en el
+    mercado laboral, entre otras causas. Pese a estos cambios, la participación relativa de los
+    hombres en la cartera de cotizantes continuó siendo superior a la de las mujeres.
+
+ Al comparar las brechas de género de la población beneficiaria (cotizantes y sus cargas) de
+
+    diciembre 2025 con respecto a diciembre 2024, se observan leves disminuciones en la
+    mayoría de los tramos etarios salvo entre los 55 y 64 años (+0,2 pp.) y los 20 y 24 años
+    (+0,1 pp.). Las mayores disminuciones se presentan en el tramo 25-34 años (-1,2 pp.) y
+    en el tramo 35-44 años (-0,7 pp.), lo que permite suponer que la Tabla de Factores Única
+    ha estimulado particularmente el ingreso de mujeres en edad fértil al Sistema, quienes
+    presentaban los factores de riesgo más altos en las tablas antiguas.
+
+ En la última década y, particularmente en los últimos 6 años, la participación relativa de
+
+    las mujeres en el Sistema Isapre ha evolucionado en el sentido esperado, esto es,
+    equiparando mejor su representación en relación a los hombres tanto en la cartera de
+    cotizantes como de cargas, lo que podría ser reflejo de los avances en la eliminación de las
+    desigualdades de género en los precios de los planes de salud. No obstante, la brecha
+    negativa observada en la cartera de cotizantes continúa indicando que se requiere seguir
+    avanzando hacia la igualdad de acceso en el Sistema.
+
+En cuanto al uso del Sistema de Salud
+
+ En 2025, las mujeres gastaron 1,2 veces lo que gastaron los hombres en prestaciones de
+
+    salud, con una brecha de $354.486 per cápita (+21%) en promedio. El gasto superior de
+    las mujeres, se debe principalmente, al mayor uso de prestaciones de tipo ambulatorio
+    donde la brecha de género alcanzó un valor de 10 prestaciones adicionales, lo que podría
+    atribuirse a una conducta más preventiva y de mayor cuidado en salud por parte de las
+    mujeres.
+
+                                                                                                                                           23
+ En 2025, las mujeres recibieron 1,5 veces lo que recibieron los hombres en subsidios por
+
+    incapacidad laboral derivados de enfermedades de tipo común, sin considerar las licencias
+
+   maternales y por hijo menor de un año. La brecha de género alcanzó los $134.965 per cápita
+   (+54%) en promedio. El mayor gasto se derivó del uso de un número superior de licencias
+
+    médicas (+61) así como también de los días solicitados (+8) per cápita en promedio por
+    parte de las mujeres.
+
+En cuanto a las coberturas y tipos de planes contratados
+
+ Históricamente las mujeres han recibido una cobertura efectiva promedio inferior a la de
+
+    los hombres tanto en prestaciones hospitalarias como ambulatorias, lo que puede ser causa
+    del stock de planes más económicos que ellas tienen contratados producto de los mayores
+    precios que enfrentaban en el pasado (antes de la entrada en vigencia de la TFU).
+
+ No obstante, desde 2020, la brecha de género en las coberturas efectivas promedio de las
+
+    Isapres abiertas ha disminuido notablemente, pasando de -6,1 pp. en 2020 a -3,6 pp. en
+    2025, lo que podría atribuirse a la entrada en vigencia de la Tabla de Factores Única (TFU),
+    que no discrimina precios por sexo permitiendo a las mujeres acceder, en igualdad de
+    condiciones, a los mismos niveles de beneficios (planes de salud) que los hombres.
+
+ En 2025, las coberturas efectivas promedio fueron menores para las mujeres tanto en
+
+    prestaciones ambulatorias (-2,6 pp.) como hospitalarias (-2,6 pp.) con una brecha de
+    género general de -3,5 pp. para el conjunto del Sistema.
+
+ En diciembre 2025, y por tercer año consecutivo, las mujeres cotizantes mostraron una
+
+    menor presencia relativa en la oferta de planes (39,8% en planes nuevos) que en los
+    planes de stock (41,4% en planes antiguos), con brechas de género de -20,4 pp. y -17,3
+    pp., respectivamente. Destaca un aumento de la brecha de género en los planes
+    comercializados en relación con las brechas anuales que se venían observando desde 2020
+    (desde la entrada en vigencia de la Tabla de Factores Única) hasta 2022, lo que podría ser
+    indicativo de un freno en el acceso de las mujeres al Sistema Isapre en los últimos 3 años,
+    que trasciende a la uniformidad de precios por sexo establecida en la TFU. Factores que
+    podrían estar incidiendo en la menor entrada de mujeres al Sistema Isapre podrían ser su
+    menor participación relativa en el mercado laboral, rentas inferiores, entre otros factores
+    socioeconómicos.
+
+En cuanto a los precios de los Planes de Salud
+
+ En diciembre de 2025, las brechas de género en la cotización pactada (como proxy de los
+
+    precios que las personas pagan por sus planes de salud) revelan que las mujeres pagaron
+    cotizaciones superiores a los hombres hasta los 60 años en las Isapres abiertas. Las
+    brechas de mayor magnitud se presentaron durante la edad fértil de la mujer, etapa en la
+    cual, ellas pagaron cotizaciones hasta 6% mayores a las de los hombres.
+
+                                                                                                                                           24
+ No obstante, al comparar las brechas de género que se presentaron en diciembre de 2025
+
+    con las que se presentaron en diciembre 2024, se observan disminuciones en la mayoría
+    de las edades consideradas en el análisis, salvo a los 55, 70 y 80 años (+1 pp.). Las
+    disminuciones más importantes de las brechas se presentaron a los 20 años (-3 pp.), 60
+    años (-4 pp.), 65 años (-4 pp.) y 85 años (-9 pp.). Estas variaciones se atribuyen a la
+    incorporación de la Tabla de Factores Única a todos los contratos de salud, en septiembre
+    de 2024, la que ha reducido los precios de los planes complementarios de salud,
+    particularmente, de las mujeres cotizantes.
+
+                                                                                                                                           25
+

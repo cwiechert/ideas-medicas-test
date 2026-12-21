@@ -1,0 +1,269 @@
+Recomendaciones para el cumplimiento de la
+                   característica REG 1.1
+
+                              Giovanna Maregatti Herrera y Leonardo Enrique Jiménez Quiroz –
+                           Analistas de la Unidad de Gestión en Acreditación - Subdepartamento
+
+                                de Gestión de Calidad en Salud - Intendencia de Prestadores -
+                                                           Superintendencia de Salud.
+
+                                                                      Agosto 2026
+TEMARIO
+
+ ● Una mirada a las consultas más frecuentes respecto de ficha clínica
+ ● Incumplimientos más frecuentes en REG 1.1
+LAS CONSULTAS MÁS FRECUENTES
+                         CONSULTAS RECIBIDAS EN EL PERÍODO DE UN AÑO
+                                  01 AGOSTO 2025- 03 AGOSTO 2026
+
+Total de consultas: n 5.095
+ 715 consultas REG 1.1 (14%) Todos los estándares
+ 230 consultas EQ 2.1 (5%) Todos los estándares
+ 187 consultas GCL 1.8 (4%) AA
+ 164 consultas DP 1.1 (3%) AA
+
+   Fuente: Sistema de Consultas de Acreditación
+                CARACTERÍSTICAS MÁS CONSULTADAS
+                            AGOSTO 2025-2026
+
+  EQ-2.2        100  200  300  400  500  600     700  800
+  RH-1.1
+REG-1.3
+AOC-1.2
+GCL-1.2
+ API-1.1
+GCL-3.2
+  RH-3.1
+REG-1.2
+GCL-1.3
+REG-1.4
+  DP-1.1
+GCL-1.8
+  EQ-2.1
+REG-1.1
+
+             0
+Caracterización por tipo de prestador REG 1.1
+
+• TOTAL CONSULTAS REG 1.1: 715 (14%)
+
+• PRESTADOR AA PÚBLICO: 425 (59%)
+• PRESTADOR AC PÚBLICO: 109 (15%)
+• PRESTADOR AA PRIVADO: 61 (9%)
+• PRESTADOR AC PRIVADO: 19 (3%)
+• OTROS: EA-ORGANISMO PÚBLICO-SIN DATO
+                           TEMAS MÁS CONSULTADOS
+
+             TEMA GENERAL             N° CONSULTAS  %
+
+PLATAFORMAS Y SISTEMAS EXTERNOS       245           34%
+                                                    18%
+ACCESO                                125           16%
+
+DOCUMENTOS QUE FORMAN PARTE DE LA FC  113
+
+REGISTROS                             84            12%
+                                                    8%
+ENTREGA A TERCEROS                    54            4%
+                                                    3%
+ENTREGA AL TITULAR                    30
+
+CUSTODIA-CONSERVACIÓN-ELIMINACIÓN     19
+
+EVALUACIÓN REG 1.1                    18            3%
+
+VINCULACIÓN                           18            3%
+
+OTROS                                 9             1%
+    TEMA GENERAL                                      SUBTEMAS                            %
+PLATAFORMAS Y                                                                            34%
+SISTEMAS EXTERNOS  SIGGES-RNI-VIH-HOSP. DIGITAL-TELESALUD-EPIVIGILA, ETC                 18%
+                                           Software exámenes externos                    16%
+ACCESO                                                Uso de Drive                       12%
+
+                                         Perfiles profesionales y técnicos               8%
+                                                Funcionarios externos
+
+DOCUMENTOS QUE                                    Internos y Externos
+FORMAN PARTE DE    Ejemplos: certificado defunción, registros colegios, programas, etc.
+LA FC
+                                  Planillas Excel, Tarjetones, IPD/GES, otros
+
+REGISTROS          Contenido, Responsables, Modificaciones o correcciones,
+                                 estudiantes, transcripción exámenes
+                                                   Vacunas
+                                              Uso abreviaturas
+
+ENTREGA A          Instituciones Públicas: Fiscalía, Oficina de Defensoría de la niñez,
+TERCEROS                                                    etc.
+
+                                                        Familiares
+TEMA GENERAL            SUBTEMAS                                             %
+
+ENTREGA AL TITULAR      Procedimiento                                        4%
+
+                        Titular no disponible
+
+CUSTODIA-CONSERVACIÓN-  Plazos                                               3%
+
+ELIMINACIÓN             Digitalización y respaldo registros
+
+                        Normativa legal
+
+                        Eliminación registros papel, exámenes, imágenes. cd
+
+EVALUACIÓN REG 1.1      Constatación en terreno: PV                          3%
+
+                        Planes de corrección
+
+                        Retrospectividad mejoras
+
+VINCULACIÓN             Integración distintos soportes                       3%
+
+                        Integración plataformas externas
+
+OTROS                   Ley ciberseguridad                                   1%
+
+                        Interoperabilidad
+
+                        Aplicación check list Circ. N°68
+¿RESPUESTAS?
+Entonces …
+                         RESPUESTAS REG 1.1
+
+         TEMA GENERAL                   SUBTEMAS                                      RESPUESTA
+PLATAFORMAS Y SISTEMAS
+                         SIGGES-RNI-VIH-HOSP. DIGITAL-         Plataformas ministeriales NO son parte de la FC
+             EXTERNOS       TELESALUD-EPIVIGILA, ETC                    No está permitido el uso de DRIVE
+                             Software exámenes externos
+               ACCESO                   Uso de Drive                 Acceso con clave única e intransferible
+                                                                                No se constata perfiles
+DOCUMENTOS QUE FORMAN      Perfiles profesionales y técnicos
+         PARTE DE LA FC           Funcionarios externos
+
+            REGISTROS               Internos y Externos                           No todo dato sensible es FC
+                            Ejemplos: certificado defunción,   La FC es el documento que concentra toda la información
+    ENTREGA A TERCEROS    registros colegios, programas, etc.
+                           Planillas Excel, Tarjetones, otros                                   sensible
+                                                               Datos sensibles podrán mantenerse en bancos/bases de
+                               Contenido, Responsables,
+                            Modificaciones o correcciones,                    datos con individuos anonimizados
+                         estudiantes, transcripción exámenes
+                                                                               Vacunas es suficiente con el RNI
+                                           Vacunas                    Estudiantes podrán registrar con supervisión e
+
+                                                                                    identificación del docente
+                                                                   Abreviaturas solo aceptadas formalmente . Ej: HTA
+
+                          Instituciones Públicas: Fiscalía,    Instituciones que señala la ley y otras que tienen la
+                         Oficina de Defensoría de la niñez,                                facultad.
+
+                                             etc.                             Ante dudas realizar consulta
+                                        Familiares
+                             SUGERENCIAS
+
+• Realizar consultas precisas
+• Tratar de no mezclar características en una misma consulta
+• Revisar Monografía 7 REG 1.1
+• Revisar últimas circulares publicadas en web SIS
+INCUMPLIMIENTOS MÁS FRECUENTES REG 1.1
+Primer elemento medible: Incumplimientos observados
+
+                                            • Vinculación: más de 1 código o no vincula todos
+                                                los soportes existentes.
+
+                                            • Omisión de alguno de los soportes o sistemas
+                                                electrónicos (por ej. sistema de registro para TACO,
+                                                tarjetones, hospitalización domiciliaria, otros).
+  Primer elemento medible: Incumplimientos observados
+
+• Acceso: Omisión en el protocolo respecto al
+    acceso del personal o del acceso a alguno de
+    los soportes.
+
+• Documento obsoleto o sin firma de
+    aprobación.
+
+• Casos especiales: NN, RN, sin RUT.
+
+• No describe todos los procedimientos exigidos
+    (ver IP 68 del 16 de junio 26).
+Segundo elemento medible: Incumplimientos observados
+
+Vinculación: Código único de vinculación no disponible en los distintos
+soportes de la ficha clínica/ Uso más de un código.
+
+Acceso: Personal sin acceso a la FC o con accesos distintos a los descritos.
+Acceso desde distintos puntos a cada parte de la ficha clínica.
+Uso de claves compartidas o acceso sin claves.
+Registros: Almacenamiento de resultados no incorporados a la FC. Atenciones
+que no se registran (ej. curaciones).
+Desconocimiento protocolo
+Se recomienda
+
+            Constatar conforme a la Circular IP
+                          N°68/2026
+
+        Constatar lo descrito en el protocolo local
+
+                          4 requisitos
+Situación 6: Existe una Ficha Clínica única (Oficio Circular
+IPN°5/2024)
+
+Situación particular. Proceso Transversal. No
+siendo posible verificar retrospectivamente el
+cumplimiento del procedimiento establecido
+por el prestador.
+
+Adicionalmente, los lugares en donde es posible
+constatar la exigencia, son diversos según la
+estructura del establecimiento.
+El evaluador debe formarse la
+convicción sobre el grado de
+cumplimento de aspectos más bien
+cualitativos de la existencia de ficha
+clínica única e individual.
+
+Visita a servicios o unidades.
+Evaluación de FC durante constatación
+de otras características.
+Los lugares de constatación son de acuerdo a la realidad del
+prestador:
+
+Lugares de referencia:
+
+1. Archivo/SOME.
+
+2. Urgencia.
+
+3. Ambulatorio: Consultas, Procedimientos de Endoscopía y Servicio de
+Odontología.
+
+4. Servicios o Unidades de Hospitalización (seleccionar al menos tres)
+
+5. Pabellones: General, Gine-obstétrico, Cirugía Mayor Ambulatoria,
+Hemodinamia (seleccionar al menos dos)
+
+6. Servicios de Apoyo: Servicio de Imagenología, Unidad de
+Kinesioterapia, Unidad de Diálisis, Servicio de Quimioterapia.
+La entidad evaluará los aspectos cualitativos de la  1- La asignación de un número identificador de la Ficha Clínica.
+exigencia de ficha clínica única, a través de:
+entrevistas al personal (seleccionar al menos        2- El o los soporte(s) de los registros de la Ficha Clínica.
+dos funcionarios de diferentes estamentos),
+observación directa, y simulaciones con ellos, el    3- En caso de contar, con más de un soporte o lugar de
+cumplimiento, en los diferentes soportes de fichas   almacenamiento, la vinculación de los distintos soportes de la
+clínicas con las que cuente el prestador, los        Ficha Clínica, lo que incluye la vinculación de los resultados de
+siguientes requisitos:                               exámenes y otras pruebas diagnósticas.
+
+                                                     4- Proceso de acceso a cada una de las partes de la Ficha
+                                                     Clínica, por el personal que interviene en la atención directa de
+                                                     los pacientes, de acuerdo con lo señalado en el documento del
+                                                     prestador.
+Si uno o más de los 4 requisitos no cumple en el lugar de referencia, debe entenderse el
+elemento medible como no cumplido.
+
+* En la constatación de REG 1.1, se excluyen las plataformas informáticas ministeriales
+de carácter nacional administradas directamente por la autoridad sanitaria (Ministerio
+de Salud, Secretaria Regional Ministerial u otro).
+Muchas gracias
+

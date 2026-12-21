@@ -1,0 +1,140 @@
+             DIARIO OFICIAL                                                 I
+                      DE LA REPUBLICA DE CHILE
+                                          Ministerio del Interior          SECCIÓN
+
+             LEYES, REGLAMENTOS, DECRETOS Y RESOLUCIONES DE ORDEN GENERAL
+
+Núm. 44.619  |  Miércoles 9 de Diciembre de 2026          |        Página 1 de 2
+
+                Normas Generales
+
+                                             CVE 2910960
+
+                                         MINISTERIO DE SALUD
+
+                                        Subsecretaría de Salud Pública
+
+     APRUEBA “NORMA TÉCNICA Nº 231, ESTÁNDARES DE INFORMACIÓN EN
+     SALUD V. 4.0”, Y DEJA SIN EFECTO DECRETO Nº 9 EXENTO, DE 2023, DEL
+
+                                         MINISTERIO DE SALUD
+
+      Núm. 74 exento.- Santiago, 20 de noviembre de 2026.
+
+      Vistos:
+
+      Lo dispuesto en los artículos 1, 2, 4 y 7 del decreto con fuerza de ley Nº 1 de 2005, del
+Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº
+2.763, de 1979, y de las leyes Nº 18.469 y Nº 18.933; en los artículos 5, 6, 7 y 9 del decreto
+supremo Nº 136 de 2004, del Ministerio de Salud, Reglamento Orgánico del Ministerio de Salud;
+el artículo 47 del Código Sanitario; en el decreto supremo Nº 28 del 6 de mayo de 2009, del
+Ministerio de Salud; en el expediente Gestión Interna CP Nº 051326/2026; en memorándum CP
+Nº 14653/2026, de la División de Planificación Sanitaria, de 19 de junio de 2026; y la resolución
+Nº 36, de 2024, de la Contraloría General de la República sobre toma de razón; y
+
+      Considerando:
+
+      1.- Que, el Ministerio de Salud tiene la misión de asegurar el acceso a la provisión de
+servicios de salud a todos los usuarios que lo requieran, entendiendo por tales el conjunto de
+recursos y actividades necesarias para realizar en forma efectiva y eficiente las funciones de
+promoción, protección, recuperación y rehabilitación, sean éstas de carácter público o privado.
+
+      2.- Que, el artículo 4 del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud,
+encomienda a este Ministerio formular, fijar y controlar las políticas de salud, facultándolo para
+tratar datos con fines estadísticos y mantener registros o bancos de datos respecto de las materias
+de su competencia; tratar datos personales o sensibles con el fin de proteger la salud de la
+población o para la determinación y otorgamiento de beneficios de salud. Para los efectos
+previstos en este número, podrá requerir de las personas naturales o jurídicas, públicas o
+privadas, la información que fuere necesaria, dando cumplimiento a lo previsto en la ley Nº
+19.628 y normas sobre secreto profesional.
+
+      3.- Que, el decreto Nº 136, de 2004, del Ministerio de Salud, prevé en su artículo 27° que, a
+la Subsecretaría de Salud Pública, le corresponde:
+
+      "[...] Proponer los estándares de datos y clasificaciones en los sistemas de información del
+sector y velar por su observancia". En este contexto, esta Secretaría de Estado ha avanzado en la
+mejora de los sistemas de información y gobernanza, oportunidad y validez de la información en
+salud.
+
+      4.- Que, en este contexto, mediante decreto exento Nº 820, de septiembre de 2011, el
+Ministerio de Salud aprobó la Norma Técnica sobre Estándares de Información en Salud,
+comúnmente conocida como "Norma Técnica Nº 820". Luego por decreto exento Nº 643 de 30
+de diciembre de 2016, de esta misma cartera, se aprobó la nueva versión de esta norma técnica.
+
+      5.- Que, mediante decreto exento Nº 9, de 2023, del Ministerio de Salud, se aprobó la
+versión 3.0 de esta norma técnica. Adicionalmente, se le asignó el número 231, de acuerdo con el
+estándar general para este tipo de instrumentos, bajo el cual deberán seguirse actualizando las
+nuevas versiones.
+
+| | CVE 2910960 Director: Giovanni Calderón Bassi  Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl
+
+             Sitio Web: www.diarioficial.cl        Dirección: Dr. Torres Boonen N°511, Providencia, Santiago, Chile.
+
+Este documento ha sido firmado electrónicamente de acuerdo con la ley N°19.799 e incluye sellado de tiempo y firma electrónica
+avanzada. Para verificar la autenticidad de una representación impresa del mismo, ingrese este código en el sitio web www.diarioficial.cl
+Núm. 44.619  DIARIO OFICIAL DE LA REPUBLICA DE CHILE       Página 2 de 2
+                         Miércoles 9 de Diciembre de 2026
+
+      6.- Que el Departamento de Estadísticas e Información en Salud del Ministerio de Salud, ha
+elaborado una nueva versión de la norma técnica Nº 231, siguiendo los lineamientos de la
+Estrategia Nacional de Salud 2021-2030, particularmente el objetivo de impacto 8.1: «Contar
+con sistemas de información de salud sostenibles, suficientes, integrados y alineados con las
+necesidades del sector», y con los resultados esperados 8.1.2: «Avanzar en la interoperabilidad
+entre sistemas de información», y 8.1.3: «Avanzar en la definición de estándares de datos».
+
+      7.- Que, en la nueva versión se incluye un sistema de control de versiones, un modelo de
+información y atributos para cada conjunto de datos; se ha definido los tipos de datos, exigencia
+y ocurrencia según el estándar HL7 FHIR ® con el objetivo de facilitar el modelado de los
+conjuntos de datos en una guía de implementación FHIR ® ; se ha incorporado una sección
+'Estándares y Conjuntos de Datos Asociados a Información Geoespacial en Salud', que incluye a
+la antigua variable 'Datos de Dirección', definida como clase; y, se ha incorporado la sección
+'Estándares de Trazabilidad y Distribución Logística', entre otros cambios asociados al registro.
+
+      8.- Que, en virtud de lo anteriormente señalado y en cumplimiento de mis atribuciones:
+
+      Decreto:
+
+      1º.- Apruébase el texto de la "Norma Técnica Nº 231, Estándares de Información en Salud
+V. 4.0", que se adjunta al presente decreto, de 50 páginas, debidamente visadas por la Jefatura de
+la División de Planificación Sanitaria.
+
+      2º.- Custódiese, por Oficina de Partes, el original de este decreto, sin perjuicio de
+mantenerse una copia de este en el Departamento de Estadísticas e Información de Salud, de la
+División de Planificación Sanitaria de la Subsecretaría de Salud Pública, del Ministerio de Salud.
+
+      3º Establécese, que una copia de este decreto se mantendrá disponible permanentemente en
+el Departamento de Estadísticas e Información de Salud, de la Subsecretaría de Salud Pública,
+del Ministerio de Salud, en el sitio web https://deis.minsal.cl/. Además, las listas de códigos y
+valores asociadas a los elementos de datos, con sus respectivos anexos, se mantendrán accesibles
+en formato CSV en el sitio https://deis.minsal.cl/centrofic/#documentacion.
+
+      4º.- Remítase, un ejemplar de este decreto y de la "Norma Técnica Nº 231, Estándares de
+Información en Salud V. 4.0", a los Servicios de Salud, a los establecimientos experimentales de
+salud, a las Secretarías Regionales Ministeriales de Salud, Mutuales, establecimientos de las
+Fuerzas Armadas y de Orden y Seguridad y a Gendarmería de Chile. A su vez, las Secretarías
+Regionales Ministeriales de Salud deberán remitir copia de la referida norma técnica a los
+establecimientos de salud privados de su territorio.
+
+      5º.- Déjese sin efecto el decreto exento Nº 9, de 24 de febrero de 2023, del Ministerio de
+Salud, que aprobó la versión anterior de la norma técnica que se actualiza por este decreto.
+
+      6º.- Publíquese, en el Diario Oficial el texto íntegro de este decreto, sin perjuicio de su
+difusión a través de la página web del Ministerio de Salud, http://www.minsal.cl, en conjunto
+con el texto íntegro de la "Norma Técnica Nº 231, Estándares de Información en Salud V. 4.0",
+para efectos de dar cumplimiento a lo establecido en el artículo 7 de la ley 20.285, sobre acceso a
+la información pública.
+
+      Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, May
+Chomalí Garib, Ministra de Salud.
+
+      Transcribo para su conocimiento decreto exento Nº 74, 20 de noviembre 2026.- Por orden
+de la Subsecretaría de Salud Pública.- Saluda atentamente a Ud., Yanara Bravo Montenegro, Jefa
+de la División Jurídica, Ministerio de Salud.
+
+| | CVE 2910960 Director: Giovanni Calderón Bassi  Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl
+
+             Sitio Web: www.diarioficial.cl        Dirección: Dr. Torres Boonen N°511, Providencia, Santiago, Chile.
+
+Este documento ha sido firmado electrónicamente de acuerdo con la ley N°19.799 e incluye sellado de tiempo y firma electrónica
+avanzada. Para verificar la autenticidad de una representación impresa del mismo, ingrese este código en el sitio web www.diarioficial.cl
+
