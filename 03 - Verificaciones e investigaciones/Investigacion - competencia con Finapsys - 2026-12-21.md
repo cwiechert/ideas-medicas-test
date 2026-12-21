@@ -14,7 +14,7 @@ Marcas, iguales a las del informe:
 - **Finapsys vende el ciclo de cobro, no la revisión clínica.** Su sitio no menciona auditoría, ficha clínica, respaldo, codificación, GRD, objeciones, Libre Elección ni la Norma 267.
 - **La alternativa 1 solo tiene espacio como capa clínica** [Inferencia]. El servicio sería revisar contra la ficha el respaldo y la codificación de cada cuenta antes de enviarla. En Estados Unidos, una empresa de software de pagos de salud compró en 2025 a otra que hace algo muy parecido, y dijo que con eso amplía su mercado en más de 15 %.
 - **Esto corrige al informe.** "El comprador ya paga" se apoyaba en Finapsys, que vende otra cosa. Para la revisión clínica, el único pago a un tercero encontrado en Chile es la codificación GRD que externaliza la Mutual de Seguridad.
-- **El ranking no cambia, pero la alternativa 1 queda primera por menos margen.** Ninguna otra opción tiene mejor evidencia de pago a terceros. La prueba de seis semanas tendría que medir objeciones, no días.
+- **El ranking no cambia, pero la alternativa 1 queda primera por menos margen.** Ninguna otra opción tiene mejor evidencia de pago a terceros. La prueba de seis semanas mide ahora objeciones, no días.
 
 ## 1. Qué es Finapsys hoy
 
@@ -76,20 +76,20 @@ Son las infracciones que lista la Norma 267, vigente desde el 21-dic-2026 ([Diar
 
 ## 4. Qué cambiaría en la alternativa 1
 
-Propuesta [Inferencia], pendiente de aprobación del usuario. Todavía no se aplicó al informe ni a la presentación.
+Propuesta [Inferencia]. El usuario la aprobó el 21-dic-2026, y ya está aplicada en el informe, en el archivo del proyecto 1, en su presentación y en el archivo de contexto.
 
 - **La promesa.** Pasar de "menos días de cobro" a "menos objeciones, rebajas y sanciones, y una codificación correcta". Los días son el terreno de Finapsys.
 - **La relación con Finapsys.** Es un complemento, no un competidor. Podría ser canal o socio más adelante, pero no conviene acercarse antes de validar el producto.
 - **El cobro.** Si se cobra por éxito, que sea sobre objeciones evitadas y no sobre lo que se factura de más. Cobrar un código de mayor valor que lo realizado es infracción de la Norma 267 (b.2).
 - **La prueba de seis semanas.** Cambiar dos umbrales:
 
-| Umbral actual | Propuesta |
+| Umbral anterior | Umbral nuevo |
 | --- | --- |
 | Al menos 5 de 10 atribuyen un tercio o más del plazo de cobro a su propio proceso | Al menos 5 de 10 cuantifican objeciones o rebajas por respaldo, códigos, recargos o codificación GRD |
 | Como máximo 3 usan Finapsys | Como máximo 3 ya tienen cubierta la revisión clínica previa, con equipo propio o con un tercero |
 | Al menos 2 firman un piloto pagado | Sin cambio |
 
-También habría que agregar dos preguntas a las entrevistas:
+Se agregaron dos preguntas a las entrevistas:
 
 - si usan Finapsys u otro software de cobro, y qué no les resuelve;
 - quién revisa hoy el respaldo clínico antes de enviar la cuenta.

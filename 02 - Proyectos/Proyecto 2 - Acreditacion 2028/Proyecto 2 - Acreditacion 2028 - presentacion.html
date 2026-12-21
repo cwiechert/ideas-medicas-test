@@ -66,6 +66,23 @@ th+th,td+td{padding-left:40px;}
 .links{display:flex;gap:64px;margin-top:40px;}
 .links ul{font-size:24px;}
 .tone .quad{background:var(--light);}
+.flujo{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:12px;row-gap:12px;margin-top:32px;}
+.flujo .etapa{font-size:20px;line-height:1.3;font-weight:600;color:var(--muted);padding-bottom:8px;border-bottom:3px solid #C3CBC6;margin-bottom:10px;}
+.paso{position:relative;margin-bottom:14px;}
+.paso::after{content:"";position:absolute;top:19px;left:48px;right:-4px;height:3px;background:#C3CBC6;}
+.paso::before{content:"";position:absolute;top:13px;right:-11px;border-left:10px solid #C3CBC6;border-top:8px solid transparent;border-bottom:8px solid transparent;}
+.paso.ultimo::after,.paso.ultimo::before{display:none;}
+.paso .n{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;font-family:'Space Grotesk',Arial,sans-serif;font-size:22px;font-weight:700;margin-bottom:14px;}
+.paso.fuera .n{background:#AEB7B2;}
+.paso h3{font-size:24px;line-height:1.15;min-height:56px;margin-bottom:8px;}
+.paso p{font-size:21px;line-height:1.3;}
+.carril{font-size:22px;line-height:1.3;border-radius:10px;padding:12px 18px;background:#DCE1DB;color:var(--dark);align-self:center;}
+.carril.propio{background:var(--accent);color:#fff;}
+.carril.vecino{background:transparent;border:2px dashed var(--muted);padding:10px 16px;}
+.carril-nota{font-size:22px;line-height:1.3;color:var(--muted);align-self:center;padding:0 4px;}
+.carril-nota.propio{color:var(--dark);}
+.carril-nota.izq{text-align:right;}
+.nota-flujo{font-size:22px;line-height:1.3;color:var(--muted);margin-top:20px;}
 
 
 html,body{margin:0;padding:0;background:#0b1115;}
@@ -132,6 +149,29 @@ body{overflow:hidden;}
 <section id="idea" class="statement" lang="es">
 <h2>Dieciocho meses para acreditar a segmentos que hoy tienen uno o dos centros acreditados.</h2>
 <p>Si esos prestadores pagan por ayuda, este proyecto pasa al primer lugar.</p>
+</section>
+<section id="flujo" lang="es">
+<p class="eyebrow">El recorrido de una prestación</p>
+<h2>La acreditación se juega en la atención y la ficha</h2>
+<div class="flujo">
+<p class="etapa" style="grid-column:1/6;grid-row:1">En el prestador, antes del envío</p>
+<p class="etapa" style="grid-column:6/9;grid-row:1">Después del envío</p>
+<div class="paso" style="grid-row:2"><span class="n">1</span><h3>Admisión</h3><p>Paciente, previsión y cobertura.</p></div>
+<div class="paso" style="grid-row:2"><span class="n">2</span><h3>Atención y ficha</h3><p>Cada prestación se anota en la ficha al darla.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">3</span><h3>Cargos a la cuenta</h3><p>Cama, pabellón, honorarios, fármacos e insumos.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">4</span><h3>Alta y codificación</h3><p>Diagnósticos y códigos. En GRD, el grupo fija el monto.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">5</span><h3>Cierre y prefactura</h3><p>Según arancel, convenio o PAD. Va a Fonasa o a la isapre.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">6</span><h3>Revisión del pagador</h3><p>La isapre o Fonasa revisan. Sin respaldo, Fonasa no paga.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">7</span><h3>Pago y copago</h3><p>Paga el pagador, después el seguro; el paciente, su copago.</p></div>
+<div class="paso fuera ultimo" style="grid-row:2"><span class="n">8</span><h3>Archivo y fiscalización</h3><p>Respaldo 5 años y ficha 15. Fonasa fiscaliza y sanciona.</p></div>
+<p class="carril" style="grid-column:3/6;grid-row:3"><b>Proyecto 1 · Auditoría de cuentas</b></p>
+<p class="carril-nota" style="grid-column:6/9;grid-row:3">Revisa cargos y códigos contra la ficha antes del envío: menos objeciones e infracciones.</p>
+<p class="carril propio" style="grid-column:1/3;grid-row:4"><b>Proyecto 2 · Acreditación</b></p>
+<p class="carril-nota propio" style="grid-column:3/9;grid-row:4">Condición para dar GES: la atención y la ficha deben cumplir el estándar.</p>
+<p class="carril" style="grid-column:1/9;grid-row:5"><b>Proyecto 3 · Ciberseguridad.</b> Protege la ficha y la cuenta en todos los pasos; si un incidente es significativo, alerta en 3 horas.</p>
+</div>
+<p class="nota-flujo">Fuera del ranking, la pista de licencias médicas nace en la atención (paso 2), pero va por otro camino: la autorizan la isapre o la Compin.</p>
+<p class="source">Fuentes: Norma Técnica 267 de Fonasa (Diario Oficial, 18-dic-2026); EuroAmerica, ventanilla única; Res. Ex. 1G 8 (GRD); Circular IF 518 (PAD); DS&nbsp;29, art. 15; Ley 21.663, art. 9; Suseso, Circular 3895. Dónde entra cada propuesta es inferencia propia.</p>
 </section>
 <section id="mercado" class="tone" lang="es">
 <p class="eyebrow">Dónde está el mercado</p>
@@ -265,9 +305,11 @@ body{overflow:hidden;}
 <li><a href="https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-ip-n-68-modifica-version-n-6_0001-1.pdf">Superintendencia de Salud: Circular IP N°68</a></li>
 <li><a href="https://www.superdesalud.gob.cl/app/uploads/2026/03/doc_nuevo-modelo-estandar-acreditacion-4.pdf">Superintendencia de Salud: propuesta de nuevo modelo</a></li>
 <li><a href="https://www.minsal.cl/wp-content/uploads/2026/03/Orientaciones-Tecnicas-COMGES-2026-Version-1.1-FINAL-Marzo-2026.pdf">Minsal: Orientaciones Técnicas COMGES 2026</a></li>
+<li>Flujo: <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf">Norma 267</a>, <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/02/11/44373/01/2766636.pdf">Res. Ex. 1G 8</a>, <a href="https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf">Circular IF 518</a>, <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2024/04/08/43820/01/2475674.pdf">Ley 21.663</a> y <a href="https://www.suseso.gob.cl/622/w3-propertyvalue-833378.html">Circular 3895</a></li>
 </ul></div>
 <div class="col"><h3>Secundarias</h3><ul>
 <li><a href="https://www.chilecompra.gob.cl/ley-compra-agil/">ChileCompra: Compra Ágil</a></li>
+<li><a href="https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf">EuroAmerica: ventanilla única</a></li>
 <li><a href="https://www.dipres.gob.cl/597/articles-431281_doc_pdf.pdf">Dipres: proyecto de presupuestos 2027, Minsal</a></li>
 <li><a href="https://txsplus.com/2026/09/capacidades-tecnologicas-transacciones/">TXS+: capacidades tecnológicas de Rayen</a></li>
 <li><a href="https://digitalpolicyalert.org/event/46538-law-no-21855-postponed-entry-into-force-of-law-no-21719-regulating-protection-and-processing-of-personal-data-to-15-october-2027">Digital Policy Alert: Ley 21.855</a></li>

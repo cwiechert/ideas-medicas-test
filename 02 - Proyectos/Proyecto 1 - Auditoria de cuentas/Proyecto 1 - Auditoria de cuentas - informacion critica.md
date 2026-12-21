@@ -6,11 +6,11 @@ Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026
 
 ## 1. En cinco líneas
 
-- **Qué es.** Revisar cada cuenta antes de enviarla a Fonasa o a la isapre: que cada cargo tenga respaldo en la ficha, que calce con el arancel o con el paquete, y que no traiga errores que provoquen objeciones.
+- **Qué es.** Revisar cada cuenta antes de enviarla a Fonasa o a la isapre: que cada cargo tenga respaldo en la ficha, que el código no sea de mayor valor que lo realizado y que calce con el arancel o con el paquete. En las compras por GRD, que la codificación refleje lo documentado. Promete menos objeciones, rebajas y sanciones, no cobrar antes: los días de cobro son el terreno de Finapsys (sección 5).
 - **Por qué ahora.** Desde el 21-dic-2026 rige la Norma Técnica General N°267 de Fonasa. Exige respaldo para cada cobro y lista como infracción cobrar códigos de mayor valor o prestaciones no realizadas ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf)).
 - **Quién paga.** Clínicas privadas con hospitalización: 71 estaban acreditadas para atención cerrada al 30-sep-2026 ([Boletín N°3-2026](https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-acreditacion-enero-septiembre-2026-1.pdf)).
 - **Riesgo principal.** La ley restringe el acceso a la ficha clínica, incluso para el personal administrativo de la propia clínica ([Suseso, Ley 20.584 art. 13](https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html)). La base legal debe quedar resuelta antes del primer piloto.
-- **Lo que falta saber.** Qué parte del atraso en el cobro es error de la propia clínica, y cuánto pagarían por evitarlo. La mayor parte de la deuda está en Ley de Urgencia y rebases (65 % en julio de 2025), donde el atraso es la revisión y el pago del Estado (sección 4).
+- **Lo que falta saber.** Cuánto les objetan o rebajan a las clínicas por respaldo, códigos o codificación GRD, quién lo revisa hoy y cuánto pagarían por evitarlo. No hay cifras públicas en Chile (sección 8).
 
 ## 2. Reglas de cobro que hay que dominar
 
@@ -132,7 +132,7 @@ Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la cl�
 | Deuda de Fonasa con Red Dávila | $ 73 mil millones en noviembre de 2026 | [Nuevo Poder](https://www.nuevopoder.cl/fonasa-acumula-deuda-de-73-mil-mills-con-red-davila-advierten-impacto-en-sus-finanzas/) |
 | Efecto en las clínicas | La demora de Fonasa en revisar cuentas les impide hacer factoring, según el gremio | [Hora12, 30-sep-2025](https://hora12.cl/2025/09/30/crisis-de-liquidez-clinicas-privadas-elevan-el-tono-por-deuda-estatal-record-de-424-mil-millones/) |
 
-**Qué significa para el servicio (inferencia).** La mayor parte de la deuda está en canales donde el atraso es la revisión y el pago del Estado. El servicio solo acorta la parte propia: cuentas incompletas, mal codificadas o prefacturadas tarde. Los $ 476 mil millones no son el tamaño del mercado. Ofrecer factoring sobre cuentas auditadas es una hipótesis débil, porque lo que frena el factoring es la revisión de Fonasa; queda solo como pregunta de entrevista.
+**Qué significa para el servicio (inferencia).** La mayor parte de la deuda está en canales donde el atraso es la revisión y el pago del Estado. Por eso el servicio no promete acortar el plazo de cobro, sino cuentas que no se objeten ni se rebajen. Los $ 476 mil millones no son el tamaño del mercado. Ofrecer factoring sobre cuentas auditadas es una hipótesis débil, porque lo que frena el factoring es la revisión de Fonasa; queda solo como pregunta de entrevista.
 
 **Concentración (inferencia).** Seis grupos tienen el 40,3 % de las camas privadas, y los grandes tienden a construir la auditoría en casa, como RedSalud. El comprador realista es la clínica mediana o regional.
 
@@ -152,7 +152,7 @@ Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la cl�
 | Auditoras externas de cuentas | No encontré ninguna en Chile. Es ausencia de evidencia en mis búsquedas, no prueba de que no existan | — |
 | Antecedente fuera de Chile | Waystar, software de pagos de salud con unos 30.000 clientes, compró Iodine Software, que se define como "AI-powered clinical intelligence": documentación clínica y revisión previa al cobro, en más de 1.000 hospitales. Valor empresa de US$ 1.250 millones; anunciada el 23-jul-2025 y cerrada el 1-oct-2025. Waystar dijo que la compra amplía su mercado en más de 15 % | [Anuncio](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/) y [cierre](https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/) |
 
-**Dónde no compite (inferencia).** Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene, contra la ficha. Copiar a Finapsys no es viable, y la propuesta es centrar el servicio en la revisión clínica. El detalle y los cambios propuestos a la prueba están en la [investigación sobre Finapsys](<../../03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>).
+**Dónde no compite (inferencia).** Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene, contra la ficha. Copiar a Finapsys no es viable, así que el servicio se centra en la revisión clínica; el usuario aprobó el cambio el 21-dic-2026. Finapsys es un complemento: podría ser canal o socio más adelante, pero no conviene acercarse antes de validar el producto. También es la amenaza principal, porque podría sumar la revisión clínica. El detalle está en la [investigación sobre Finapsys](<../../03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>).
 
 ## 6. Precio y tamaño
 
@@ -164,7 +164,7 @@ No hay precios públicos de servicios comparables. Finapsys no publica tarifas e
 | --- | --- | --- | --- |
 | Por cuenta revisada | Tarifa fija por cuenta | El ingreso no depende de cuándo paga Fonasa | La clínica paga aunque no haya hallazgos |
 | Mensualidad por volumen | Cuota según las cuentas del mes | Ingreso predecible; base para un software más adelante | Exige un volumen estable |
-| Por éxito | Parte de lo que se deja de objetar o se cobra antes | Fácil de vender: se paga si funciona | El ingreso llega cuando paga el pagador, con su atraso, y exige medir una línea base |
+| Por éxito | Parte de las objeciones y rebajas evitadas, nunca de lo que se factura de más: cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2) | Fácil de vender: se paga si funciona | El ingreso llega cuando paga el pagador, con su atraso, y exige medir una línea base |
 | Mixto | Base fija más una parte variable | Reparte el riesgo | Más difícil de negociar |
 
 **Tamaño (supuesto).** El informe estimó US$ 1,5 a 8 millones al año: 50 a 80 clínicas que pagaran entre US$ 30 mil y 100 mil cada una. Es un cálculo plano: no distingue tamaños de clínica ni canales de pago, y los grandes grupos tienden a hacerlo en casa. Para estimarlo bien hay que medir en el piloto tres datos: clínicas alcanzables, cuentas por mes y precio por cuenta.
@@ -185,7 +185,9 @@ Esta sección es inferencia.
 
 | Pregunta | Por qué importa | Cómo cerrarla |
 | --- | --- | --- |
-| ¿Qué parte del atraso es error de la propia clínica? | Si es poca, el servicio no acorta el plazo de cobro | 10 entrevistas y un diagnóstico pagado de cuentas en 3 clínicas |
+| ¿Cuánto les objetan o rebajan por respaldo, códigos, recargos o codificación GRD? | Es lo que el servicio promete evitar: si es poco, no hay negocio. No hay cifras públicas en Chile | 10 entrevistas y un diagnóstico pagado de cuentas en 3 clínicas |
+| ¿Quién revisa hoy el respaldo clínico antes de enviar la cuenta? | Si ya lo hace un equipo propio o un tercero, no hay espacio | Entrevistas |
+| ¿Usan Finapsys u otro software de cobro, y qué no les resuelve? | Separa al complemento del sustituto | Entrevistas |
 | ¿Puede un auditor externo revisar fichas o registros de respaldo? | Define cómo se diseña el servicio | Informe de un abogado de salud antes del piloto |
 | ¿Cuánto pagarían y con qué modelo? | Todo el tamaño de mercado es un supuesto | Pilotos pagados con 2 o 3 clínicas |
 | ¿Hay demanda de revisión de codificación GRD? | Sería un segundo producto | Preguntar a clínicas con convenios GRD de Fonasa |

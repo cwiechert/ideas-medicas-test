@@ -2,13 +2,13 @@
 
 Versión 2 · 21 de diciembre de 2026
 
-> Esta versión corrige la del mismo día tras una revisión externa (Gemini), verificada punto por punto contra las fuentes. El orden de las alternativas no cambió. Ese mismo día se revisó un segundo documento externo, con una comparación con la OCDE y cinco espacios para emprender, y el orden tampoco cambió ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Después se siguieron los pagadores vecinos y se buscaron oportunidades nuevas: apareció una pista en licencias médicas, que queda fuera del ranking, y el orden no cambió ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). Por último se revisó si se puede competir con Finapsys: copiarla no es viable, y la alternativa 1 solo tiene espacio como revisión clínica de las cuentas ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Los cambios están al final, en "Cambios de esta versión". La copia en línea ([Claude](https://claude.ai/artifact/7SnKGEXUrzVX6MRSCy3t2o)) quedó en la versión 1: la de referencia es este archivo.
+> Esta versión corrige la del mismo día tras una revisión externa (Gemini), verificada punto por punto contra las fuentes. El orden de las alternativas no cambió. Ese mismo día se revisó un segundo documento externo, con una comparación con la OCDE y cinco espacios para emprender, y el orden tampoco cambió ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Después se siguieron los pagadores vecinos y se buscaron oportunidades nuevas: apareció una pista en licencias médicas, que queda fuera del ranking, y el orden no cambió ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). Por último se revisó si se puede competir con Finapsys: copiarla no es viable, y la alternativa 1 solo tiene espacio como revisión clínica de las cuentas ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Con aprobación del usuario, su promesa pasó de cobrar antes a evitar objeciones. Los cambios están al final, en "Cambios de esta versión". La copia en línea ([Claude](https://claude.ai/artifact/7SnKGEXUrzVX6MRSCy3t2o)) quedó en la versión 1: la de referencia es este archivo.
 
 **Marcas.** [Supuesto]: número propio, sin validar. [Inferencia]: conclusión mía a partir de la evidencia. [Solo búsqueda]: visto en resultados de búsqueda, sin abrir la página. Lo que no lleva marca está en la fuente enlazada. Los términos técnicos se explican en el anexo final.
 
 ## Resumen
 
-La alternativa más viable sigue siendo auditar las cuentas hospitalarias antes de enviarlas a Fonasa o a las isapres, partiendo como servicio. Es la única de las tres con pagos a terceros cerca: más de 20 clientes le pagan a [Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) por gestionar el ciclo de cobro, y la Mutual de Seguridad externaliza su codificación GRD. Nadie demostró todavía pagar por lo que este servicio agrega: revisar contra la ficha el respaldo y la codificación antes del envío. Copiar a Finapsys no sería viable ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Tiene además dos límites: los compradores son unas decenas de clínicas, y la mayor parte de la deuda que reclaman depende del pagador, no de errores que el servicio pueda corregir.
+La alternativa más viable sigue siendo auditar las cuentas hospitalarias antes de enviarlas a Fonasa o a las isapres, partiendo como servicio. Es la única de las tres con pagos a terceros cerca: más de 20 clientes le pagan a [Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) por gestionar el ciclo de cobro, y la Mutual de Seguridad externaliza su codificación GRD. Nadie demostró todavía pagar por lo que este servicio agrega: revisar contra la ficha el respaldo y la codificación antes del envío. Copiar a Finapsys no sería viable ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)), así que el servicio promete evitar objeciones, rebajas y sanciones, no cobrar antes: la mayor parte de la deuda que reclaman las clínicas depende del pagador. Tiene además dos límites: los compradores son unas decenas de clínicas, y no hay cifras públicas de cuánto objetan Fonasa y las isapres en Chile.
 
 | Puesto | Alternativa | Por qué ese lugar |
 | --- | --- | --- |
@@ -22,9 +22,9 @@ Las tres se ordenaron por su viabilidad propia, no por el perfil de quien las in
 
 ## Alternativa 1: auditoría de cuentas hospitalarias antes del envío
 
-Es la alternativa más viable: hay pagos a terceros en lo vecino y, desde el 21-dic-2026, Fonasa exige respaldo para cada cobro. Su techo es bajo, y el servicio solo acorta la parte del atraso que es de la clínica.
+Es la alternativa más viable: hay pagos a terceros en lo vecino y, desde el 21-dic-2026, Fonasa exige respaldo para cada cobro. Su techo es bajo. Promete menos objeciones, rebajas y sanciones, y una codificación correcta. No promete cobrar antes, porque los días de cobro son el terreno de Finapsys y la mayor parte del atraso depende del pagador [Inferencia].
 
-El servicio revisa cada cuenta antes de enviarla a Fonasa o a la isapre. Comprueba que cada cargo tenga respaldo en la ficha, que calce con el arancel o con el paquete PAD y que no traiga errores que provoquen objeciones. Parte con auditoras expertas apoyadas por software y automatiza lo repetible.
+El servicio revisa cada cuenta antes de enviarla a Fonasa o a la isapre. Comprueba que cada cargo tenga respaldo en la ficha, que el código no sea de mayor valor que lo realizado y que calce con el arancel o con el paquete PAD. En las compras por GRD, revisa además que la codificación refleje lo documentado. Parte con auditoras expertas apoyadas por software y automatiza lo repetible. No mueve la cuenta por los pagadores, que es lo que vende Finapsys: es un complemento de ese servicio [Inferencia].
 
 ### Por dónde le pagan a una clínica
 
@@ -56,7 +56,7 @@ La deuda del Estado con las clínicas llegó a $ 476 mil millones en enero de 20
 **Qué significa para el servicio** [Inferencia].
 
 - La mayor parte de la deuda está en canales donde el atraso es la revisión y el pago del Estado.
-- El servicio solo acorta la parte propia: cuentas incompletas, mal codificadas o prefacturadas tarde. Ninguna fuente mide esa parte.
+- Por eso el servicio no promete acortar el plazo de cobro. Promete cuentas que no se objeten ni se rebajen: respaldo completo y códigos correctos. Ninguna fuente pública mide cuánto objetan Fonasa y las isapres en Chile.
 - Los $ 476 mil millones no son el tamaño del mercado del servicio.
 - Ofrecer factoring sobre cuentas auditadas es una hipótesis débil, porque el factoring lo frena justamente la revisión de Fonasa. Queda solo como pregunta de entrevista.
 
@@ -78,7 +78,7 @@ La deuda del Estado con las clínicas llegó a $ 476 mil millones en enero de 20
 
 - Hay pagos a terceros en lo vecino. Finapsys procesa unos US$ 90 millones al mes en cuentas para más de 20 clientes ([DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)), y la Mutual de Seguridad externaliza su codificación GRD. Por la revisión clínica previa, que es lo que agrega este servicio, no encontré pagos a terceros en Chile.
 - Se puede partir sin integrarse a los sistemas de la clínica: Finapsys ofrece su servicio con "no requiere integración" y piloto gratis ([Finapsys](https://www.finapsys.cl/)).
-- El valor se mide en días y pesos: un cliente de Finapsys reporta 75 % menos plazo para digitar coberturas y emitir facturas a isapres ([Finapsys](https://www.finapsys.cl/)).
+- El valor se mide cuenta por cuenta, en pesos objetados o rebajados y por causa [Inferencia]. Los días de cobro, en cambio, dependen sobre todo del pagador y son el terreno de Finapsys.
 
 **Debilidades**
 
@@ -100,6 +100,7 @@ La deuda del Estado con las clínicas llegó a $ 476 mil millones en enero de 20
 - El atraso parece ser sobre todo del pagador [Inferencia]: el 65 % de la deuda de julio de 2025 era Ley de Urgencia y rebases, y la deuda "exigible" incluye cuentas que Fonasa aún revisa ([La Tercera](https://www.latercera.com/pulso/noticia/clinicas-alertan-por-fuerte-aumento-en-ultimos-dos-meses-de-la-deuda-que-el-estado-mantiene-con-ellas-apuntan-a-hacienda/)). Fonasa le debía $ 73 mil millones solo a Red Dávila en noviembre de 2026 ([Nuevo Poder](https://www.nuevopoder.cl/fonasa-acumula-deuda-de-73-mil-mills-con-red-davila-advierten-impacto-en-sus-finanzas/)).
 - Una cuenta impecable igual espera la revisión de Fonasa, y esa demora impide el factoring, según el gremio ([Hora12](https://hora12.cl/2025/09/30/crisis-de-liquidez-clinicas-privadas-elevan-el-tono-por-deuda-estatal-record-de-424-mil-millones/)).
 - Los grandes lo construyen en casa: RedSalud pasó de auditar 200 fichas en seis semanas a 750 en cinco días ([RedSalud, 9-dic-2026](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial)).
+- Finapsys podría sumar la revisión clínica [Inferencia]. Se presenta como "la solución completa al ciclo de ingresos de cuentas hospitalarias" ([Finapsys](https://www.finapsys.cl/)) y tiene clientes, equipo y capital ([DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)). En Estados Unidos, la empresa de pagos Waystar compró en 2025 a Iodine, que hace revisión clínica previa al cobro ([Waystar](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/)).
 - Presupuestos apretados: Fonasa reajustó su arancel de Libre Elección en 1,77 %, la mitad de la inflación de 2025 ([La Tercera](https://www.latercera.com/pulso/noticia/fonasa-publica-reajuste-de-arancel-de-prestaciones-para-las-clinicas-cubre-la-mitad-de-la-inflacion-del-ano-pasado/)) [Solo búsqueda].
 
 ### Precio, tamaño y capital de trabajo
@@ -110,7 +111,7 @@ No hay precios públicos de servicios comparables: Finapsys no publica tarifas (
 | --- | --- | --- | --- |
 | Por cuenta revisada | Tarifa fija por cuenta | El ingreso no depende de cuándo paga Fonasa | La clínica paga aunque no haya hallazgos |
 | Mensualidad por volumen | Cuota según las cuentas del mes | Ingreso predecible; base para un software más adelante | Exige un volumen estable |
-| Por éxito | Parte de lo que se deja de objetar o se cobra antes | Fácil de vender: se paga si funciona | El ingreso llega cuando paga el pagador, con su atraso, y exige medir una línea base |
+| Por éxito | Parte de las objeciones y rebajas evitadas, nunca de lo que se factura de más: cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2) | Fácil de vender: se paga si funciona | El ingreso llega cuando paga el pagador, con su atraso, y exige medir una línea base |
 | Mixto | Base fija más una parte variable | Reparte el riesgo | Más difícil de negociar |
 
 **Tamaño** [Supuesto]. La versión 1 estimó US$ 1,5 a 8 millones al año: 50 a 80 clínicas que pagaran entre US$ 30 mil y 100 mil cada una. Es un cálculo plano. No distingue tamaños de clínica ni canales de pago, y los seis grupos grandes tienden a hacerlo en casa. Para estimarlo bien hay que medir en el piloto tres datos: clínicas alcanzables, cuentas por mes y precio por cuenta.
@@ -279,13 +280,13 @@ La alternativa 1 gana porque es la que más se acerca a tres cosas: pagos a terc
 | Criterio | 1. Auditoría de cuentas | 2. Acreditación 2028 | 3. Ciberseguridad |
 | --- | --- | --- | --- |
 | ¿El comprador ya paga por algo así? | En lo vecino: más de 20 clientes pagan a Finapsys por el ciclo de cobro, y la Mutual externaliza su codificación GRD. Por la revisión clínica previa, sin pruebas | Sin pruebas: no encontré compras de asesoría | Hay oferta establecida de empresas de seguridad y abogados; no vi contratos con prestadores de salud |
-| Plata en juego | $ 476 mil millones de deuda a enero de 2026, concentrada en Ley de Urgencia y rebases. La parte que es error de la clínica no está medida | El costo de cumplir; no recupera plata | Multas de hasta 40.000 UTM para un OIV y el costo de una filtración |
+| Plata en juego | Lo que objetan o rebajan Fonasa y las isapres, que no está medido en Chile. Los $ 476 mil millones de deuda (enero de 2026) no son ese mercado: se concentran en Ley de Urgencia y rebases | El costo de cumplir; no recupera plata | Multas de hasta 40.000 UTM para un OIV y el costo de una filtración |
 | Detonante | Norma 267 (21-dic-2026), PAD (1-dic-2026) y más compras públicas a privados en 2027 | 1-jul-2028 | Ley vigente; datos personales desde el 15-oct-2027 |
 | Compradores | Unas decenas: 71 clínicas acreditadas; seis grupos con el 40,3 % de las camas | Cientos de CESFAM públicos; entre los privados, solo odontología y anatomía patológica, sin contar | 114 prestadores OIV más los de la segunda etapa, y clínicas y centros con deberes básicos |
 | Competencia | Finapsys en el ciclo de cobro, que podría sumar la revisión clínica, y equipos internos de los grandes grupos | El apoyo gratuito de los Servicios de Salud | Empresas de seguridad, estudios de abogados y proveedores de ficha |
 | Tamaño en Chile [Supuesto] | US$ 1,5 a 8 millones al año, cálculo plano por validar | US$ 0,7 a 1 millón al año en el sector público | US$ 4,6 a 13,7 millones al año, compartido con proveedores establecidos |
 | Tiempo al primer ingreso [Inferencia] | Corto: se puede partir como servicio, sin integrarse | Corto por Compra Ágil, pero con montos chicos y plata pública | Largo: exige credenciales, referencias y monitoreo |
-| Quién controla el resultado [Inferencia] | En parte el pagador: la deuda se concentra en Ley de Urgencia y rebases, y Fonasa revisa antes de pagar | El Estado: fija la fecha y da apoyo gratis | El cliente, que ya tiene proveedores conocidos |
+| Quién controla el resultado [Inferencia] | En parte el pagador, que decide qué objeta y cuándo paga. La clínica controla el respaldo y los códigos que envía | El Estado: fija la fecha y da apoyo gratis | El cliente, que ya tiene proveedores conocidos |
 
 **Por qué no la 2.** Tiene la mejor fecha, pero nadie demostró que pague a un tercero, la mayoría de los compradores son públicos y, entre los privados, 2028 solo suma odontología y anatomía patológica. Subiría si esos prestadores o los municipios demuestran en entrevistas que pagan por ayuda.
 
@@ -335,14 +336,16 @@ Ninguna prueba requiere escribir código. Cada una tiene umbrales fijados antes 
 
 - Entrevistar a 10 clínicas medianas o regionales, en sus áreas de finanzas, facturación y contraloría médica. Preguntar:
   - qué parte de lo que cobran va por Libre Elección, Ley de Urgencia, GRD e isapres;
-  - cuántas cuentas les objetan, por canal y por causa;
+  - cuánto les objetan o rebajan, por pagador y por causa: respaldo, códigos, recargos o codificación GRD;
+  - quién revisa hoy el respaldo clínico antes de enviar la cuenta;
+  - si usan Finapsys u otro software de cobro, y qué no les resuelve;
   - qué modelo de cobro aceptarían: por cuenta, mensualidad o por éxito;
   - si usarían factoring con cuentas auditadas, solo como pregunta.
 - Seguir solo si se cumple todo esto:
-  - al menos 5 atribuyen un tercio o más del plazo de cobro a su propio proceso;
-  - como máximo 3 usan Finapsys;
+  - al menos 5 cuantifican objeciones o rebajas por respaldo, códigos, recargos o codificación GRD;
+  - como máximo 3 ya tienen cubierta la revisión clínica previa, con equipo propio o con un tercero;
   - al menos 2 firman un piloto pagado.
-- Partir con un diagnóstico de cuentas vendido a tres clínicas. Mide los días entre el alta y la factura, los días entre la factura y el pago (por pagador) y las objeciones por causa. No encontré esa medición publicada.
+- Partir con un diagnóstico de cuentas vendido a tres clínicas. Mide las objeciones y rebajas por pagador y por causa, y las cuentas enviadas sin respaldo completo o con códigos que no calzan con la ficha. No encontré esa medición publicada.
 - Firmar un contrato de encargo de datos antes de tocar el primer archivo: la ficha es reservada ([Suseso, Ley 20.584](https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html)) y los códigos de una cuenta revelan diagnósticos.
 
 **Alternativa 2: acreditación 2028**
@@ -371,7 +374,7 @@ Ninguna prueba requiere escribir código. Cada una tiene umbrales fijados antes 
 ## Lo que no está verificado
 
 - **Odontología y anatomía patológica.** No sé cuántos de esos prestadores dan GES.
-- **Error propio en el cobro.** Ninguna fuente mide qué parte del atraso es error de la clínica.
+- **Error propio en el cobro.** Ninguna fuente mide qué parte del atraso es error de la clínica. Por eso el servicio ya no promete acortar el plazo de cobro.
 - **Desglose de la deuda a enero de 2026.** La composición (65 % Ley de Urgencia y rebases) es de julio de 2025.
 - **Ausencias.** No encontré compras municipales de asesoría en acreditación, ni software chileno de acreditación, ni empresas externas de auditoría de cuentas hospitalarias. Es ausencia de evidencia en mis búsquedas, no prueba de que no existan.
 - **Cifra de la revisión externa que no encontré.** Que en 2025 los egresos de beneficiarios de Fonasa en clínicas privadas (293.071) superaron a los de isapres (272.745). Dos búsquedas, una de ellas extendida, no dieron con ninguna fuente. No se usa.
@@ -547,3 +550,5 @@ Respecto de la versión 1, del mismo día:
   - Nuevo: quién pagaría por arreglar cada problema del segundo documento externo ([verificación, sección 5](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Casi todo lo paga el Estado, que compra atención y no gestión. Lo que hoy se paga a terceros se concentra en la cuenta entre el prestador y quien paga. El orden no cambió, y la alternativa 1 suma dos compradores vecinos posibles: Fonasa y la codificación GRD.
   - Nuevo: seguimiento de los pagadores vecinos y búsqueda de oportunidades nuevas ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). Corrige el punto anterior: la licitación de Fonasa de 2021 quedó desierta, así que Fonasa sale como comprador vecino y queda solo la codificación GRD. Las aseguradoras complementarias revisan la cuenta después de la isapre, pero no encontré que paguen a terceros. Apareció una pista nueva, el control de licencias médicas para isapres (Circular 3895 de la Suseso), que queda abierta y fuera del ranking. Se sumaron dos ideas descartadas. El orden no cambió.
   - Nuevo: ¿se puede competir con Finapsys? ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Copiarla no es viable: trabaja con clínicas grandes, crece 10 % al mes y ofrece piloto gratis sin integración. Su sitio no ofrece revisión clínica. Corrige "el comprador ya paga": se apoyaba en Finapsys, que vende el ciclo de cobro, y por la revisión clínica previa no hay pagos a terceros probados, salvo la codificación GRD. El orden no cambió, pero la alternativa 1 queda primera por menos margen.
+  - Aplicado con aprobación del usuario: la alternativa 1 cambia de promesa. Ya no ofrece cobrar antes, sino evitar objeciones, rebajas y sanciones, con una codificación correcta. La prueba de seis semanas mide objeciones por causa, con dos umbrales nuevos y dos preguntas más, y el cobro por éxito queda limitado a objeciones evitadas (Norma 267, b.2). Finapsys pasa a ser un complemento y la amenaza principal. El orden no cambió.
+  - Las tres presentaciones suman una lámina con el recorrido de una prestación, de la admisión al archivo, y dónde entra cada alternativa. Los pasos salen de la Norma 267 y de la ventanilla única de EuroAmerica; la ubicación de cada alternativa es inferencia.

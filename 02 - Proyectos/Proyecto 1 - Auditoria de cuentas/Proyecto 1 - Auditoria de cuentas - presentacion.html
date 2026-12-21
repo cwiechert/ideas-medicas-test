@@ -65,6 +65,23 @@ th+th,td+td{padding-left:40px;}
 .step h3{margin-bottom:12px;}
 .links{display:flex;gap:64px;margin-top:40px;}
 .links ul{font-size:24px;}
+.flujo{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:12px;row-gap:12px;margin-top:32px;}
+.flujo .etapa{font-size:20px;line-height:1.3;font-weight:600;color:var(--muted);padding-bottom:8px;border-bottom:3px solid #C3CBC6;margin-bottom:10px;}
+.paso{position:relative;margin-bottom:14px;}
+.paso::after{content:"";position:absolute;top:19px;left:48px;right:-4px;height:3px;background:#C3CBC6;}
+.paso::before{content:"";position:absolute;top:13px;right:-11px;border-left:10px solid #C3CBC6;border-top:8px solid transparent;border-bottom:8px solid transparent;}
+.paso.ultimo::after,.paso.ultimo::before{display:none;}
+.paso .n{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;font-family:'Space Grotesk',Arial,sans-serif;font-size:22px;font-weight:700;margin-bottom:14px;}
+.paso.fuera .n{background:#AEB7B2;}
+.paso h3{font-size:24px;line-height:1.15;min-height:56px;margin-bottom:8px;}
+.paso p{font-size:21px;line-height:1.3;}
+.carril{font-size:22px;line-height:1.3;border-radius:10px;padding:12px 18px;background:#DCE1DB;color:var(--dark);align-self:center;}
+.carril.propio{background:var(--accent);color:#fff;}
+.carril.vecino{background:transparent;border:2px dashed var(--muted);padding:10px 16px;}
+.carril-nota{font-size:22px;line-height:1.3;color:var(--muted);align-self:center;padding:0 4px;}
+.carril-nota.propio{color:var(--dark);}
+.carril-nota.izq{text-align:right;}
+.nota-flujo{font-size:22px;line-height:1.3;color:var(--muted);margin-top:20px;}
 
 
 html,body{margin:0;padding:0;background:#0b1115;}
@@ -107,17 +124,42 @@ body{overflow:hidden;}
 </section>
 <section id="problema" class="tone" lang="es">
 <p class="eyebrow">El problema</p>
-<h2>A las clínicas les pagan tarde, y una parte del atraso es propia</h2>
+<h2>El atraso depende del pagador; el respaldo, de la clínica</h2>
 <div class="nums">
 <div class="num"><p class="big">476</p><p>mil millones de pesos debía el Estado a las clínicas privadas en enero de 2026.</p></div>
 <div class="num"><p class="big">65 %</p><p>de la deuda de julio de 2025 era Ley de Urgencia y rebases: su pago depende de la revisión de Fonasa.</p></div>
-<div class="num"><p class="big">75 %</p><p>menos plazo para facturar a isapres reporta un cliente de Finapsys: la parte propia sí se acorta.</p></div>
+<div class="num"><p class="big">5 días</p><p>hábiles, como máximo, para enviar la ficha cuando Fonasa la pide. Sin respaldo, Fonasa no paga.</p></div>
 </div>
-<p class="source">Fuentes: Puranoticia (deuda a enero de 2026, según Clínicas de Chile); La Tercera, 5-sep-2025 (composición de la deuda); sitio de Finapsys (testimonio de un cliente).</p>
+<p class="source">Fuentes: Puranoticia (deuda a enero de 2026, según Clínicas de Chile); La Tercera, 5-sep-2025 (composición de la deuda); Diario Oficial, 18-dic-2026 (Norma Técnica 267, títulos V y VII).</p>
 </section>
 <section id="idea" class="statement" lang="es">
-<h2>La oportunidad no es cobrar la deuda vieja: es que el proceso propio de la clínica no agregue días ni objeciones.</h2>
-<p>Respaldo completo, códigos correctos y ningún cargo duplicado antes de cada envío.</p>
+<h2>La oportunidad no es cobrar antes: es que la cuenta no se objete, no se rebaje ni termine en sanción.</h2>
+<p>Respaldo completo, códigos que calcen con la ficha y codificación GRD correcta antes de cada envío. Los días de cobro son el terreno de Finapsys.</p>
+</section>
+<section id="flujo" lang="es">
+<p class="eyebrow">El recorrido de una prestación</p>
+<h2>La auditoría entra antes del envío, no en el cobro</h2>
+<div class="flujo">
+<p class="etapa" style="grid-column:1/6;grid-row:1">En el prestador, antes del envío</p>
+<p class="etapa" style="grid-column:6/9;grid-row:1">Después del envío</p>
+<div class="paso fuera" style="grid-row:2"><span class="n">1</span><h3>Admisión</h3><p>Paciente, previsión y cobertura.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">2</span><h3>Atención y ficha</h3><p>Cada prestación se anota en la ficha al darla.</p></div>
+<div class="paso" style="grid-row:2"><span class="n">3</span><h3>Cargos a la cuenta</h3><p>Cama, pabellón, honorarios, fármacos e insumos.</p></div>
+<div class="paso" style="grid-row:2"><span class="n">4</span><h3>Alta y codificación</h3><p>Diagnósticos y códigos. En GRD, el grupo fija el monto.</p></div>
+<div class="paso" style="grid-row:2"><span class="n">5</span><h3>Cierre y prefactura</h3><p>Según arancel, convenio o PAD. Va a Fonasa o a la isapre.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">6</span><h3>Revisión del pagador</h3><p>La isapre o Fonasa revisan. Sin respaldo, Fonasa no paga.</p></div>
+<div class="paso fuera" style="grid-row:2"><span class="n">7</span><h3>Pago y copago</h3><p>Paga el pagador, después el seguro; el paciente, su copago.</p></div>
+<div class="paso fuera ultimo" style="grid-row:2"><span class="n">8</span><h3>Archivo y fiscalización</h3><p>Respaldo 5 años y ficha 15. Fonasa fiscaliza y sanciona.</p></div>
+<p class="carril propio" style="grid-column:3/6;grid-row:3"><b>Proyecto 1 · Auditoría de cuentas</b></p>
+<p class="carril-nota propio" style="grid-column:6/9;grid-row:3">Revisa cargos y códigos contra la ficha antes del envío: menos objeciones e infracciones.</p>
+<p class="carril" style="grid-column:1/3;grid-row:4"><b>Proyecto 2 · Acreditación</b></p>
+<p class="carril-nota" style="grid-column:3/9;grid-row:4">Condición para dar GES: la atención y la ficha deben cumplir el estándar.</p>
+<p class="carril" style="grid-column:1/9;grid-row:5"><b>Proyecto 3 · Ciberseguridad.</b> Protege la ficha y la cuenta en todos los pasos; si un incidente es significativo, alerta en 3 horas.</p>
+<p class="carril-nota izq" style="grid-column:1/5;grid-row:6">Ya se vende; su sitio no ofrece revisión clínica.</p>
+<p class="carril vecino" style="grid-column:5/8;grid-row:6"><b>Finapsys</b> · ciclo de cobro con los pagadores</p>
+</div>
+<p class="nota-flujo">Fuera del ranking, la pista de licencias médicas nace en la atención (paso 2), pero va por otro camino: la autorizan la isapre o la Compin.</p>
+<p class="source">Fuentes: Norma Técnica 267 de Fonasa (Diario Oficial, 18-dic-2026); EuroAmerica, ventanilla única; Res. Ex. 1G 8 (GRD); Circular IF 518 (PAD); DS&nbsp;29, art. 15; Ley 21.663, art. 9; Suseso, Circular 3895; DF y sitio de Finapsys. Dónde entra cada propuesta es inferencia propia.</p>
 </section>
 <section id="porque-ahora" lang="es">
 <p class="eyebrow">Por qué ahora</p>
@@ -183,14 +225,14 @@ body{overflow:hidden;}
 </section>
 <section id="competencia" class="tone" lang="es">
 <p class="eyebrow">Competencia</p>
-<h2>Un actor directo y los equipos internos de los grandes</h2>
+<h2>Un vecino en el cobro y los equipos internos de los grandes</h2>
 <div class="cards">
 <div class="card"><h3>Finapsys</h3><p>Ciclo de cobro con IA: más de 20 clientes, entre ellos clínicas grandes, y crece 10 % al mes. Piloto gratis y sin integración. Su sitio no ofrece revisión clínica.</p></div>
 <div class="card"><h3>Equipos internos</h3><p>RedSalud creó su propia IA de contraloría médica: pasó de revisar 200 fichas en seis semanas a 750 en cinco días.</p></div>
-<div class="card"><h3>Auditoras externas</h3><p>No encontré ninguna en Chile. Es ausencia de evidencia en las búsquedas, no prueba de que no existan.</p></div>
+<div class="card"><h3>Revisión clínica</h3><p>No encontré quien la venda en Chile. En EE.UU., la empresa de pagos Waystar compró en 2025 a Iodine, que la hace.</p></div>
 </div>
-<p class="callout">Hipótesis a validar: el espacio está en clínicas medianas y regionales que no construyen en casa y no usan Finapsys.</p>
-<p class="source">Fuentes: DF, 1-nov-2025, y sitio de Finapsys, leído el 21-dic-2026; RedSalud, 9 de diciembre de 2026.</p>
+<p class="callout"><b>Posición:</b> la revisión clínica que Finapsys no ofrece, para clínicas medianas y regionales. Finapsys es un complemento, y la amenaza principal si la suma.</p>
+<p class="source">Fuentes: DF, 1-nov-2025, y sitio de Finapsys, leído el 21-dic-2026; RedSalud, 9 de diciembre de 2026; Waystar, 23-jul-2025.</p>
 </section>
 <section id="riesgo-datos" lang="es">
 <p class="eyebrow">Riesgo principal</p>
@@ -212,22 +254,22 @@ body{overflow:hidden;}
 <div class="cards">
 <div class="card"><h3>Por cuenta revisada</h3><p>Tarifa fija por cuenta. Fácil de medir, pero cobra aunque no haya hallazgos.</p></div>
 <div class="card"><h3>Mensualidad</h3><p>Según el volumen de cuentas. Da un ingreso predecible.</p></div>
-<div class="card"><h3>Por éxito</h3><p>Alinea incentivos, pero se cobra cuando paga Fonasa, con su atraso: exige más capital de trabajo.</p></div>
+<div class="card"><h3>Por éxito</h3><p>Solo sobre objeciones evitadas, nunca sobre lo facturado de más (b.2). Llega con el atraso del pagador.</p></div>
 </div>
 <div class="cols">
 <div class="col"><p class="big">US$ 1,5 a 8 M</p><p>al año, si 50 a 80 clínicas pagaran entre US$ 30 mil y 100 mil. Supuesto propio y plano: hay que medirlo en el piloto.</p></div>
 <div class="col"><p class="big">40,3 %</p><p>de las camas privadas está en seis grupos, que tienden a hacerlo en casa: el comprador realista es la clínica mediana o regional.</p></div>
 </div>
-<p class="source">Fuentes: supuesto propio (informe de las tres alternativas); La Tercera (participación en camas privadas; la suma es propia).</p>
+<p class="source">Fuentes: supuesto propio (informe de las tres alternativas); La Tercera (participación en camas privadas; la suma es propia); Norma Técnica 267 (infracción b.2).</p>
 </section>
 <section id="foda" lang="es">
 <p class="eyebrow">FODA</p>
 <h2>Pagan por lo vecino, pero hay pocos compradores</h2>
 <div class="foda">
-<div class="quad"><h3>Fortalezas</h3><ul><li>Pagan a terceros por lo vecino: el ciclo de cobro (Finapsys) y la codificación GRD.</li><li>Se puede partir sin integrarse a los sistemas de la clínica.</li><li>El valor se mide en días de cobro y en pesos objetados.</li></ul></div>
+<div class="quad"><h3>Fortalezas</h3><ul><li>Pagan a terceros por lo vecino: el ciclo de cobro (Finapsys) y la codificación GRD.</li><li>Se puede partir sin integrarse a los sistemas de la clínica.</li><li>El valor se mide en pesos objetados o rebajados, cuenta por cuenta.</li></ul></div>
 <div class="quad"><h3>Debilidades</h3><ul><li>Pocos compradores: 71 clínicas; seis grupos tienen el 40 % de las camas.</li><li>El acceso a la ficha está restringido por ley.</li><li>Exige dominar reglas de cobro detalladas.</li></ul></div>
 <div class="quad"><h3>Oportunidades</h3><ul><li>Norma 267: sin respaldo no hay pago, y Fonasa revisa de oficio.</li><li>Paquetes PAD en las isapres desde el 1 de diciembre de 2026.</li><li>Más compras públicas a privados en 2027, incluidas compras pagadas por GRD.</li></ul></div>
-<div class="quad"><h3>Amenazas</h3><ul><li>65 % de la deuda era Ley de Urgencia y rebases: depende de Fonasa.</li><li>Los grandes grupos lo construyen en casa.</li><li>Una cuenta impecable igual espera si Fonasa no la revisa.</li></ul></div>
+<div class="quad"><h3>Amenazas</h3><ul><li>65 % de la deuda era Ley de Urgencia y rebases: depende de Fonasa.</li><li>Los grandes grupos lo construyen en casa.</li><li>Finapsys podría sumar la revisión clínica.</li></ul></div>
 </div>
 <p class="source">Fuentes: las de las láminas anteriores; el detalle de cada punto está en el informe de las tres alternativas.</p>
 </section>
@@ -235,20 +277,21 @@ body{overflow:hidden;}
 <p class="eyebrow">Propuesta de prueba</p>
 <h2>Probarlo en seis semanas, sin escribir código</h2>
 <div class="steps">
-<div class="step"><h3>Semanas 1 y 2</h3><p>Entrevistar a 10 clínicas medianas o regionales, en finanzas y facturación.</p></div>
+<div class="step"><h3>Semanas 1 y 2</h3><p>Entrevistar a 10 clínicas medianas o regionales, en finanzas, facturación y contraloría médica.</p></div>
 <div class="step"><h3>Semanas 2 y 3</h3><p>Informe legal y contrato de tratamiento de datos, antes de tocar un archivo.</p></div>
-<div class="step"><h3>Semanas 3 a 6</h3><p>Diagnóstico pagado en 3 clínicas: días del alta a la factura y de la factura al pago, y objeciones por causa.</p></div>
+<div class="step"><h3>Semanas 3 a 6</h3><p>Diagnóstico pagado en 3 clínicas: objeciones y rebajas por pagador y por causa, y cuentas sin respaldo completo.</p></div>
 </div>
 <p class="callout"><b>Antes de partir:</b> sumar como socio a un auditor de cuentas médicas. Las reglas de cobro no se aprenden en internet.</p>
-<p class="callout"><b>Seguir solo si</b> al menos 5 de las 10 atribuyen un tercio o más del plazo de cobro a su propio proceso, como máximo 3 usan Finapsys y al menos 2 firman un piloto pagado.</p>
+<p class="callout"><b>Seguir solo si</b> al menos 5 de las 10 cuantifican objeciones o rebajas por respaldo, códigos o GRD; como máximo 3 ya tienen cubierta la revisión clínica, y al menos 2 firman un piloto pagado.</p>
 <p class="source">Umbrales propuestos en el informe de las tres alternativas; se pueden ajustar antes de empezar.</p>
 </section>
 <section id="preguntas" lang="es">
 <p class="eyebrow">Lo que falta saber</p>
-<h2>Cinco preguntas abiertas y cómo cerrarlas</h2>
+<h2>Seis preguntas abiertas y cómo cerrarlas</h2>
 <table>
 <tr><th style="width:56%">Pregunta</th><th>Cómo cerrarla</th></tr>
-<tr><td>¿Qué parte del atraso es error de la propia clínica?</td><td>Entrevistas y diagnóstico pagado</td></tr>
+<tr><td>¿Cuánto les objetan o rebajan por respaldo, códigos o GRD?</td><td>Entrevistas y diagnóstico pagado</td></tr>
+<tr><td>¿Quién revisa hoy el respaldo, y qué no les resuelve Finapsys?</td><td>Entrevistas</td></tr>
 <tr><td>¿Puede un auditor externo revisar fichas o respaldos?</td><td>Informe de un abogado de salud</td></tr>
 <tr><td>¿Cuánto pagarían, y con qué modelo de cobro?</td><td>Pilotos pagados con 2 o 3 clínicas</td></tr>
 <tr><td>¿Hay demanda de revisión de codificación GRD?</td><td>Clínicas con convenios GRD de Fonasa</td></tr>
@@ -268,10 +311,11 @@ body{overflow:hidden;}
 <li><a href="https://www.superdesalud.gob.cl/app/uploads/2025/12/monografia-ficha-clinica-2025-3.pdf">Superintendencia de Salud: Monografía de ficha clínica</a></li>
 <li><a href="https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html">Suseso: Ley 20.584, artículo 13</a></li>
 <li><a href="https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/13/44023/01/2583630.pdf">Ley 21.719, de protección de datos personales</a></li>
+<li>Flujo: <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/01/16/44350/01/2748196.pdf">DS 29</a>, <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2024/04/08/43820/01/2475674.pdf">Ley 21.663</a> y <a href="https://www.suseso.gob.cl/622/w3-propertyvalue-833378.html">Suseso: Circular 3895</a></li>
 </ul></div>
 <div class="col"><h3>Secundarias</h3><ul>
 <li><a href="https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas">DF: Finapsys</a> y <a href="https://www.finapsys.cl/">sitio de Finapsys</a></li>
-<li><a href="https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial">RedSalud: contraloría médica con IA</a></li>
+<li><a href="https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial">RedSalud: contraloría médica con IA</a> y <a href="https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/">Waystar: compra de Iodine</a></li>
 <li><a href="https://puranoticia.pnt.cl/nacional/deuda-del-estado-con-clinicas-privadas-llega-a-476-mil-millones-al-cierre">Puranoticia: deuda del Estado con las clínicas</a></li>
 <li><a href="https://www.latercera.com/pulso/noticia/empresas-banmedica-redsalud-y-la-achs-las-clinicas-que-lideran-en-participacion-de-mercado-a-nivel-nacional/">La Tercera: participación en camas privadas</a></li>
 <li><a href="https://www.latercera.com/pulso/noticia/clinicas-alertan-por-fuerte-aumento-en-ultimos-dos-meses-de-la-deuda-que-el-estado-mantiene-con-ellas-apuntan-a-hacienda/">La Tercera: composición de la deuda, 5-sep-2025</a></li>
