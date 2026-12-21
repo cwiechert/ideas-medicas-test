@@ -182,11 +182,11 @@ Es de noviembre de 2025. La versión vigente es del 5-nov-2026 ([Suseso](https:/
 
 Apareció al investigar este proyecto. Ya se midió con las mismas seis preguntas y **entró al ranking como alternativa 5, en tercer lugar**. El detalle está en su [investigación](<../../03 - Verificaciones e investigaciones/Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md>).
 
-**El problema.** Cuando un funcionario público toma licencia, su empleador le sigue pagando el sueldo. Después debe cobrarle el subsidio a la isapre, a la Compin o a la caja de compensación. Muchos no lo cobran completo.
+**El problema.** Cuando un funcionario público toma licencia, su empleador le sigue pagando el sueldo. Después debe cobrarle el subsidio a la isapre, a la Compin o a la caja de compensación. Muchos no lo reciben completo.
 
 - **A favor.** Tiene mejor prueba de pago que este proyecto: municipios que licitan el servicio y pagan entre 15 % y 18 % de lo recuperado ([Vallenar](http://transparencia.vallenar.cl/dmdocuments/Auditorias/INFORME%20FINAL%20347-19%20MUNICIPALIDAD%20DE%20VALLENAR%20AUDITOR%C3%8DA%20AL%20PROCESO%20DE%20RECUPERACI%C3%93N%20DE%20REEMBOLSOS%20DE%20LICENCIAS%20M%C3%89DICAS%20-%20JULIO%202019.pdf); [Castro](https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/06/25/contraloria-detecta-irregularidades-en-1-800-millones-en-licencias-medicas-en-corporacion-de-castro.shtml)). Los compradores posibles son 398.
 - **En contra.** Gana quien cobra menos. Lo antiguo casi no se recupera: en dos corporaciones se resolvió el 9,98 % y el 5,61 % de lo pendiente en cinco años, según el propio prestador ([Suseso](https://www.suseso.cl/612/w3-article-762361.html)). Y un proyecto de ley haría que las isapres pongan la plata a disposición sin que nadie la pida ([boletín 17.678-11](https://www.doe.cl/alerta/10072025/202507103001)).
-- **Tamaño** [Supuesto]. Entre US$ 0,5 y 5 millones al año. La brecha nacional no está bien medida y podría ser casi cero.
+- **Tamaño** [Supuesto]. Entre US$ 0,6 y 5 millones al año. La deuda es real: la Subsecretaría de Salud Pública debía $ 29.930 millones a municipalidades al cierre de 2025 ([The Latinos Times](https://thetimeslatino.com/noticias/condena-medicos-fraude-licencias-fonasa/)). Pero buena parte está trabada en la Compin, y eso no lo resuelve un servicio de datos ([revisión de auditorías](<../../03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>)).
 - **Conflicto con este proyecto.** Ahí la isapre es quien debe. No se pueden hacer los dos con los mismos clientes.
 
 ## 10. Equipo mínimo
