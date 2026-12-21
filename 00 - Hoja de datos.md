@@ -4,7 +4,7 @@ Cifras que se repiten en varios archivos. Actualizada el 21 de diciembre de 2026
 
 **Cómo se usa.** Si una cifra cambia, se corrige primero aquí y después en los archivos de la última columna. La columna "Cuidado con" es el matiz que tiene que viajar con el número: varios errores del proyecto fueron matices que se perdieron al copiar.
 
-**Abreviaturas de la última columna.** 00: índice. P1 a P4: información crítica de cada proyecto. L1 a L4: láminas de cada presentación, con el nombre del archivo en `laminas/slides/`. No incluye los archivos de la carpeta 03, que son un registro con fecha y no se actualizan.
+**Abreviaturas de la última columna.** 00: índice. P1 a P4: información crítica de cada proyecto. L1 a L4: láminas de cada presentación, con el nombre del archivo en `laminas/slides/`. No incluye los archivos de la carpeta 03 ni el [veredicto](<05 - Veredicto.md>), que son un registro con fecha y no se actualizan.
 
 ## Quién paga y cuánto
 

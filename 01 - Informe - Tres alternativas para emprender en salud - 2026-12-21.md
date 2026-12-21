@@ -4,6 +4,8 @@ Versión 3.3 · 21 de diciembre de 2026
 
 > **Orden actual:** la auditoría de cuentas (1) y el control de licencias médicas (4) empatan arriba; tercera va la recuperación de subsidios para empleadores públicos (5); cuarta, la acreditación (2), y quinta, la ciberseguridad (3). **Los números son nombres, no puestos:** siguen el orden en que aparecieron. Ninguna está validada con compradores. Los cambios están al final, en "Cambios". El nombre del archivo todavía dice "Tres alternativas" para no romper los enlaces que lo citan. Las cifras que se repiten en varios archivos están en la [hoja de datos](<00 - Hoja de datos.md>), y la [revisión crítica](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>) explica por qué cambió el orden original.
 
+> **Qué se decidió después:** trabajar solo en la alternativa 1 y comprobar si da para un producto. El orden de arriba no cambia, porque la evidencia es la misma. El motivo, la prueba vigente y cuándo abandonar están en el [veredicto](<05 - Veredicto.md>), que reemplaza los pasos de "Cómo probarlas en seis semanas".
+
 **Marcas.** [Supuesto]: número propio, sin validar. [Inferencia]: conclusión mía a partir de la evidencia. [Solo búsqueda]: visto en resultados de búsqueda, sin abrir la página. Lo que no lleva marca está en la fuente enlazada. Los términos técnicos se explican en el anexo final.
 
 ## Contexto: cómo funciona la salud en Chile

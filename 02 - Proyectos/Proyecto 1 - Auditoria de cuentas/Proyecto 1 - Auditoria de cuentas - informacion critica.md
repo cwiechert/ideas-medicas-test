@@ -1,6 +1,6 @@
 # Proyecto 1: auditoría de cuentas hospitalarias antes del envío
 
-Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026, con las correcciones de la [revisión crítica](<../../03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>). Complementa el [informe](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto empata arriba con la alternativa 4, el control de licencias médicas. Las cifras que se repiten en varios archivos están en la [hoja de datos](<../../00 - Hoja de datos.md>).
+Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026, con las correcciones de la [revisión crítica](<../../03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>). Complementa el [informe](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto empata arriba con la alternativa 4, el control de licencias médicas. **Desde el 21-dic-2026 es el foco del trabajo:** el [veredicto](<../../05 - Veredicto.md>) dice por qué y qué hay que comprobar. Las cifras que se repiten en varios archivos están en la [hoja de datos](<../../00 - Hoja de datos.md>).
 
 **Cómo leer este archivo.** Cada dato lleva su fuente. "Inferencia" marca una conclusión propia a partir de la evidencia. "Solo búsqueda" marca un dato visto en resultados de búsqueda sin abrir la página. Las copias de texto de las fuentes primarias están en [04 - Fuentes primarias/](<../../04 - Fuentes primarias/README.md>).
 
@@ -217,7 +217,7 @@ Esta sección es inferencia.
 | ¿Factoring sobre cuentas auditadas? | Lo sugirió una revisión externa; el gremio dice que la revisión de Fonasa frena el factoring | Una pregunta en las entrevistas |
 | ¿Cuántos socios y pacientes tiene Clínicas de Chile A.G.? | Da el tamaño del gremio | Pedirlo al gremio; la fuente encontrada rechazó el acceso automático |
 
-**La prueba.** El orden de las conversaciones, las preguntas y los umbrales están en el informe, en "Cómo probarlas en seis semanas". Parte por las isapres, sigue con 5 clínicas medianas y termina con una propuesta escrita con precio.
+**La prueba.** El orden, los umbrales y cuándo abandonar están en el [veredicto](<../../05 - Veredicto.md>). Las preguntas para isapres y clínicas están en el informe, en "Cómo probarlas en seis semanas". Parte por contar las clínicas independientes, sigue con las isapres y 5 clínicas medianas, y termina con una propuesta escrita con precio.
 
 ## 9. Fuentes
 

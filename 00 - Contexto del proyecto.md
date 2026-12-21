@@ -4,12 +4,13 @@
 
 ## 1. Estado
 
-- El objetivo es decidir qué empresa de salud crear en Chile. **Todavía no hay decisión, y ninguna alternativa está validada con compradores.**
-- Hay cinco alternativas. La auditoría de cuentas (1) y el control de licencias médicas (4) empatan arriba; siguen la recuperación de subsidios para empleadores públicos (5), la acreditación (2) y la ciberseguridad (3). Los números son nombres, no puestos.
+- **Objetivo desde el 21-dic-2026, en palabras del usuario:** "verificar si la alternativa 1 es realmente viable como para comenzar un nuevo producto". La alternativa 1 es la auditoría de cuentas hospitalarias antes del envío.
+- El [veredicto](<05 - Veredicto.md>) explica por qué se eligió, qué hay que comprobar y cuándo abandonarla. **Hoy no hay un producto que valga la pena construir, y nada está validado con compradores.**
+- Se evaluaron cinco alternativas. Por evidencia, la auditoría de cuentas (1) y el control de licencias médicas (4) empatan arriba; el foco en la 1 es una apuesta, no un dato nuevo. Siguen la recuperación de subsidios para empleadores públicos (5), la acreditación (2) y la ciberseguridad (3). Los números son nombres, no puestos.
 - El orden cambió el 21-dic-2026 con la [revisión crítica](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>), que encontró errores en los apoyos del orden anterior. El usuario aprobó sus correcciones y están aplicadas en el informe, los archivos de proyecto, las presentaciones, las figuras y este índice.
 - Las alternativas 1 a 4 tienen carpeta propia, con archivo de información crítica y presentación en HTML y PDF. La 5 solo tiene su investigación, en la carpeta 03 (ítem 17).
-- **La alternativa 5 entró el 21-dic-2026 y sigue tercera después de revisar las [auditorías municipales](<03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>).** Tiene la mejor prueba de pago y la deuda es real, pero compite por precio y buena parte está trabada en la Compin. Falta un pedido de transparencia a dos instituciones (sección 7).
-- **El siguiente paso es del usuario:** definir plata, meses y tamaño mínimo de negocio, y conversar con 4 o 5 isapres (sección 7). Más búsqueda en internet no separa a las dos primeras.
+- **La alternativa 5 entró el 21-dic-2026 y sigue tercera después de revisar las [auditorías municipales](<03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>).** Tiene la mejor prueba de pago y la deuda es real, pero compite por precio y buena parte está trabada en la Compin. El veredicto la descarta, y el pedido de transparencia que faltaba ya no se hace.
+- **Lo que decide está afuera:** conversar con isapres y clínicas, tarea del usuario. Desde el escritorio quedan dos cosas útiles: contar las clínicas independientes y preparar las entrevistas (sección 7).
 - La historia de los cambios está al final del informe, en "Cambios".
 
 ## 2. Cómo trabajar en este proyecto
@@ -74,6 +75,8 @@ Además, la lectura automática no acepta PDF de más de 10 MB, como el estudio 
 Los textos legales de BCN (leychile) cargan con JavaScript y no se pueden leer así. Hay que buscar esos datos en otras fuentes. Lo mismo pasa con la Revista Chilena de Salud Pública, de la Universidad de Chile, que muestra una verificación antirrobots.
 
 ## 3. Ranking por viabilidad
+
+Orden por evidencia. El trabajo actual es solo la alternativa 1 (sección 1).
 
 | Lugar | Alternativa | Prueba de que alguien paga | A favor | En contra |
 | --- | --- | --- | --- | --- |
@@ -224,6 +227,7 @@ ideas-medicas-test/
 │       └── laminas/                     fuente editable de la presentación
 ├── 03 - Verificaciones e investigaciones/
 ├── 04 - Fuentes primarias/              copias de texto de leyes, normas e informes
+├── 05 - Veredicto.md                    opinión final, objetivo actual y resultados de la prueba
 └── herramientas/                        scripts que arman las presentaciones y las figuras
 ```
 
@@ -247,6 +251,7 @@ ideas-medicas-test/
 | [Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>) | Cuánto tienen pendiente diez municipios, quién lo debe, la cifra nacional, dos correcciones y qué pedir por transparencia |
 | [Revision critica del proyecto - 2026-12-21.md](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>) | Sesgos, errores, puntos ciegos, las cuatro opciones comparadas con la misma vara, una prueba corregida y la lista de correcciones, ya aplicadas |
 | [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (50 textos y 1 imagen) y de las que no se pudieron guardar |
+| [05 - Veredicto.md](<05 - Veredicto.md>) | Opinión sobre cada alternativa, por qué el foco es la 1, qué hay que comprobar, cuándo abandonarla y una tabla para anotar resultados |
 | [herramientas/README.md](herramientas/README.md) | Cómo rehacer las presentaciones y las figuras del informe, y licencia de las tipografías |
 
 **Cómo cambiar una presentación.** Editar las láminas en la carpeta `laminas/slides/` del proyecto y correr `python herramientas/armar_presentaciones.py` desde esta carpeta. El script rehace en segundos el HTML y el PDF de los cuatro proyectos. Los archivos "presentacion" no se editan a mano, porque se sobrescriben. El detalle está en [herramientas/README.md](herramientas/README.md).
@@ -259,29 +264,25 @@ El 21-dic-2026 el usuario pidió trabajar solo en local, y ese mismo día elimin
 
 ## 7. Próximos pasos
 
-Una sola secuencia de seis semanas, sin escribir código. Los umbrales se ajustan antes de empezar, no después. Las preguntas y el detalle están en el informe, en "Cómo probarlas en seis semanas".
+Desde el 21-dic-2026 solo se prueba la alternativa 1. Las siete preguntas, con sus umbrales y cuándo abandonar, están en el [veredicto](<05 - Veredicto.md>), y ahí mismo se anotan los resultados. **Manda sobre "Cómo probarlas en seis semanas" del informe**, que se escribió para probar cinco alternativas. De esa sección siguen sirviendo las preguntas para isapres y clínicas sobre cuentas.
 
-**Antes de la primera entrevista:** media página con la plata disponible, los meses, si se parte solo o con socios y el tamaño mínimo de negocio que interesa. Nada de esto está escrito todavía.
-
-| Etapa | Qué hacer | Seguir si |
+| Paso | De quién es | Estado |
 | --- | --- | --- |
-| Semanas 1 y 2 | 4 o 5 isapres, en contraloría médica. Prueba las alternativas 1 y 4 a la vez | Aparece un problema con monto, y al menos 2 dicen que lo que tienen no les basta |
-| Semanas 2 a 4 | 5 clínicas medianas, en finanzas, facturación o contraloría médica | Al menos 3 muestran una pérdida mensual mayor que el precio que se les cobraría |
-| Semanas 4 a 6 | Una propuesta escrita, con precio, para el problema que ganó. En paralelo, la consulta al abogado | Al menos 2 aceptan avanzar por escrito, aunque la firma tarde más |
-| Si nadie reacciona | 5 prestadores dentales que den GES (alternativa 2) | Al menos 2 tienen presupuesto para prepararse |
+| Escribir media página con la plata, los meses y el tamaño mínimo de negocio | Usuario | Pendiente |
+| Contar cuántas de las 71 clínicas acreditadas no son de los grandes grupos (pregunta 1) | Se puede hacer desde el escritorio | Pendiente |
+| Preparar la guía de entrevistas y el mensaje para pedir reuniones | Se puede hacer desde el escritorio | Pendiente |
+| Conversar con 4 o 5 isapres y después con 5 clínicas medianas (preguntas 2 y 3) | Usuario | Pendiente |
+| Propuesta escrita con precio y, en paralelo, la consulta al abogado (preguntas 4 y 5) | Usuario, con borradores preparados aquí | Pendiente |
+| Encontrar un socio con experiencia en auditoría de cuentas médicas | Usuario | Pendiente |
 
-La alternativa 5 corre en paralelo y por escrito. Reunir las auditorías municipales ya está hecho. Falta pedir por Ley de Transparencia, a la Superintendencia de Salud y a la Subsecretaría de Salud Pública, lo pendiente por municipio, año y estado. Seguir si queda más de $ 20 mil millones autorizado y sin pagar en licencias de hace más de seis meses [Supuesto].
-
-La alternativa 3 no entra en la secuencia: solo se prueba con un socio de seguridad.
+**Lo que ya no se hace:** las solicitudes de transparencia de la alternativa 5 y la prueba con prestadores dentales de la alternativa 2.
 
 La consulta al abogado cubre cuatro puntos:
 
 - el art. 13 de la Ley 20.584, incluido si basta con que la ficha la abra personal autorizado de la clínica;
 - el mandato del art. 8 de la Ley 19.628;
-- el encargo del art. 15 bis de la Ley 21.719, y si alcanza para analizar en bloque las licencias de una isapre;
+- el encargo del art. 15 bis de la Ley 21.719;
 - la evaluación de impacto de la Ley 21.719 (arts. 15 ter y 16 bis): si la clínica la necesita antes de contratar la auditoría, y si pedir consentimiento la evita.
-
-Cualquiera de las cinco necesita un socio con experiencia en el tema. La tabla "Requisitos de entrada" del informe dice cuál.
 
 ## 8. Fechas que hay que volver a comprobar antes de usarlas
 
