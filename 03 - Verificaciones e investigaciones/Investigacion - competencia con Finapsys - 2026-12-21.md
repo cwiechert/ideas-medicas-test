@@ -48,7 +48,7 @@ No hay un dato público de participación. Lo que se puede decir:
 - que la prestación esté registrada;
 - que el código no sea de mayor valor que lo realizado;
 - que recargos y honorarios calcen;
-- que la codificación GRD refleje lo documentado.
+- en las compras por GRD, que la codificación refleje lo documentado; para este servicio sería un segundo producto, sin validar.
 
 Son las infracciones que lista la Norma 267, vigente desde el 21-dic-2026 ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf)). Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene.
 
@@ -78,7 +78,7 @@ Son las infracciones que lista la Norma 267, vigente desde el 21-dic-2026 ([Diar
 
 Propuesta [Inferencia]. El usuario la aprobó el 21-dic-2026, y ya está aplicada en el informe, en el archivo del proyecto 1, en su presentación y en el archivo de contexto.
 
-- **La promesa.** Pasar de "menos días de cobro" a "menos objeciones, rebajas y sanciones, y una codificación correcta". Los días son el terreno de Finapsys.
+- **La promesa.** Pasar de "menos días de cobro" a "menos objeciones, rebajas y sanciones, y una codificación correcta". Los días son el terreno de Finapsys. Al aplicarla se precisó "codificación correcta" como "respaldo completo y códigos correctos": la revisión de la codificación GRD queda como segundo producto, sin validar.
 - **La relación con Finapsys.** Es un complemento, no un competidor. Podría ser canal o socio más adelante, pero no conviene acercarse antes de validar el producto.
 - **El cobro.** Si se cobra por éxito, que sea sobre objeciones evitadas y no sobre lo que se factura de más. Cobrar un código de mayor valor que lo realizado es infracción de la Norma 267 (b.2).
 - **La prueba de seis semanas.** Cambiar dos umbrales:

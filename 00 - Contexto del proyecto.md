@@ -13,6 +13,8 @@
 - Después se siguieron los pagadores vecinos y se buscaron oportunidades nuevas. Fonasa sale como comprador vecino: su licitación de 2021 quedó desierta. Apareció una pista nueva, el control de licencias médicas para isapres, que queda abierta y fuera del ranking hasta validarla (sección 3). El orden no cambió.
 - Por último se revisó si se puede competir con Finapsys. Copiarla no es viable, y la alternativa 1 solo tiene espacio como revisión clínica de las cuentas. Esto corrige el "comprador ya paga": se apoyaba en Finapsys, que vende el ciclo de cobro. El orden no cambió, pero con menos margen. El usuario aprobó cambiar la promesa del servicio, que pasa de acortar el plazo de cobro a evitar objeciones, rebajas y sanciones, y dos umbrales de su prueba (sección 4, ítem 12). Ya está aplicado en el informe, en el archivo del proyecto 1 y en su presentación.
 - Las tres presentaciones tienen una lámina nueva, "flujo", con el recorrido de una prestación y dónde entra cada alternativa (sección 4, ítem 13).
+- Después se alinearon los archivos: la revisión de la codificación GRD es un segundo producto, sin validar; Finapsys es complemento y amenaza, no competidor; la fortaleza "sin integración" ya no se apoya en Finapsys, y el informe cuenta siete canales de pago. El usuario eliminó las versiones en línea (sección 6).
+- El informe tiene ahora, antes del resumen, una sección de contexto para quien no conoce el sector: quién participa, cómo circula la plata y el recorrido de una prestación en ocho pasos, con una figura (sección 4, ítem 14).
 - El siguiente paso son las pruebas de seis semanas, sin escribir código (sección 7).
 
 ## 2. Cómo trabajar en este proyecto
@@ -151,11 +153,20 @@ Todos están integrados en la versión 2 del informe y en los archivos de cada p
    - Copiar a Finapsys no es viable. La alternativa 1 solo tiene espacio como revisión clínica: respaldo y codificación contra la ficha, antes del envío [Inferencia].
    - Antecedente fuera de Chile: Waystar, software de pagos de salud, compró en 2025 a Iodine, que hace revisión clínica previa al cobro, por un valor empresa de US$ 1.250 millones. Dijo que la compra amplía su mercado en más de 15 %.
    - Corrige el "comprador ya paga" del informe. El orden no cambió, pero con menos margen.
-   - Aprobado por el usuario y aplicado el 21-dic-2026: la promesa del servicio pasa a ser menos objeciones, rebajas y sanciones, con una codificación correcta, en vez de menos días de cobro. La prueba cambia dos umbrales y suma dos preguntas, y el cobro por éxito se limita a objeciones evitadas, porque cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2).
+   - Aprobado por el usuario y aplicado el 21-dic-2026: la promesa del servicio pasa a ser menos objeciones, rebajas y sanciones, con respaldo completo y códigos correctos, en vez de menos días de cobro. La revisión de la codificación GRD queda como segundo producto, sin validar. La prueba cambia dos umbrales y suma dos preguntas, y el cobro por éxito se limita a objeciones evitadas, porque cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2).
 13. **Recorrido de una prestación** (lámina "flujo" de las tres presentaciones, a pedido del usuario).
    - Ocho pasos: admisión, atención y ficha, cargos a la cuenta, alta y codificación, cierre y prefactura, revisión del pagador, pago y copago, y archivo y fiscalización. Salen de la Norma 267 de Fonasa y de la ventanilla única de EuroAmerica, que describe el recorrido de una cuenta con isapre y seguro complementario.
    - Dónde entra cada alternativa [Inferencia]: la auditoría en los pasos 3 a 5, antes del envío; la acreditación en la admisión y la atención, como condición para dar GES; la ciberseguridad en todos los pasos, con la alerta de 3 horas que la Ley 21.663 (art. 9) exige a todo prestador institucional, no solo a los OIV. En la presentación 1, Finapsys va de la prefactura al pago.
    - La pista de licencias médicas nace en la atención, pero sigue otro camino: la autorizan la isapre o la Compin (Circular 3895).
+14. **Contexto del sector en el informe** (a pedido del usuario, que no conoce la industria).
+   - Fonasa se financia sobre todo con aporte fiscal: en 2023 fue el 78 % de sus ingresos, contra 20 % de cotizaciones y 2 % de otras fuentes (balance 2023 de Fonasa, Dipres, p. 29).
+   - Todos los tramos de Fonasa tienen copago cero en la red pública, y solo B, C y D compran bonos de Libre Elección (Superintendencia, julio de 2025). La página "¿FONASA o Isapre?" de la misma Superintendencia aún muestra copagos antiguos.
+   - Líneas principales del proyecto de presupuesto 2027: hospitales por GRD $ 7.241 mil millones, atención primaria $ 3.960 mil millones, resto de la red pública $ 2.692 mil millones, compras a privados $ 1.104 mil millones y Libre Elección $ 934 mil millones (Dipres).
+   - Codificar mal cuesta en ambos sentidos: cobrar de más es infracción (Norma 267, b.2), y sin auditorías de la codificación un hospital puede recibir menos de lo que le corresponde (tesis de la Universidad de Chile, 2023). Sirve para la alternativa 1 y su segundo producto, la revisión de la codificación GRD.
+   - La figura está en `01 - Informe - figuras/` y se rehace con `python herramientas/armar_figuras.py`.
+   - Rechazaron la lectura automática: fonasa.gob.cl, adjuntos.fonasa.gob.cl, gob.cl, ChileAtiende, SciELO y diarioconstitucional.cl. La Superintendencia, la Dipres y la CMF sí se leyeron.
+   - En Chile no encontré un término estándar para un cobro rechazado: el informe dice "objeción". "Glosa" es el término de Brasil y Colombia; en las fuentes chilenas es otra cosa (la Glosa 06 de la ley de presupuestos, la glosa de una prestación en el arancel).
+   - En Libre Elección, el bono es "el único medio de pago", y el programa de atención se emite para días cama, pabellón y anestesia general o regional. La clínica cobra con ambos (Norma 267, definiciones 23 y 24 y títulos IV y VII).
 
 ## 5. Mapa de archivos
 
@@ -163,6 +174,7 @@ Todos están integrados en la versión 2 del informe y en los archivos de cada p
 ideas-medicas-test/
 ├── 00 - Contexto del proyecto.md        este índice
 ├── 01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md
+├── 01 - Informe - figuras/              figura del informe: fuente HTML y PNG
 ├── 02 - Proyectos/
 │   ├── Proyecto 1 - Auditoria de cuentas/
 │   ├── Proyecto 2 - Acreditacion 2028/
@@ -173,12 +185,13 @@ ideas-medicas-test/
 │       └── laminas/                     fuente editable de la presentación
 ├── 03 - Verificaciones e investigaciones/
 ├── 04 - Fuentes primarias/              copias de texto de leyes, normas e informes
-└── herramientas/                        script que arma las presentaciones
+└── herramientas/                        scripts que arman las presentaciones y la figura
 ```
 
 | Archivo | Qué contiene |
 | --- | --- |
-| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 2: canales de pago, actores, FODA, áreas operativas, requisitos de entrada, comparación, pruebas de seis semanas y lista de cambios. Es la versión de referencia |
+| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 2: contexto del sector con el recorrido de una prestación, canales de pago, actores, FODA, áreas operativas, requisitos de entrada, comparación, pruebas de seis semanas y lista de cambios. Es la versión de referencia |
+| [Figura del recorrido de una prestación](<01 - Informe - figuras/recorrido-de-una-prestacion.png>) | Imagen que usa el informe: los ocho pasos de una prestación y dónde entra cada alternativa. Su fuente es el .html de la misma carpeta |
 | Proyecto 1: [información crítica](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.pdf>) | Canales de pago, reglas de cobro de Fonasa e isapres, acceso a datos, deuda, compradores, competencia, precio, capital de trabajo, equipo y preguntas abiertas. Presentación de 16 láminas, con el recorrido de una prestación |
 | Proyecto 2: [información crítica](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - presentacion.pdf>) | DS 29, mercado, proceso y aranceles, dónde fallan los centros, compradores, per cápita, competencia y preguntas abiertas. Presentación de 16 láminas, con el recorrido de una prestación |
 | Proyecto 3: [información crítica](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - presentacion.pdf>) | Ley 21.663, OIV de salud, deberes y sanciones de la Ley 21.719, incidentes, competencia, variante evaluada, precio y preguntas abiertas. Presentación de 15 láminas, con el recorrido de una prestación |
@@ -188,20 +201,16 @@ ideas-medicas-test/
 | [Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>) | Verificación del segundo documento externo: comparación con la OCDE, problemas del sistema, deudas tecnológicas, quién pagaría por arreglar cada problema y cinco espacios para emprender, evaluados con el criterio del informe |
 | [Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>) | Seguimiento de los pagadores vecinos (licitación de Fonasa de 2021 y aseguradoras complementarias) y pista nueva: control de licencias médicas para isapres, con la Circular 3895 de la Suseso |
 | [Investigacion - competencia con Finapsys - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>) | Qué vende Finapsys, si concentra el mercado, la revisión clínica como espacio propio de la alternativa 1 y los cambios a su prueba, ya aplicados |
-| [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (26 textos y 1 imagen) y de las que no se pudieron guardar |
-| [herramientas/README.md](herramientas/README.md) | Cómo rehacer las presentaciones y licencia de las tipografías |
+| [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (31 textos y 1 imagen) y de las que no se pudieron guardar |
+| [herramientas/README.md](herramientas/README.md) | Cómo rehacer las presentaciones y la figura del informe, y licencia de las tipografías |
 
 **Cómo cambiar una presentación.** Editar las láminas en la carpeta `laminas/slides/` del proyecto y correr `python herramientas/armar_presentaciones.py` desde esta carpeta. El script rehace en segundos el HTML y el PDF de los tres proyectos. Los archivos "presentacion" no se editan a mano, porque se sobrescriben. El detalle está en [herramientas/README.md](herramientas/README.md).
 
-## 6. Enlaces en Claude, ya no mantenidos
+**Cómo cambiar la figura del informe.** Editar `01 - Informe - figuras/recorrido-de-una-prestacion.html` y correr `python herramientas/armar_figuras.py` desde esta carpeta. El PNG se sobrescribe.
 
-El 21-dic-2026 el usuario pidió trabajar solo en local. Estas versiones en línea quedaron desactualizadas: no tienen las correcciones de la versión 2, y el informe en línea no se pudo abrir desde la sesión. Las presentaciones de referencia son ahora las locales, en HTML y PDF (sección 5).
+## 6. Versiones en línea, eliminadas
 
-- Informe: https://claude.ai/artifact/7SnKGEXUrzVX6MRSCy3t2o
-- Evaluación consolidada anterior: https://claude.ai/artifact/QWggmyExnppxUdAULB6nPS
-- Presentación 1: https://claude.ai/artifact/BhaeTGFs2xKHtGoiTyxLzQ
-- Presentación 2: https://claude.ai/artifact/YLivCQ5rZuFMowdcbbKmty
-- Presentación 3: https://claude.ai/artifact/TvTDeJTaZdMt7H4wHSVYR2
+El 21-dic-2026 el usuario pidió trabajar solo en local, y ese mismo día eliminó todas las versiones en claude.ai: el informe, la evaluación consolidada anterior y las tres presentaciones. Las únicas versiones son las locales (sección 5). El documento original del usuario todavía enlaza a la evaluación consolidada: ese enlace ya no abre, y el archivo no se modifica.
 
 ## 7. Próximos pasos
 

@@ -37,8 +37,18 @@ Los dos se sobrescriben cada vez que corre el script, así que no se editan a ma
 
 El script imprime el HTML con Microsoft Edge o Google Chrome, sin abrir ventana. Si no encuentra ninguno, arma solo el HTML. Para usar otro navegador basado en Chromium, poner su ruta en la variable de entorno `NAVEGADOR`.
 
+## armar_figuras.py
+
+Arma las figuras del informe. Convierte cada `.html` de `01 - Informe - figuras` en un `.png` del mismo nombre, con las mismas tipografías y el mismo navegador que las presentaciones.
+
+```
+python herramientas/armar_figuras.py
+```
+
+El ancho de cada figura sale de `<meta name="ancho" content="...">` en su `.html`, y el alto se mide solo. La imagen sale al doble de resolución, para que se vea nítida. El `.png` se sobrescribe cada vez, así que no se edita a mano.
+
 ## tipografias/
 
-Subconjunto latino de Inter y Space Grotesk en formato WOFF2, descargado de Google Fonts. Alcanza para todos los caracteres de las láminas.
+Subconjunto latino de Inter y Space Grotesk en formato WOFF2, descargado de Google Fonts. Alcanza para todos los caracteres de las láminas y de las figuras.
 
 Ambas tienen la licencia SIL Open Font License 1.1, que permite usarlas, incrustarlas y redistribuirlas, pero no venderlas solas. Si se comparten los archivos de fuentes, deben ir con su licencia: [Inter-OFL.txt](tipografias/Inter-OFL.txt) y [SpaceGrotesk-OFL.txt](tipografias/SpaceGrotesk-OFL.txt). Ninguna de las dos reserva su nombre, así que el subconjunto puede seguir llamándose igual. Cada HTML generado lleva el aviso de copyright y licencia en un comentario de su CSS.

@@ -1,0 +1,111 @@
+<!-- Figura del informe: el recorrido de una prestación y dónde entra cada alternativa.
+     Para regenerar el PNG: python herramientas/armar_figuras.py
+     Los pasos salen de la Norma Técnica 267 de Fonasa y de la ventanilla única de EuroAmerica.
+     Dónde entra cada alternativa es inferencia propia, como dice el pie. -->
+<meta name="ancho" content="1280">
+<style>
+:root{
+  --dark:#14232B; --light:#F8F7F3; --body:#3E4A52; --muted:#5B6770; --line:#C3CBC6;
+  --a1:#0B6B58; --a1-claro:#DDEFEA;
+  --a2:#2D5DA8; --a2-claro:#E1E9F6;
+  --a3:#6B3FA0;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{background:var(--light);}
+body{width:1280px;font-family:Inter,Arial,sans-serif;color:var(--body);-webkit-font-smoothing:antialiased;}
+.figura{padding:44px 48px 40px;}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:34px;line-height:1.15;color:var(--dark);}
+.bajada{font-size:19px;line-height:1.4;color:var(--muted);margin-top:10px;max-width:1120px;}
+
+.mapa{display:grid;grid-template-columns:52px 456px repeat(4,150px);column-gap:14px;margin-top:30px;}
+.carril-titulo{grid-row:1;align-self:start;font-size:16px;line-height:1.3;padding-bottom:10px;}
+.carril-titulo b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:19px;line-height:1.2;}
+.c1{grid-column:3;color:var(--a1);}
+.c2{grid-column:4;color:var(--a2);}
+.c3{grid-column:5;color:var(--a3);}
+.c4{grid-column:6;color:var(--muted);}
+
+.etapa{grid-column:2;align-self:end;font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:16px 0 10px;border-bottom:2px solid var(--line);margin-bottom:4px;}
+.linea{grid-column:1;position:relative;}
+.linea::before{content:"";position:absolute;left:24.5px;top:0;bottom:0;width:3px;background:var(--line);}
+
+.num{grid-column:1;position:relative;display:flex;justify-content:center;}
+.num::before{content:"";position:absolute;left:24.5px;top:0;bottom:0;width:3px;background:var(--line);}
+.num.primero::before{top:32px;}
+.num.ultimo::before{bottom:auto;height:32px;}
+.num span{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin-top:12px;border-radius:50%;background:var(--dark);color:#fff;font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:21px;}
+
+.paso{grid-column:2;padding:12px 0 18px;}
+.paso h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:23px;line-height:1.2;color:var(--dark);}
+.paso p{font-size:18px;line-height:1.38;margin-top:5px;}
+
+.barra{margin:8px 0;border-radius:10px;padding:12px 12px;font-size:16px;line-height:1.32;}
+.barra.a1{grid-column:3;background:var(--a1);color:#fff;}
+.barra.a1.claro{background:var(--a1-claro);color:var(--a1);}
+.barra.a2{grid-column:4;background:var(--a2);color:#fff;}
+.barra.a2.claro{background:var(--a2-claro);color:var(--a2);}
+.barra.a3{grid-column:5;background:var(--a3);color:#fff;}
+.barra.vecino{grid-column:6;background:transparent;border:2px dashed var(--muted);color:var(--dark);padding:10px;}
+
+.pie{margin-top:26px;border-top:2px solid var(--line);padding-top:18px;}
+.leyenda{display:flex;gap:34px;font-size:16px;color:var(--body);}
+.leyenda span{display:flex;align-items:center;gap:10px;}
+.leyenda i{display:inline-block;width:34px;height:20px;border-radius:5px;}
+.leyenda .solido{background:var(--muted);}
+.leyenda .claro{background:#DCE1DB;}
+.leyenda .vecino{border:2px dashed var(--muted);}
+.nota{font-size:17px;line-height:1.4;color:var(--body);margin-top:14px;}
+.fuente{font-size:14px;line-height:1.4;color:var(--muted);margin-top:10px;}
+</style>
+
+<div class="figura">
+<h1>El recorrido de una prestación y dónde entra cada alternativa</h1>
+<p class="bajada">Caso típico: una hospitalización en una clínica privada que cobra a Fonasa (Libre Elección) o a una isapre. La red pública y los demás caminos se explican en el texto.</p>
+
+<div class="mapa">
+<p class="carril-titulo c1"><b>Alternativa 1</b>Auditoría de cuentas</p>
+<p class="carril-titulo c2"><b>Alternativa 2</b>Acreditación</p>
+<p class="carril-titulo c3"><b>Alternativa 3</b>Ciberseguridad</p>
+<p class="carril-titulo c4"><b>Finapsys</b>Vecino que ya se vende</p>
+
+<p class="etapa" style="grid-row:2">En el prestador, antes de enviar la cuenta</p>
+
+<div class="num primero" style="grid-row:3"><span>1</span></div>
+<div class="paso" style="grid-row:3"><h2>Admisión</h2><p>La clínica registra al paciente, su seguro (Fonasa o isapre) y si tiene seguro complementario.</p></div>
+<div class="num" style="grid-row:4"><span>2</span></div>
+<div class="paso" style="grid-row:4"><h2>Atención y ficha clínica</h2><p>El equipo clínico atiende y anota cada prestación en la ficha al darla.</p></div>
+<div class="num" style="grid-row:5"><span>3</span></div>
+<div class="paso" style="grid-row:5"><h2>Cargos a la cuenta</h2><p>Se cargan días cama, pabellón, honorarios, medicamentos e insumos.</p></div>
+<div class="num" style="grid-row:6"><span>4</span></div>
+<div class="paso" style="grid-row:6"><h2>Alta y codificación</h2><p>Al alta queda la epicrisis. Diagnósticos y prestaciones pasan a códigos; en GRD, el grupo fija el monto.</p></div>
+<div class="num" style="grid-row:7"><span>5</span></div>
+<div class="paso" style="grid-row:7"><h2>Cierre y prefactura</h2><p>La clínica valoriza la cuenta según arancel, convenio o paquete PAD, y la envía a Fonasa o a la isapre.</p></div>
+
+<div class="linea" style="grid-row:8"></div>
+<p class="etapa" style="grid-row:8">Después del envío al pagador</p>
+
+<div class="num" style="grid-row:9"><span>6</span></div>
+<div class="paso" style="grid-row:9"><h2>Revisión del pagador</h2><p>Fonasa o la isapre revisan y pueden objetar. Sin respaldo, Fonasa no paga.</p></div>
+<div class="num" style="grid-row:10"><span>7</span></div>
+<div class="paso" style="grid-row:10"><h2>Pago y copago</h2><p>Paga el seguro y, si hay, después el complementario. El paciente paga su copago.</p></div>
+<div class="num ultimo" style="grid-row:11"><span>8</span></div>
+<div class="paso" style="grid-row:11"><h2>Archivo y fiscalización</h2><p>Respaldos por 5 años y ficha por 15. Fonasa fiscaliza y puede sancionar.</p></div>
+
+<p class="barra a1" style="grid-row:5/8">Revisa cada cargo y cada código contra la ficha, antes del envío</p>
+<p class="barra a1 claro" style="grid-row:9/12">Menos objeciones (paso 6) e infracciones (paso 8)</p>
+<p class="barra a2" style="grid-row:3/5">Prepara la atención y la ficha para el estándar</p>
+<p class="barra a2 claro" style="grid-row:5/12">Sin acreditación, no puede dar prestaciones GES</p>
+<p class="barra a3" style="grid-row:3/12">Protege los sistemas de la ficha y de la cuenta. Ante un incidente significativo, alerta en 3 horas</p>
+<p class="barra vecino" style="grid-row:7/11">Gestiona el cobro con los pagadores. Su sitio no ofrece revisión clínica</p>
+</div>
+
+<div class="pie">
+<div class="leyenda">
+<span><i class="solido"></i>Dónde trabaja</span>
+<span><i class="claro"></i>Dónde se nota su efecto</span>
+<span><i class="vecino"></i>Servicio vecino, ya en venta</span>
+</div>
+<p class="nota">Fuera del ranking, la licencia médica nace en la atención (paso 2), pero sigue otro camino: la resuelven la isapre o la Compin.</p>
+<p class="fuente">Fuentes: Norma Técnica 267 de Fonasa (Diario Oficial, 18-dic-2026); EuroAmerica, ventanilla única; Superintendencia de Salud; Res. Ex. 1G 8 y balance 2023 de Fonasa (GRD); Circular IF 518 (PAD); DS 29, art. 15; Ley 21.663, art. 9; DF y sitio de Finapsys. Dónde entra cada alternativa es inferencia propia.</p>
+</div>
+</div>

@@ -1,6 +1,6 @@
 # SaaS de fichas clínicas en Chile: investigación y opinión
 
-20 de diciembre de 2026. Complementa la [verificación del documento](<Verificacion del documento - 2026-12-20.md>) y la [evaluación consolidada](https://claude.ai/artifact/QWggmyExnppxUdAULB6nPS), que descartaba "ficha y agenda para consultas" por falta de diferenciación.
+20 de diciembre de 2026. Complementa la [verificación del documento](<Verificacion del documento - 2026-12-20.md>) y la evaluación consolidada (versión en línea anterior al informe, eliminada por el usuario el 21-dic-2026), que descartaba "ficha y agenda para consultas" por falta de diferenciación.
 
 ## Respuesta corta
 
