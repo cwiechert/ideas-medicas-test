@@ -1,5 +1,7 @@
 # Investigación: pagadores vecinos y una pista nueva en licencias médicas
 
+> **Nota posterior.** La [revisión crítica](<Revision critica del proyecto - 2026-12-21.md>) corrige dos puntos de este archivo: varias isapres sí le pagan a terceros por controlar licencias, así que la pista es hoy la alternativa 4 del informe, y la Norma 267 no es una exigencia nueva. Lo más reciente sobre licencias está en la [información crítica del proyecto 4](<../02 - Proyectos/Proyecto 4 - Licencias medicas/Proyecto 4 - Licencias medicas - informacion critica.md>). El resto queda como se escribió.
+
 21 de diciembre de 2026. Sigue a la [sección 5 de la verificación del segundo documento externo](<Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>), que dejó dos preguntas abiertas:
 
 - ¿quién ganó la licitación de Fonasa de 2021?

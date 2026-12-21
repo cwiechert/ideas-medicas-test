@@ -4,18 +4,13 @@
 
 ## 1. Estado
 
-- El objetivo es decidir qué empresa de salud crear en Chile. Todavía no hay decisión.
-- Quedaron tres alternativas, ordenadas por viabilidad. Cada una tiene sección en el informe, un archivo de información crítica y una presentación en HTML y PDF. Todo está en local.
-- El informe va en su versión 2. Integra una revisión de Gemini que se verificó punto por punto. El orden no cambió.
-- Ese mismo día se verificó un segundo documento externo, con una comparación con la OCDE y cinco espacios para emprender. Ningún espacio supera a la alternativa 1, así que el orden tampoco cambió.
-- Después se agregó la evaluación de impacto de la Ley 21.719, que alcanzaría a casi todo prestador [Inferencia]. Refuerza la variante descartada de la alternativa 3, pero el orden no cambió.
-- También se hizo, problema por problema, el ejercicio que le faltaba al segundo documento: quién pagaría por arreglar cada cosa. Casi todo lo paga el Estado, que compra atención y no gestión. Lo que hoy se paga a terceros se concentra en la cuenta entre el prestador y quien paga. El orden no cambió.
-- Después se siguieron los pagadores vecinos y se buscaron oportunidades nuevas. Fonasa sale como comprador vecino: su licitación de 2021 quedó desierta. Apareció una pista nueva, el control de licencias médicas para isapres, que queda abierta y fuera del ranking hasta validarla (sección 3). El orden no cambió.
-- Por último se revisó si se puede competir con Finapsys. Copiarla no es viable, y la alternativa 1 solo tiene espacio como revisión clínica de las cuentas. Esto corrige el "comprador ya paga": se apoyaba en Finapsys, que vende el ciclo de cobro. El orden no cambió, pero con menos margen. El usuario aprobó cambiar la promesa del servicio, que pasa de acortar el plazo de cobro a evitar objeciones, rebajas y sanciones, y dos umbrales de su prueba (sección 4, ítem 12). Ya está aplicado en el informe, en el archivo del proyecto 1 y en su presentación.
-- Las tres presentaciones tienen una lámina nueva, "flujo", con el recorrido de una prestación y dónde entra cada alternativa (sección 4, ítem 13).
-- Después se alinearon los archivos: la revisión de la codificación GRD es un segundo producto, sin validar; Finapsys es complemento y amenaza, no competidor; la fortaleza "sin integración" ya no se apoya en Finapsys, y el informe cuenta siete canales de pago. El usuario eliminó las versiones en línea (sección 6).
-- El informe tiene ahora, antes del resumen, una sección de contexto para quien no conoce el sector: quién participa, cómo circula la plata y el recorrido de una prestación en ocho pasos, con una figura (sección 4, ítem 14).
-- El siguiente paso son las pruebas de seis semanas, sin escribir código (sección 7).
+- El objetivo es decidir qué empresa de salud crear en Chile. **Todavía no hay decisión, y ninguna alternativa está validada con compradores.**
+- Hay cinco alternativas. La auditoría de cuentas (1) y el control de licencias médicas (4) empatan arriba; siguen la recuperación de subsidios para empleadores públicos (5), la acreditación (2) y la ciberseguridad (3). Los números son nombres, no puestos.
+- El orden cambió el 21-dic-2026 con la [revisión crítica](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>), que encontró errores en los apoyos del orden anterior. El usuario aprobó sus correcciones y están aplicadas en el informe, los archivos de proyecto, las presentaciones, las figuras y este índice.
+- Las alternativas 1 a 4 tienen carpeta propia, con archivo de información crítica y presentación en HTML y PDF. La 5 solo tiene su investigación, en la carpeta 03 (ítem 17).
+- **La alternativa 5 entró el 21-dic-2026.** Tiene la mejor prueba de pago, pero compite por precio y su brecha nacional está mal medida. Se puede probar por escrito, con auditorías públicas y Ley de Transparencia (sección 7).
+- **El siguiente paso es del usuario:** definir plata, meses y tamaño mínimo de negocio, y conversar con 4 o 5 isapres (sección 7). Más búsqueda en internet no separa a las dos primeras.
+- La historia de los cambios está al final del informe, en "Cambios".
 
 ## 2. Cómo trabajar en este proyecto
 
@@ -51,6 +46,14 @@ Reglas que se siguieron en todos los archivos:
 - [Inferencia] marca una conclusión propia.
 - [Supuesto] marca un número propio sin validar.
 - [Solo búsqueda] marca un dato visto en resultados de búsqueda sin abrir la página.
+- Una cifra que se repite en varios archivos se cambia primero en la [hoja de datos](<00 - Hoja de datos.md>) y después en los archivos que ahí se indican.
+
+Reglas que dejó la revisión crítica:
+
+- "No lo encontré" no es un dato. Antes de ordenar por una ausencia, buscarla de varias formas. De seis que se volvieron a buscar, tres eran falsas.
+- Una regla "nueva" se compara con la que reemplaza.
+- Las alternativas se miden todas con las mismas preguntas.
+- Si una alternativa pierde un apoyo, se vuelve a puntuar. No basta con cambiar la justificación.
 
 Sitios que bloquearon la lectura automática (403):
 
@@ -62,7 +65,9 @@ Sitios que bloquearon la lectura automática (403):
 - senado.cl;
 - el PDF de la Ley 21.855 en el Diario Oficial, aunque otros PDF de ese sitio sí se descargaron;
 - minsegpres.gob.cl, con una presentación de la Asociación de Aseguradores;
-- la descarga directa de fichas de Mercado Público, aunque la herramienta de lectura web sí leyó la de la licitación 591-41-LE21.
+- la descarga directa de fichas de Mercado Público, aunque la herramienta de lectura web sí las lee, con la dirección `DetailsAcquisition.aspx?idlicitacion=<ID>`;
+- api-ux.com, con un caso de IA para licencias en una isapre;
+- transparencia.melipilla.cl y el repositorio de la Universidad de Valparaíso.
 
 Además, la lectura automática no acepta PDF de más de 10 MB, como el estudio de gasto en medicamentos de la CIF.
 
@@ -70,13 +75,15 @@ Los textos legales de BCN (leychile) cargan con JavaScript y no se pueden leer a
 
 ## 3. Ranking por viabilidad
 
-| Lugar | Alternativa | Por qué ese lugar | Riesgo principal |
-| --- | --- | --- | --- |
-| 1 | Auditoría de cuentas hospitalarias antes de cobrar | Es la única con pagos a terceros cerca: más de 20 clientes le pagan a Finapsys por el ciclo de cobro, y la Mutual externaliza su codificación GRD. Nadie demostró pagar todavía por la revisión clínica, que es lo que este servicio agrega. La Norma Técnica 267 de Fonasa rige desde el 21-dic-2026 y exige respaldo para cada cobro. El presupuesto 2027 aumenta las compras públicas a privados | El acceso a la ficha clínica (art. 13 de la Ley 20.584). Hay pocos compradores: 71 clínicas con hospitalización acreditadas. Además, no hay cifras públicas de cuánto objetan Fonasa y las isapres, que es lo que el servicio promete evitar, y Finapsys podría sumar la revisión clínica |
-| 2 | Preparación para la acreditación obligatoria de 2028 | La fecha es firme: 1-jul-2028 (DS 29 de 2025, art. 15). Los segmentos nuevos casi no tienen centros acreditados | Entre los privados, 2028 solo suma odontología y anatomía patológica: la atención abierta privada ya está obligada. No encontré a nadie que pague a un tercero por prepararse, y el Estado apoya gratis a su red |
-| 3 (condicional) | Ciberseguridad y cumplimiento para prestadores de salud | Es la obligación más dura: la Ley 21.663 exige una alerta en 3 horas y fija multas de hasta 40.000 UTM para un OIV | Empresas de seguridad y abogados ya ocupan el terreno. Solo es viable con un socio con credenciales de seguridad y operación las 24 horas |
+| Lugar | Alternativa | Prueba de que alguien paga | A favor | En contra |
+| --- | --- | --- | --- | --- |
+| 1, empate | 1. Auditoría de cuentas hospitalarias antes del envío | Codificación GRD: fuerte (licitación de Carabineros de 2024, Mutual). Revisión clínica previa: débil | Paquetes PAD desde el 1-dic-2026 y más compras públicas a privados en 2027. Más compradores que la 4 | Acceso a la ficha (art. 13 de la Ley 20.584). Hasta 71 clínicas, menos los grupos grandes. Finapsys, con más de 40 instituciones, podría sumar la revisión clínica. No se sabe cuánto les objetan a las clínicas privadas |
+| 1, empate | 4. Control de licencias médicas para isapres | Fuerte para peritajes: siete isapres usan o usaron proveedores externos, y la Compin del Biobío pagó $ 74.000 por peritaje. De software, una sola mención | $ 712.135 millones de gasto en 2025. La Circular 3895 exige análisis de datos y controles al 31-dic-2026 | Diez compradores, cuatro con el 78,2 %. Ya hay proveedores y el Estado tiene su propia IA (VigIA). El gasto cayó 16,2 % en 2025 y 22 % en el primer semestre de 2026 |
+| 3 | 5. Recuperación de subsidios de licencias para empleadores públicos | Fuerte: Vallenar pagó 15 % y Castro 15 % a 18 %. Seis compradores más licitaron entre 2024 y 2026 | 398 municipios y corporaciones. Contraloría aceptó la externalización y audita el tema desde septiembre de 2025 | Gana la comisión más baja. Lo antiguo casi no se recupera. Las reglas van hacia el pago automático. La brecha nacional podría ser casi cero |
+| 4 | 2. Preparación para la acreditación obligatoria de 2028 | Débil: tres consultoras dicen venderla | Fecha firme: 1-jul-2028 (DS 29 de 2025, art. 15). Casi nadie acreditado en los segmentos nuevos | Montos chicos y apoyo gratis del Estado. Entre los privados, 2028 solo suma odontología y anatomía patológica |
+| 5, condicional | 3. Ciberseguridad y cumplimiento para prestadores de salud | Ninguna en salud | La obligación más dura: alerta en 3 horas y multas de hasta 40.000 UTM para un OIV (Ley 21.663) | El terreno tiene dueños. Solo es viable con un socio con credenciales de seguridad y operación las 24 horas |
 
-**Pista abierta, fuera del ranking.** Control de licencias médicas para isapres. La Circular 3895 de la Suseso pide considerar "software especializado, basado en ciencia de datos", con los controles funcionando al 31-dic-2026, y las isapres pagaron $ 915.044 millones en subsidios de su cargo en 2024. Le falta un comprador que ya le pague a un tercero: son diez isapres, y Empresas Banmédica tiene su propio plan desde 2020. Se valida con cuatro entrevistas (sección 7). Si sale bien, entraría probablemente segunda [Inferencia].
+La Norma 267 de Fonasa ya no cuenta como detonante de la 1: reestructura una regla de 2011 que exigía lo mismo.
 
 **Descartadas antes.** Las razones están en el informe y en los archivos de verificación:
 
@@ -104,13 +111,13 @@ Los textos legales de BCN (leychile) cargan con JavaScript y no se pueden leer a
 
 Cada uno falla por al menos una de estas razones: nadie paga todavía, ya hay competidores con capital, lo compra el Estado o es un negocio clínico.
 
-**Fuera del ranking.** Un software para un nicho que se pueda exportar, como hizo HealthAtom, que opera en 25 países. No se encontró el nicho.
+**Fuera del ranking.** Un software para un nicho que se pueda exportar, como hizo HealthAtom, que opera en 25 países. No encontré el nicho, y nunca se buscó fuera de salud.
 
 **Si ninguna alternativa pasa sus umbrales.** Conviene trabajar un tiempo dentro del rubro y buscar el problema desde adentro.
 
 ## 4. Hallazgos del 21-dic-2026
 
-Todos están integrados en la versión 2 del informe y en los archivos de cada proyecto.
+Están en el informe y en los archivos de cada proyecto. Los ítems 1 a 14 se escribieron antes de la revisión crítica: donde dicen que el orden no cambió, describen lo que se creía entonces. **El ítem 15 los corrige.**
 
 1. **DS 29, corrección propia.** La atención abierta privada que da GES, de cualquier complejidad, ya debe estar acreditada (art. 15, inciso 2). El 1-jul-2028 se suman los prestadores de odontología y los laboratorios de anatomía patológica, sin tope, y el 80 % de la atención primaria pública. Al 30-sep-2026 había 1 prestador odontológico y 2 laboratorios de anatomía patológica acreditados. Falta saber cuántos dan GES.
 2. **Deuda con las clínicas.** Llegó a $ 476 mil millones en enero de 2026. En julio de 2025, el 65 % era Ley de Urgencia y rebases. "Exigible" incluye cuentas que Fonasa aún revisa (La Tercera, 5-sep-2025). La Dipres dice que los rebases ya se pagaron.
@@ -146,67 +153,103 @@ Todos están integrados en la versión 2 del informe y en los archivos de cada p
    - Pista nueva: la Circular 3895 de la Suseso obliga a isapres y Compin a gestionar el riesgo de licencias improcedentes, y pide considerar "software especializado, basado en ciencia de datos". Los controles deben funcionar al 31-dic-2026, y hay un informe anual cada 31 de marzo.
    - Las isapres pagaron $ 915.044 millones en subsidios de su cargo en 2024. El 51,8 % fue por licencias reclamadas y falladas a favor del afiliado (Superintendencia de Salud).
    - Son diez isapres, y cuatro tienen el 78,2 % de los beneficiarios. Empresas Banmédica estima pérdidas de más de $ 52 mil millones entre 2021 y marzo de 2025, y tiene su propio plan desde 2020.
-   - Conclusión: la pista queda abierta y fuera del ranking, porque ningún comprador demostró pagarle a un tercero. El orden no cambió.
+   - Conclusión de entonces: pista abierta, fuera del ranking. La corrige el ítem 15.
 12. **Competencia con Finapsys** ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)).
-   - Finapsys vende el ciclo de cobro: más de 20 clientes, entre ellos tres aseguradoras y clínicas grandes, y crece 10 % al mes (DF, 1-nov-2025). Su sitio no menciona revisión clínica, codificación, GRD ni la Norma 267.
+   - Finapsys vende el ciclo de cobro: en noviembre de 2025 tenía más de 20 clientes, y en mayo de 2026, más de 40 instituciones (ítem 15). Su sitio no menciona revisión clínica, codificación, GRD ni la Norma 267.
    - No hay datos para decir que concentra gran parte del mercado, ni para descartarlo.
    - Copiar a Finapsys no es viable. La alternativa 1 solo tiene espacio como revisión clínica: respaldo y codificación contra la ficha, antes del envío [Inferencia].
    - Antecedente fuera de Chile: Waystar, software de pagos de salud, compró en 2025 a Iodine, que hace revisión clínica previa al cobro, por un valor empresa de US$ 1.250 millones. Dijo que la compra amplía su mercado en más de 15 %.
    - Corrige el "comprador ya paga" del informe. El orden no cambió, pero con menos margen.
-   - Aprobado por el usuario y aplicado el 21-dic-2026: la promesa del servicio pasa a ser menos objeciones, rebajas y sanciones, con respaldo completo y códigos correctos, en vez de menos días de cobro. La revisión de la codificación GRD queda como segundo producto, sin validar. La prueba cambia dos umbrales y suma dos preguntas, y el cobro por éxito se limita a objeciones evitadas, porque cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2).
-13. **Recorrido de una prestación** (lámina "flujo" de las tres presentaciones, a pedido del usuario).
+   - Aprobado por el usuario y aplicado el 21-dic-2026: la promesa del servicio pasa a ser menos objeciones, rebajas y sanciones, con respaldo completo y códigos correctos, en vez de menos días de cobro. La prueba que se aprobó entonces ya fue reemplazada (sección 7). El cobro por éxito se limita a objeciones evitadas, porque cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2).
+13. **Recorridos** (lámina "flujo" de las cuatro presentaciones y dos figuras del informe, a pedido del usuario).
    - Ocho pasos: admisión, atención y ficha, cargos a la cuenta, alta y codificación, cierre y prefactura, revisión del pagador, pago y copago, y archivo y fiscalización. Salen de la Norma 267 de Fonasa y de la ventanilla única de EuroAmerica, que describe el recorrido de una cuenta con isapre y seguro complementario.
    - Dónde entra cada alternativa [Inferencia]: la auditoría en los pasos 3 a 5, antes del envío; la acreditación en la admisión y la atención, como condición para dar GES; la ciberseguridad en todos los pasos, con la alerta de 3 horas que la Ley 21.663 (art. 9) exige a todo prestador institucional, no solo a los OIV. En la presentación 1, Finapsys va de la prefactura al pago.
-   - La pista de licencias médicas nace en la atención, pero sigue otro camino: la autorizan la isapre o la Compin (Circular 3895).
+   - Las alternativas 4 y 5 salen de ese recorrido en el paso 2, porque trabajan con la licencia médica y no con la cuenta. Tienen el suyo, también de ocho pasos: emisión, empleador, revisión, peritaje, decisión, Compin, Suseso, y pago o reembolso. La 4 trabaja en los pasos 3 a 5, y la 5, en el 2 y el 8 [Inferencia].
 14. **Contexto del sector en el informe** (a pedido del usuario, que no conoce la industria).
    - Fonasa se financia sobre todo con aporte fiscal: en 2023 fue el 78 % de sus ingresos, contra 20 % de cotizaciones y 2 % de otras fuentes (balance 2023 de Fonasa, Dipres, p. 29).
    - Todos los tramos de Fonasa tienen copago cero en la red pública, y solo B, C y D compran bonos de Libre Elección (Superintendencia, julio de 2025). La página "¿FONASA o Isapre?" de la misma Superintendencia aún muestra copagos antiguos.
    - Líneas principales del proyecto de presupuesto 2027: hospitales por GRD $ 7.241 mil millones, atención primaria $ 3.960 mil millones, resto de la red pública $ 2.692 mil millones, compras a privados $ 1.104 mil millones y Libre Elección $ 934 mil millones (Dipres).
-   - Codificar mal cuesta en ambos sentidos: cobrar de más es infracción (Norma 267, b.2), y sin auditorías de la codificación un hospital puede recibir menos de lo que le corresponde (tesis de la Universidad de Chile, 2023). Sirve para la alternativa 1 y su segundo producto, la revisión de la codificación GRD.
-   - La figura está en `01 - Informe - figuras/` y se rehace con `python herramientas/armar_figuras.py`.
+   - Codificar mal cuesta en ambos sentidos: cobrar de más es infracción (Norma 267, b.2), y sin auditorías de la codificación un hospital puede recibir menos de lo que le corresponde (tesis de la Universidad de Chile, 2023). Sirve para la alternativa 1 y para la revisión de la codificación GRD, que ya tiene especialistas.
+   - Las figuras están en `01 - Informe - figuras/` y se rehacen con `python herramientas/armar_figuras.py`.
    - Rechazaron la lectura automática: fonasa.gob.cl, adjuntos.fonasa.gob.cl, gob.cl, ChileAtiende, SciELO y diarioconstitucional.cl. La Superintendencia, la Dipres y la CMF sí se leyeron.
    - En Chile no encontré un término estándar para un cobro rechazado: el informe dice "objeción". "Glosa" es el término de Brasil y Colombia; en las fuentes chilenas es otra cosa (la Glosa 06 de la ley de presupuestos, la glosa de una prestación en el arancel).
    - En Libre Elección, el bono es "el único medio de pago", y el programa de atención se emite para días cama, pabellón y anestesia general o regional. La clínica cobra con ambos (Norma 267, definiciones 23 y 24 y títulos IV y VII).
+
+15. **Revisión crítica de todo el proyecto** ([archivo](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>)). Corrige lo anterior:
+   - **Norma 267.** Reestructura la Resolución 277 de 2011, que ya exigía respaldo, los plazos de 5 y 210 días y las mismas infracciones. No es un detonante.
+   - **Licencias.** Varias isapres contratan a ALTO Inmune y han comprado software (DF, 19-jun-2025). TrustDoc muestra los logos de ocho isapres. El gasto cayó de $ 850.099 a $ 712.135 millones entre 2024 y 2025.
+   - **Acreditación.** Hay consultoras: Acreditasur, Acredita Chile y Más Calidad en Salud. Una acreditadora puede asesorar, salvo a quien vaya a evaluar en los doce meses siguientes (DS 15 de 2007, art. 24 b).
+   - **Cuentas y GRD.** Med-iQ, Metamodelo y Sigesa compiten en codificación GRD, y Medilex ofrece auditar cuentas. En Brasil, Rivio y Revena hacen casi lo mismo que la alternativa 1.
+   - **Finapsys.** En mayo de 2026 tenía más de 40 instituciones y levantó US$ 1 millón para cubrir las cuentas "de punta a punta".
+   - **Isapres.** Bonificaron $ 2.106 mil millones en prestaciones en 2025, más del doble que la Libre Elección de Fonasa. Cerca de la mitad sería hospitalaria [Inferencia]. Tienen 60 días corridos para dar la cobertura (Circular IF 429).
+   - **Incentivo.** En la auditoría GRD del Hospital El Carmen, el 88,4 % de los cambios bajó el valor. A quien paga la cuenta le puede interesar más la revisión que a quien la cobra [Inferencia].
+   - **Incidentes de ciberseguridad.** Los 213 de 2025 cubren diez meses, no el año.
+   - **Tamaños.** La alternativa 1 se calcula con 71 clínicas, no con "50 a 80", y todas muestran también un 10 % de los compradores.
+
+16. **Investigación propia de la alternativa 4** ([archivo](<02 - Proyectos/Proyecto 4 - Licencias medicas/Proyecto 4 - Licencias medicas - informacion critica.md>)). El orden no cambia.
+   - **Rechazos.** En 2025 las isapres rechazaron al principio el 21,6 % de 1.107.062 licencias y al final quedó el 8,4 % (Suseso). Unos seis de cada diez se dieron vuelta [Inferencia].
+   - **Qué ahorra una isapre** [Inferencia]. Un rechazo que se da vuelta no cuesta subsidio extra, solo el peritaje y el trámite. El 51,8 % del gasto de 2024 no es plata recuperable; además, incluye 16,8 % acogido por las propias isapres y 12,8 % de recálculos.
+   - **Quién paga.** Nueva Masvida, Consalud y Esencial dicen que usan externos (Emol, 4-jun-2025). Una tesis nombra contratos de TrustDoc con cinco isapres. Compran peritajes, abogados e investigadores, no software.
+   - **Precio.** $ 74.000 por peritaje psiquiátrico (Compin del Biobío, julio de 2026). Techo de los peritajes: US$ 5,6 millones al año [Supuesto].
+   - **En contra.** El gasto bajó 22 % en el primer semestre de 2026. La Suseso tiene VigIA. Las herramientas de la Circular 3895 debían estar aprobadas al 30-jun-2026.
+   - **Límite legal.** Desde el 15-oct-2027, el art. 8 bis de la Ley 21.719 permite negarse a decisiones automatizadas, con excepciones: decide el contralor médico, no el software.
+   - **Pista de entonces:** los empleadores públicos no recuperan todos los subsidios de licencias. La evalúa el ítem 17.
+
+17. **Alternativa 5: recuperación de subsidios para empleadores públicos** ([investigación](<03 - Verificaciones e investigaciones/Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md>)). Entra tercera; el empate de arriba sigue.
+   - **Cómo funciona.** El empleador público sigue pagando el sueldo y después pide el reembolso. Plazo: seis meses contra la Compin, cinco años contra isapres y cajas de compensación (Suseso).
+   - **Quién paga.** Municipios y sus corporaciones, por licitación y a comisión. Los servicios públicos centrales deben ingresar lo recuperado a rentas generales (Ley 21.796, art. 30), así que tienen menos razones para pagar [Inferencia].
+   - **Cuánto se recupera.** Vallenar recuperó $ 479 millones. En cambio, en dos corporaciones se resolvió el 9,98 % y el 5,61 % de lo pendiente en cinco años, según el propio prestador.
+   - **La brecha nacional.** Los municipios registraron $ 387.981 millones en 2024 (Contraloría). La cifra de $ 424 mil millones perdidos es de un consultor y no calza con ese registro. Mi estimación es de $ 32 a 63 mil millones al año, y podría ser casi cero [Inferencia].
+   - **Tamaño** [Supuesto]. US$ 0,5 a 5 millones al año.
+   - **En contra.** Compite por precio, el software cuesta unos US$ 3 mil al año, hay un proyecto de ley de pago automático (boletín 17.678-11) y el caso de Castro está en Fiscalía. Choca con la alternativa 4.
+   - **Corrección.** El archivo del proyecto 4 decía que no había licitaciones con comisión: sí las hay.
 
 ## 5. Mapa de archivos
 
 ```
 ideas-medicas-test/
 ├── 00 - Contexto del proyecto.md        este índice
+├── 00 - Hoja de datos.md               cifras que se repiten, con su fuente y su cuidado
 ├── 01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md
-├── 01 - Informe - figuras/              figura del informe: fuente HTML y PNG
+├── 01 - Informe - figuras/              figuras del informe: fuente HTML y PNG
 ├── 02 - Proyectos/
 │   ├── Proyecto 1 - Auditoria de cuentas/
 │   ├── Proyecto 2 - Acreditacion 2028/
-│   └── Proyecto 3 - Ciberseguridad/     las tres carpetas tienen lo mismo:
+│   ├── Proyecto 3 - Ciberseguridad/
+│   └── Proyecto 4 - Licencias medicas/  las cuatro carpetas tienen lo mismo:
 │       ├── … - informacion critica.md
 │       ├── … - presentacion.html        se abre con doble clic
 │       ├── … - presentacion.pdf
 │       └── laminas/                     fuente editable de la presentación
 ├── 03 - Verificaciones e investigaciones/
 ├── 04 - Fuentes primarias/              copias de texto de leyes, normas e informes
-└── herramientas/                        scripts que arman las presentaciones y la figura
+└── herramientas/                        scripts que arman las presentaciones y las figuras
 ```
 
 | Archivo | Qué contiene |
 | --- | --- |
-| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 2: contexto del sector con el recorrido de una prestación, canales de pago, actores, FODA, áreas operativas, requisitos de entrada, comparación, pruebas de seis semanas y lista de cambios. Es la versión de referencia |
+| [00 - Hoja de datos.md](<00 - Hoja de datos.md>) | Cada cifra que se repite en varios archivos, con fecha, fuente, el matiz que no se puede perder y dónde aparece |
+| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 3.2: contexto del sector, las cinco alternativas con actores y FODA, áreas operativas, requisitos de entrada, comparación con una sola vara, prueba de seis semanas y lista de cambios. Es la versión de referencia. El nombre conserva "Tres alternativas" para no romper enlaces |
 | [Figura del recorrido de una prestación](<01 - Informe - figuras/recorrido-de-una-prestacion.png>) | Imagen que usa el informe: los ocho pasos de una prestación y dónde entra cada alternativa. Su fuente es el .html de la misma carpeta |
+| [Figura del recorrido de una licencia médica](<01 - Informe - figuras/recorrido-de-una-licencia.png>) | Los ocho pasos de una licencia, dónde entran las alternativas 4 y 5 y quién ya vende algo parecido. Su fuente es el .html de la misma carpeta |
 | Proyecto 1: [información crítica](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.pdf>) | Canales de pago, reglas de cobro de Fonasa e isapres, acceso a datos, deuda, compradores, competencia, precio, capital de trabajo, equipo y preguntas abiertas. Presentación de 16 láminas, con el recorrido de una prestación |
 | Proyecto 2: [información crítica](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 2 - Acreditacion 2028/Proyecto 2 - Acreditacion 2028 - presentacion.pdf>) | DS 29, mercado, proceso y aranceles, dónde fallan los centros, compradores, per cápita, competencia y preguntas abiertas. Presentación de 16 láminas, con el recorrido de una prestación |
 | Proyecto 3: [información crítica](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 3 - Ciberseguridad/Proyecto 3 - Ciberseguridad - presentacion.pdf>) | Ley 21.663, OIV de salud, deberes y sanciones de la Ley 21.719, incidentes, competencia, variante evaluada, precio y preguntas abiertas. Presentación de 15 láminas, con el recorrido de una prestación |
+| Proyecto 4: [información crítica](<02 - Proyectos/Proyecto 4 - Licencias medicas/Proyecto 4 - Licencias medicas - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 4 - Licencias medicas/Proyecto 4 - Licencias medicas - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 4 - Licencias medicas/Proyecto 4 - Licencias medicas - presentacion.pdf>) | Cómo se tramita una licencia, cuántos rechazos se dan vuelta, qué ahorra una isapre, quién compra y qué, Circular 3895, límites legales y éticos, competencia, precio y su choque con la alternativa 5. Presentación de 16 láminas, con el recorrido de una licencia |
 | [Problemas del sistema de salud chileno y oportunidades para un producto nuevo.md](<03 - Verificaciones e investigaciones/Problemas del sistema de salud chileno y oportunidades para un producto nuevo.md>) | Documento original del usuario. No modificar |
 | [Verificacion del documento - 2026-12-20.md](<03 - Verificaciones e investigaciones/Verificacion del documento - 2026-12-20.md>) | Verificación, afirmación por afirmación, del documento original |
 | [Investigacion SaaS fichas clinicas - 2026-12-20.md](<03 - Verificaciones e investigaciones/Investigacion SaaS fichas clinicas - 2026-12-20.md>) | Investigación sobre un SaaS de fichas clínicas y por qué se descartó |
 | [Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>) | Verificación del segundo documento externo: comparación con la OCDE, problemas del sistema, deudas tecnológicas, quién pagaría por arreglar cada problema y cinco espacios para emprender, evaluados con el criterio del informe |
-| [Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>) | Seguimiento de los pagadores vecinos (licitación de Fonasa de 2021 y aseguradoras complementarias) y pista nueva: control de licencias médicas para isapres, con la Circular 3895 de la Suseso |
-| [Investigacion - competencia con Finapsys - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>) | Qué vende Finapsys, si concentra el mercado, la revisión clínica como espacio propio de la alternativa 1 y los cambios a su prueba, ya aplicados |
-| [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (31 textos y 1 imagen) y de las que no se pudieron guardar |
-| [herramientas/README.md](herramientas/README.md) | Cómo rehacer las presentaciones y la figura del informe, y licencia de las tipografías |
+| [Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>) | Seguimiento de los pagadores vecinos (licitación de Fonasa de 2021 y aseguradoras complementarias) y base de la alternativa 4: control de licencias médicas para isapres, con la Circular 3895 de la Suseso |
+| [Investigacion - competencia con Finapsys - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>) | Qué vende Finapsys, si concentra el mercado, la revisión clínica como espacio propio de la alternativa 1 y los cambios a su prueba. Sus cifras son de 2025: las de mayo de 2026 están en la revisión crítica |
+| [Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md>) | Base de la alternativa 5: cómo se mueve la plata, las seis preguntas, licitaciones, brecha nacional, tamaño y cómo probarla con datos públicos |
+| [Revision critica del proyecto - 2026-12-21.md](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>) | Sesgos, errores, puntos ciegos, las cuatro opciones comparadas con la misma vara, una prueba corregida y la lista de correcciones, ya aplicadas |
+| [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (47 textos y 1 imagen) y de las que no se pudieron guardar |
+| [herramientas/README.md](herramientas/README.md) | Cómo rehacer las presentaciones y las figuras del informe, y licencia de las tipografías |
 
-**Cómo cambiar una presentación.** Editar las láminas en la carpeta `laminas/slides/` del proyecto y correr `python herramientas/armar_presentaciones.py` desde esta carpeta. El script rehace en segundos el HTML y el PDF de los tres proyectos. Los archivos "presentacion" no se editan a mano, porque se sobrescriben. El detalle está en [herramientas/README.md](herramientas/README.md).
+**Cómo cambiar una presentación.** Editar las láminas en la carpeta `laminas/slides/` del proyecto y correr `python herramientas/armar_presentaciones.py` desde esta carpeta. El script rehace en segundos el HTML y el PDF de los cuatro proyectos. Los archivos "presentacion" no se editan a mano, porque se sobrescriben. El detalle está en [herramientas/README.md](herramientas/README.md).
 
-**Cómo cambiar la figura del informe.** Editar `01 - Informe - figuras/recorrido-de-una-prestacion.html` y correr `python herramientas/armar_figuras.py` desde esta carpeta. El PNG se sobrescribe.
+**Cómo cambiar las figuras del informe.** Editar el `.html` en `01 - Informe - figuras/` y correr `python herramientas/armar_figuras.py` desde esta carpeta. El script rehace los dos PNG.
 
 ## 6. Versiones en línea, eliminadas
 
@@ -214,32 +257,39 @@ El 21-dic-2026 el usuario pidió trabajar solo en local, y ese mismo día elimin
 
 ## 7. Próximos pasos
 
-Pruebas de seis semanas. Los umbrales se fijan antes de empezar, y si no se cumplen, la alternativa se descarta. El detalle está en el informe.
+Una sola secuencia de seis semanas, sin escribir código. Los umbrales se ajustan antes de empezar, no después. Las preguntas y el detalle están en el informe, en "Cómo probarlas en seis semanas".
 
-| Alternativa | Qué hacer | Seguir si |
+**Antes de la primera entrevista:** media página con la plata disponible, los meses, si se parte solo o con socios y el tamaño mínimo de negocio que interesa. Nada de esto está escrito todavía.
+
+| Etapa | Qué hacer | Seguir si |
 | --- | --- | --- |
-| 1 | Entrevistar a 10 clínicas medianas o regionales, en finanzas, facturación y contraloría médica. Preguntar por canal (Libre Elección, Ley de Urgencia, GRD, isapres), objeciones y rebajas por pagador y por causa, quién revisa hoy el respaldo clínico antes del envío, si usan Finapsys u otro software de cobro y qué no les resuelve, y modelo de cobro aceptable. Preguntar quién codifica sus egresos GRD, si un equipo propio o un tercero, y cuánto cobran a seguros complementarios por ventanilla única. Preguntar también si ya tienen proveedor para la Ley 21.719 y su evaluación de impacto: la respuesta sirve para reabrir o no la variante de la alternativa 3. Firmar un contrato de encargo de datos antes de tocar un archivo | Al menos 5 cuantifican objeciones o rebajas por respaldo, códigos, recargos o codificación GRD; como máximo 3 ya tienen cubierta la revisión clínica previa, con equipo propio o con un tercero, y al menos 2 firman un piloto pagado |
-| 2 | Contar los prestadores de odontología y anatomía patológica que dan GES (Intendencia de Prestadores, redes GES de las isapres). Buscar compras de asesoría en Mercado Público. Entrevistar a 5 municipios y 5 prestadores de odontología o anatomía patológica | Al menos 3 tienen presupuesto para apoyo externo y 2 firman un piloto pagado |
-| 3 | Solo con un socio de seguridad. Contar los prestadores de salud en la Resolución exenta 87 de la ANCI. Entrevistar a 5 prestadores OIV | Al menos 2 no tienen proveedor y aceptan una propuesta pagada |
-| Pista de licencias (opcional) | Entrevistar a las áreas de riesgo o de contraloría médica de Colmena, Banmédica, Consalud y Cruz Blanca: cómo cumplen la Circular 3895 de la Suseso, si compraron software y a quién, cuánto les cuestan las licencias reclamadas y si pagarían por bajar esa cifra | Al menos 2 de las 4 compraron o están comprando a terceros, o aceptan un piloto pagado. Se descarta si las cuatro lo resolvieron en casa |
+| Semanas 1 y 2 | 4 o 5 isapres, en contraloría médica. Prueba las alternativas 1 y 4 a la vez | Aparece un problema con monto, y al menos 2 dicen que lo que tienen no les basta |
+| Semanas 2 a 4 | 5 clínicas medianas, en finanzas, facturación o contraloría médica | Al menos 3 muestran una pérdida mensual mayor que el precio que se les cobraría |
+| Semanas 4 a 6 | Una propuesta escrita, con precio, para el problema que ganó. En paralelo, la consulta al abogado | Al menos 2 aceptan avanzar por escrito, aunque la firma tarde más |
+| Si nadie reacciona | 5 prestadores dentales que den GES (alternativa 2) | Al menos 2 tienen presupuesto para prepararse |
 
-Antes de la alternativa 1 conviene pedir la opinión de un abogado sobre cuatro puntos:
+La alternativa 5 corre en paralelo y por escrito: reunir los informes de la auditoría de Contraloría a municipios y pedir por Ley de Transparencia, a unos 20, las licencias autorizadas sin reembolso y sus contratos de recuperación. Seguir si al menos dos muestran más de $ 100 millones cobrables cada uno [Supuesto].
 
-- el art. 13 de la Ley 20.584;
+La alternativa 3 no entra en la secuencia: solo se prueba con un socio de seguridad.
+
+La consulta al abogado cubre cuatro puntos:
+
+- el art. 13 de la Ley 20.584, incluido si basta con que la ficha la abra personal autorizado de la clínica;
 - el mandato del art. 8 de la Ley 19.628;
-- el encargo del art. 15 bis de la Ley 21.719;
+- el encargo del art. 15 bis de la Ley 21.719, y si alcanza para analizar en bloque las licencias de una isapre;
 - la evaluación de impacto de la Ley 21.719 (arts. 15 ter y 16 bis): si la clínica la necesita antes de contratar la auditoría, y si pedir consentimiento la evita.
 
-Cualquiera de las tres necesita un socio con experiencia en el tema. La tabla "Requisitos de entrada" del informe dice cuál.
+Cualquiera de las cinco necesita un socio con experiencia en el tema. La tabla "Requisitos de entrada" del informe dice cuál.
 
 ## 8. Fechas que hay que volver a comprobar antes de usarlas
 
 | Fecha | Qué pasa | Fuente |
 | --- | --- | --- |
 | 1-dic-2026 | Las isapres deben cubrir el pago asociado a diagnóstico (PAD) | Circular IF 518 |
-| 21-dic-2026 | Rige la Norma Técnica 267 de Fonasa para la Modalidad Libre Elección | Decreto 75 exento, Diario Oficial del 18-dic-2026 |
+| 21-dic-2026 | Rige la Norma Técnica 267 de Fonasa para la Modalidad Libre Elección. Reemplaza a la Resolución 277 de 2011 con casi las mismas exigencias | Decreto 75 exento, Diario Oficial del 18-dic-2026 |
 | 31-dic-2026 | Plazo de la meta COMGES para que la atención primaria pública presente sus solicitudes de acreditación | Orientaciones Técnicas COMGES 2026 |
 | 31-dic-2026 | Isapres y Compin deben tener funcionando sus controles de licencias médicas e iniciar la integración de herramientas tecnológicas | Suseso, Circular 3895 (Compendio de licencias médicas, Libro VI, Título V) |
+| 4-ene-2027 | Un solo procedimiento en la Compin para la revisión obligatoria y el reclamo. **Es un proyecto de circular, sin aprobar** | Suseso, proyecto de circular en trámite |
 | 31-mar-2027 | Primer informe anual de isapres y Compin a la Suseso sobre esos controles [Inferencia sobre el primer año] | Ídem |
 | 30-jun-2027 | Termina el convenio de Fonasa de cirugías no GES pagadas por GRD | Res. Ex. 1G 8 |
 | 15-oct-2027 | Rige la ley de datos personales (Ley 21.719) | Ley 21.855 |
@@ -247,4 +297,5 @@ Cualquiera de las tres necesita un socio con experiencia en el tema. La tabla "R
 | 15-oct-2028 | Terminan los doce meses en que la Agencia puede sancionar con amonestación escrita a las empresas de menor tamaño | Ley 21.719, artículo sexto transitorio |
 | 30-nov-2028 | Termina el convenio de Fonasa de camas críticas pagadas por GRD | Res. Ex. 1G 8 |
 | Sin fecha | El reglamento de la Ley 21.668 sobre interoperabilidad de fichas sigue pendiente | EstadoDiario, citado en el informe |
+| Sin fecha | Reforma de los subsidios por licencia (boletín 17.678-11): dos días sin pago para todos y reembolso a organismos públicos en 30 días, aunque no lo pidan. En la Comisión de Salud del Senado al 16-dic-2026 | Soy de Osorno, citado en el proyecto 4; texto en la carpeta 04 |
 | Sin fecha | La Agencia de Protección de Datos Personales publica la lista orientativa de tratamientos que requieren evaluación de impacto. No la encontré el 21-dic-2026 | Ley 21.719, art. 15 ter |

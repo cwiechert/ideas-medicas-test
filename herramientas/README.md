@@ -2,7 +2,7 @@
 
 ## armar_presentaciones.py
 
-Arma las tres presentaciones a partir de sus láminas. Solo usa Python 3, sin paquetes extra.
+Arma las presentaciones de los proyectos a partir de sus láminas. Solo usa Python 3, sin paquetes extra.
 
 Uso, desde la carpeta raíz del proyecto:
 

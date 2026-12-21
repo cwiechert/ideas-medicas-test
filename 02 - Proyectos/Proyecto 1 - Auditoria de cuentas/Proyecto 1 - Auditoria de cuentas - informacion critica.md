@@ -1,15 +1,15 @@
 # Proyecto 1: auditoría de cuentas hospitalarias antes del envío
 
-Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026. Complementa el [informe de las tres alternativas](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto quedó primero.
+Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026, con las correcciones de la [revisión crítica](<../../03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>). Complementa el [informe](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto empata arriba con la alternativa 4, el control de licencias médicas. Las cifras que se repiten en varios archivos están en la [hoja de datos](<../../00 - Hoja de datos.md>).
 
 **Cómo leer este archivo.** Cada dato lleva su fuente. "Inferencia" marca una conclusión propia a partir de la evidencia. "Solo búsqueda" marca un dato visto en resultados de búsqueda sin abrir la página. Las copias de texto de las fuentes primarias están en [04 - Fuentes primarias/](<../../04 - Fuentes primarias/README.md>).
 
 ## 1. En cinco líneas
 
-- **Qué es.** Revisar cada cuenta antes de enviarla a Fonasa o a la isapre: que cada cargo tenga respaldo en la ficha, que el código no sea de mayor valor que lo realizado y que calce con el arancel o con el paquete. Revisar la codificación de las compras por GRD sería un segundo producto, sin validar. Promete menos objeciones, rebajas y sanciones, no cobrar antes: los días de cobro son el terreno de Finapsys (sección 5).
-- **Por qué ahora.** Desde el 21-dic-2026 rige la Norma Técnica General N°267 de Fonasa. Exige respaldo para cada cobro y lista como infracción cobrar códigos de mayor valor o prestaciones no realizadas ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf)).
+- **Qué es.** Revisar cada cuenta antes de enviarla a Fonasa o a la isapre: que cada cargo tenga respaldo en la ficha, que el código no sea de mayor valor que lo realizado y que calce con el arancel o con el paquete. Promete menos objeciones, rebajas y sanciones, no cobrar antes: los días de cobro son el terreno de Finapsys (sección 5). Dos líneas por probar: la codificación GRD, donde ya hay especialistas, y las prestaciones hechas y no cobradas.
+- **Por qué ahora.** Las isapres deben cubrir los paquetes PAD desde el 1-dic-2026 ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)), y el presupuesto 2027 aumenta las compras públicas a privados ([LyD](https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf)). La Norma 267 de Fonasa **no** es un detonante: reestructura una regla de 2011 que ya exigía lo mismo (sección 2).
 - **Quién paga.** Clínicas privadas con hospitalización: 71 estaban acreditadas para atención cerrada al 30-sep-2026 ([Boletín N°3-2026](https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-acreditacion-enero-septiembre-2026-1.pdf)).
-- **Riesgo principal.** La ley restringe el acceso a la ficha clínica, incluso para el personal administrativo de la propia clínica ([Suseso, Ley 20.584 art. 13](https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html)). La base legal debe quedar resuelta antes del primer piloto.
+- **Riesgo principal.** La ley restringe el acceso a la ficha clínica, incluso para el personal administrativo de la propia clínica ([Suseso, Ley 20.584 art. 13](https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html)). La base legal debe quedar resuelta antes del primer piloto. El segundo riesgo es comercial: por la revisión clínica previa no encontré ninguna venta probada.
 - **Lo que falta saber.** Cuánto les objetan o rebajan a las clínicas por respaldo, códigos o codificación GRD, quién lo revisa hoy y cuánto pagarían por evitarlo. No hay cifras públicas en Chile (sección 8).
 
 ## 2. Reglas de cobro que hay que dominar
@@ -25,7 +25,7 @@ Una clínica privada cobra por al menos siete canales. La última columna es inf
 | Rebases | Fonasa y Servicios de Salud | Atenciones posteriores a la estabilización (solo búsqueda, [Meganoticias](https://www.meganoticias.cl/nacional/424001-red-clinicas-davila-demanda-a-fonsa-servicios-de-salud-millonarios-deudas-30-08-2023.html)). La Dipres dijo que los presupuestos 2024 y 2025 pagaron $ 118 mil millones por rebases y que "no quedan pagos pendientes por este motivo" ([La Tercera, 8-sep-2025](https://www.latercera.com/pulso/noticia/dipres-responde-a-las-clinicas-que-reclaman-su-deuda-no-hay-razones-para-anticipar-que-no-se-va-a-pagar/)) | Igual que en la Ley de Urgencia |
 | Compras de Fonasa pagadas por GRD | Fonasa, por grupo de diagnóstico | Convenios de la Res. Ex. 1G 8 (detalle abajo) | La codificación clínica |
 | Sistema de Acceso Priorizado | Fonasa | Derivación a privados para endoprótesis de rodilla y de cadera, o atención por Libre Elección. Sube 11,4 % en el proyecto de presupuesto 2027 ([LyD](https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf)) | Las reglas del canal por el que entre el paciente |
-| Isapres: paquetes PAD y cuentas | Isapres | PAD con valor único desde el 1-dic-2026 ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)) | Que la cuenta calce con el paquete |
+| Isapres: paquetes PAD y cuentas | Isapres. Es el canal más grande: bonificaron $ 2.106 mil millones en 2025, sin GES ([ICSA 2025](https://www.superdesalud.gob.cl/app/uploads/2026/03/1-resultados_icsa_2025.pdf)) | PAD con valor único desde el 1-dic-2026 ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)). La isapre tiene 60 días corridos para dar la cobertura ([Circular IF 429](https://www.superdesalud.gob.cl/app/uploads/2023/05/articles-22820_recurso_2.pdf)) | Que la cuenta calce con el paquete y no vuelva por errores |
 | Seguros complementarios por ventanilla única | Aseguradoras de vida, después de la isapre | La clínica envía la cuenta a la aseguradora cuando la isapre ya emitió los bonos. El trámite toma "entre 45 días a 6 meses aproximadamente" ([EuroAmerica](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)) | Que la cuenta pase las dos revisiones |
 
 - **MCC.** La Modalidad de Cobertura Complementaria de Fonasa no es un canal. Su licitación quedó desierta en junio de 2025, sin ofertas ([BioBio](https://www.biobiochile.cl/noticias/nacional/chile/2025/06/23/reves-para-fonasa-declaran-desierta-la-licitacion-para-crear-la-modalidad-de-cobertura-complementaria.shtml)). Volvió a quedar desierta en mayo de 2026: solo Zurich ofertó, por 1 de 7 tramos, y el Minsal ordenó una revisión integral ([Pauta](https://www.pauta.cl/actualidad/2026/05/12/fonasa-declara-desierta-segunda-licitacion-de-la-mcc-tras-falta-de-interes-de-las-aseguradoras.html)).
@@ -43,6 +43,12 @@ Una clínica privada cobra por al menos siete canales. La última columna es inf
 ### Fonasa, Modalidad Libre Elección: Norma Técnica General N°267
 
 Fuente de toda la tabla: [Diario Oficial, 18-dic-2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf). Copia local en [04 - Fuentes primarias/](<../../04 - Fuentes primarias/Fonasa - Norma Tecnica General 267 MLE - DO 2026-12-18.txt>).
+
+**No es una regla nueva.** El decreto dice que es "una reestructuración" de la Resolución 277 de 2011 (considerando 5). Comparada con el [texto de la 277 vigente en agosto de 2015](https://www.superdesalud.gob.cl/app/uploads/2011/06/articles-12715_recurso_1.pdf):
+
+- **Ya estaba:** pagar solo "por prestaciones efectivamente realizadas" (6.2 j), los cinco días hábiles para enviar la ficha (4 e), los 210 días para el programa de atención (3.3 b) y las mismas infracciones, con las mismas letras (30.1).
+- **Es nuevo:** los respaldos de exámenes y procedimientos se guardan 5 años y no 2; la ficha, 15 y no 5; y aparece definida la "Revisión de Cuentas del Fonasa", de oficio.
+- **Qué significa** [Inferencia]: las clínicas conviven con esta regla desde hace años, así que ya tienen alguna forma de cumplirla. No leí los cambios a la 277 posteriores a 2015.
 
 | Regla | Texto o dato |
 | --- | --- |
@@ -73,6 +79,8 @@ El Título XXIV de la misma norma enumera, entre otras, estas infracciones ([Dia
 
 ### Isapres: Pago Asociado a un Diagnóstico (PAD)
 
+- **El plazo de la isapre.** Tiene 60 días corridos, desde que recibe el programa médico, para dar la cobertura. El plazo se suspende mientras la clínica corrige errores o entrega antecedentes ([Circular IF 429](https://www.superdesalud.gob.cl/app/uploads/2023/05/articles-22820_recurso_2.pdf)). Una cuenta que no vuelve no detiene el reloj: es un argumento de venta que se puede medir [Inferencia].
+- **Los PAD tienen dos caras.** Obligan a que la cuenta calce con el paquete, pero con precio único hay menos ítems que auditar [Inferencia].
 - Las isapres deben cubrir los paquetes PAD a más tardar el 1-dic-2026, con un valor único que no admite cobro de diferencias ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)).
 
 ### Fonasa: compras pagadas por GRD
@@ -84,7 +92,7 @@ La Resolución exenta 1G 8 de Fonasa lista los convenios de compra centralizada 
 - Cardiopatías congénitas operables en menores de 15 años (GES).
 - Trasplante de progenitores hematopoyéticos.
 
-**Inferencia.** En estas compras, el monto depende del grupo GRD asignado, así que la calidad de la codificación clínica cambia lo que se cobra. Revisar la codificación antes del envío es un segundo producto posible. No lo validé con clínicas.
+**Inferencia.** En estas compras, el monto depende del grupo GRD asignado, así que la calidad de la codificación clínica cambia lo que se cobra. Es un mercado que ya existe y tiene especialistas (sección 5). Se entraría compitiendo.
 
 ## 3. Acceso a los datos: el riesgo legal principal
 
@@ -116,6 +124,8 @@ La Resolución exenta 1G 8 de Fonasa lista los convenios de compra centralizada 
 - dejar los datos dentro de los sistemas de la clínica;
 - entregar a la clínica lo que necesita para su evaluación de impacto: qué datos se usan, para qué y con qué medidas de seguridad. Si revisar cuentas cabe en la letra e) del art. 16 bis, desde octubre de 2027 la clínica tendría que hacer esa evaluación antes de empezar, y eso alarga la venta.
 
+**Otra salida, que venía en el documento original.** Que la ficha la consulte personal autorizado de la clínica y el proveedor reciba solo el resultado. Evitaría que un tercero abra la ficha, pero la clínica pone las horas. También tiene que confirmarlo un abogado [Inferencia].
+
 Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la clínica. Sigue sin resolver si el artículo 13 de la Ley 20.584 permite ese acceso a un tercero que no atiende al paciente.
 
 ## 4. Compradores
@@ -125,6 +135,7 @@ Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la cl�
 | Clínicas privadas con hospitalización acreditadas | 71 al 30-sep-2026: 60 de alta, 7 de mediana y 4 de baja complejidad | [Boletín N°3-2026](https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-acreditacion-enero-septiembre-2026-1.pdf) |
 | Camas privadas | Cerca de 11.700. Banmédica 11,6 %, RedSalud 7,2 %, ACHS 5,8 %, Alemana 5,5 %, Indisa 5,2 %, Bupa 5 %. Esos seis grupos suman el 40,3 % (suma propia) | [La Tercera](https://www.latercera.com/pulso/noticia/empresas-banmedica-redsalud-y-la-achs-las-clinicas-que-lideran-en-participacion-de-mercado-a-nivel-nacional/) |
 | Otros prestadores privados acreditados que cobran a Fonasa e isapres | 206 centros de diálisis, 178 de atención abierta, 58 laboratorios y 43 de imagenología al 30-sep-2026. Compradores posibles, sin validar; sus cuentas parecen más simples que una hospitalización (inferencia) | [Boletín N°3-2026](https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-acreditacion-enero-septiembre-2026-1.pdf) |
+| Gasto de las isapres en prestaciones | $ 2.106.072 millones en 2025, en pesos de diciembre de 2025. Solo prestaciones del plan con código del arancel de Fonasa, sin GES. Cerca de la mitad sería hospitalaria [Inferencia]. La Libre Elección de Fonasa son $ 934 mil millones en el proyecto de presupuesto 2027 | [ICSA 2025, tabla 1A](https://www.superdesalud.gob.cl/app/uploads/2026/03/1-resultados_icsa_2025.pdf); [Dipres](https://www.dipres.gob.cl/597/articles-431281_doc_pdf.pdf) |
 | Deuda del Estado con las clínicas | $ 476 mil millones a enero de 2026, 27 % más que un año antes. De ella, $ 390 mil millones (82 %) era deuda exigible de Fonasa y de los Servicios de Salud | [Puranoticia](https://puranoticia.pnt.cl/nacional/deuda-del-estado-con-clinicas-privadas-llega-a-476-mil-millones-al-cierre) |
 | Qué significa "exigible" | Deuda exigible: prestaciones ya prefacturadas a Fonasa. Una parte está en revisión, mientras Fonasa la valida, y otra ya está validada. No exigible: aún no prefacturada. Por eso "exigible" no significa revisada | [La Tercera, 5-sep-2025](https://www.latercera.com/pulso/noticia/clinicas-alertan-por-fuerte-aumento-en-ultimos-dos-meses-de-la-deuda-que-el-estado-mantiene-con-ellas-apuntan-a-hacienda/) |
 | Composición de la deuda | En julio de 2025, $ 236.728 millones de un total de $ 364.370 millones (65 %) eran cuentas de Ley de Urgencia y rebases. En mayo de 2025 el total era $ 288.634 millones. No encontré el desglose de enero de 2026 | Ídem |
@@ -144,15 +155,18 @@ Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la cl�
 
 | Actor | Qué hace | Fuente |
 | --- | --- | --- |
-| Finapsys | Gestión del ciclo de cobro con IA, para clínicas y aseguradoras. Más de 20 clientes, entre ellos tres aseguradoras, las clínicas de Bupa y la Clínica de la Universidad de los Andes; dice trabajar con "las clínicas más grandes de Chile". Unos US$ 90 millones al mes en cuentas, crece "un 10% mensual", 14 personas y unos US$ 400 mil levantados | [DF, 1-nov-2025](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) |
+| Finapsys | Gestión del ciclo de cobro con IA, para clínicas y aseguradoras. En mayo de 2026 trabajaba "con más de 40 instituciones del rubro, incluyendo a las clínicas más grandes de Chile, isapres y seguros complementarios", el doble que en noviembre de 2025. Triplicó sus ingresos recurrentes, procesa más de US$ 90 millones al mes y levantó US$ 1 millón para que las clínicas "gestionen sus cuentas médicas de punta a punta en un solo sistema" | [DF, 15-may-2026](https://www.df.cl/df-mas/coffee-break/olivo-capital-jaime-arrieta-buk-y-alfonso-eyzaguirre-jp-morgan-entran); [DF, 1-nov-2025](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) |
 | Finapsys, oferta | "La solución completa al ciclo de ingresos de cuentas hospitalarias", con suscripción mensual, piloto gratis y "No requiere integración". Un cliente reporta 75 % menos plazo para digitar coberturas y facturar a isapres. El sitio no menciona auditoría, ficha clínica, respaldo, codificación, GRD, objeciones, Libre Elección ni la Norma 267 (leído el 21-dic-2026) | [Finapsys](https://www.finapsys.cl/) |
 | Equipos internos | RedSalud construyó una IA de contraloría médica dentro de TrakCare: pasó de 200 fichas en seis semanas a 750 en cinco días, y el cumplimiento de protocolos subió de 71,9 % a 86,9 % | [RedSalud](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial) |
 | Codificación GRD externalizada | El Hospital Clínico Mutual de Seguridad codifica desde 2015 "el 100% de los egresos hospitalarios a través de una empresa de codificación externalizada". La tesis que lo evalúa concluye que internalizar es "la alternativa más rentable". No sé qué empresa es | [Universidad de Chile, 2023](https://repositorio.uchile.cl/handle/2250/196054) |
-| Software de codificación | MetaModelo representa en Chile, desde 2022, el software de codificación hospitalaria AshoIndex, de la española Asho (solo búsqueda) | [Alimarket](https://www.alimarket.es/sanidad/noticia/353420/asho-se-expande-a-chile-gracias-a-un-acuerdo-con-la-compania-local-metamodelo) |
-| Auditoras externas de cuentas | No encontré ninguna en Chile. Es ausencia de evidencia en mis búsquedas, no prueba de que no existan | — |
+| Especialistas en codificación GRD | Med-iQ GRD, Metamodelo y Sigesa se presentaron a la licitación de Carabineros para su hospital, adjudicada el 6-nov-2024: licencias y servicio de codificación. Los montos de la página no cuadran entre sí, así que no los uso. Metamodelo representa además el software español AshoIndex desde 2022 (solo búsqueda) | [Ficha 4642-52-LQ24](https://www.ganalicitaciones.cl/resultados/e79f343f-9397529); [Alimarket](https://www.alimarket.es/sanidad/noticia/353420/asho-se-expande-a-chile-gracias-a-un-acuerdo-con-la-compania-local-metamodelo) |
+| Medilex | Ofrece "Revisión técnica y administrativa de cuentas médicas" y "Detección de inconsistencias, duplicidades o sobrevaloraciones". No nombra clientes ni dice si revisa antes o después del envío. Una versión anterior de este archivo decía que no había ninguna auditora externa | [Medilex](https://www.medilex.cl/) |
+| Rivio y Revena, de Brasil | Hacen casi exactamente este proyecto. Rivio audita la ficha desde la internación y cerró R$ 180 millones en 2026; tenía a Colombia y Argentina como destinos prioritarios, pero decidió enfocarse primero en Brasil (solo búsqueda). Revena cobra solo cuando demuestra la pérdida evitada | [Startups](https://startups.com.br/negocios/rodada-de-investimento/rivio-fecha-serie-a-de-r-180m-e-passa-de-r-1-bi-em-valuation/); [Bloomberg Línea](https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/); [Baguete](https://baguete.com.br/public/noticias/revena-capta-r-40-mi-com-canary) |
 | Antecedente fuera de Chile | Waystar, software de pagos de salud con unos 30.000 clientes, compró Iodine Software, que se define como "AI-powered clinical intelligence": documentación clínica y revisión previa al cobro, en más de 1.000 hospitales. Valor empresa de US$ 1.250 millones; anunciada el 23-jul-2025 y cerrada el 1-oct-2025. Waystar dijo que la compra amplía su mercado en más de 15 % | [Anuncio](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/) y [cierre](https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/) |
 
-**Dónde no compite (inferencia).** Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene, contra la ficha. Copiar a Finapsys no es viable, así que el servicio se centra en la revisión clínica; el usuario aprobó el cambio el 21-dic-2026. Finapsys es un complemento: podría ser canal o socio más adelante, pero no conviene acercarse antes de validar el producto. También es la amenaza principal, porque podría sumar la revisión clínica. El detalle está en la [investigación sobre Finapsys](<../../03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>).
+**Dónde no compite (inferencia).** Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene, contra la ficha. Copiar a Finapsys no es viable, así que el servicio se centra en la revisión clínica; el usuario aprobó el cambio el 21-dic-2026. Finapsys es un complemento: podría ser canal o socio más adelante, pero no conviene acercarse antes de validar el producto. También es la amenaza principal, porque podría sumar la revisión clínica: su ronda de mayo de 2026 es para cubrir las cuentas "de punta a punta". El detalle está en la [investigación sobre Finapsys](<../../03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>), escrita antes de encontrar la nota de mayo.
+
+**El incentivo puede ir al revés** [Inferencia]. En la auditoría GRD del Hospital El Carmen cambiaron 43 de 294 casos, y el 88,4 % de los cambios bajó el valor: el hospital había cobrado de más ([Metamodelo](https://www.metamodelo.cl/2026/10/26/resultados-de-auditoria-grd-hospital-el-carmen-2024/), que vende servicios GRD). Quien cobra de más no tiene apuro en pagar para descubrirlo. A quien paga la cuenta, la isapre, le interesa más. Por eso la prueba parte por las isapres.
 
 ## 6. Precio y tamaño
 
@@ -167,7 +181,9 @@ No hay precios públicos de servicios comparables. Finapsys no publica tarifas e
 | Por éxito | Parte de las objeciones y rebajas evitadas, nunca de lo que se factura de más: cobrar un código de mayor valor que lo realizado es infracción (Norma 267, b.2) | Fácil de vender: se paga si funciona | El ingreso llega cuando paga el pagador, con su atraso, y exige medir una línea base |
 | Mixto | Base fija más una parte variable | Reparte el riesgo | Más difícil de negociar |
 
-**Tamaño (supuesto).** El informe estimó US$ 1,5 a 8 millones al año: 50 a 80 clínicas que pagaran entre US$ 30 mil y 100 mil cada una. Es un cálculo plano: no distingue tamaños de clínica ni canales de pago, y los grandes grupos tienden a hacerlo en casa. Para estimarlo bien hay que medir en el piloto tres datos: clínicas alcanzables, cuentas por mes y precio por cuenta.
+**Tamaño (supuesto).** Si las 71 clínicas acreditadas pagaran entre US$ 30 mil y 100 mil al año, serían US$ 2,1 a 7,1 millones. Es el techo: con un 10 %, unas siete clínicas, serían US$ 0,2 a 0,7 millones. Una versión anterior hablaba de "50 a 80 clínicas", más que las acreditadas, e incluía a los grandes grupos, que tienden a hacerlo en casa.
+
+**La economía de cada cuenta.** No hay ninguna estimación de cuánto cuesta revisar una cuenta y cuánto se podría cobrar. Sin eso no se sabe si es negocio. El piloto tiene que medir cuatro datos: clínicas alcanzables, cuentas por mes, minutos de una auditora por cuenta y precio.
 
 **Capital de trabajo (inferencia).** El mínimo es el costo mensual del equipo por los meses hasta el primer piloto pagado, más los meses de desfase del cobro. Con un cobro por éxito, el desfase hereda la demora de Fonasa; por eso conviene partir con tarifa por cuenta o con una base fija. No validé sueldos ni plazos de pago.
 
@@ -185,24 +201,32 @@ Esta sección es inferencia.
 
 | Pregunta | Por qué importa | Cómo cerrarla |
 | --- | --- | --- |
-| ¿Cuánto les objetan o rebajan por respaldo, códigos, recargos o codificación GRD? | Es lo que el servicio promete evitar: si es poco, no hay negocio. No hay cifras públicas en Chile | 10 entrevistas y un diagnóstico pagado de cuentas en 3 clínicas |
+| ¿Cuánto les objetan o rebajan al mes, en pesos, por respaldo, códigos, recargos o codificación GRD? | Es lo que el servicio promete evitar: si es poco, no hay negocio. En la red pública, Fonasa encuentra una discrepancia promedio de 17,9 % en la codificación GRD ([Metamodelo](https://www.metamodelo.cl/2026/10/26/resultados-de-auditoria-grd-hospital-el-carmen-2024/)); de las clínicas privadas no hay cifra | Primero 4 o 5 isapres, que son quienes objetan; después 5 clínicas medianas |
+| ¿Cuánto dejan de cobrar por prestaciones hechas y no cargadas? | Es plata que entra, más fácil de vender que una objeción evitada [Inferencia] | Entrevistas y diagnóstico pagado |
+| ¿Cuánto cuesta revisar una cuenta? | Define si el servicio gana plata | Medir minutos por cuenta en el diagnóstico |
 | ¿Quién revisa hoy el respaldo clínico antes de enviar la cuenta? | Si ya lo hace un equipo propio o un tercero, no hay espacio | Entrevistas |
 | ¿Usan Finapsys u otro software de cobro, y qué no les resuelve? | Separa al complemento del sustituto | Entrevistas |
 | ¿Puede un auditor externo revisar fichas o registros de respaldo? | Define cómo se diseña el servicio | Informe de un abogado de salud antes del piloto |
-| ¿Cuánto pagarían y con qué modelo? | Todo el tamaño de mercado es un supuesto | Pilotos pagados con 2 o 3 clínicas |
-| ¿Hay demanda de revisión de codificación GRD? | Sería un segundo producto | Preguntar a clínicas con convenios GRD de Fonasa |
+| ¿Cuánto pagarían y con qué modelo? | Todo el tamaño de mercado es un supuesto | Propuesta escrita con precio a las clínicas que mostraron una pérdida |
+| ¿Quién codifica sus egresos GRD, y está conforme? | El mercado existe y tiene especialistas: falta saber si queda espacio | Preguntar a clínicas con convenios GRD de Fonasa |
 | ¿Qué parte de lo que cobra cada clínica va por Libre Elección, Ley de Urgencia, GRD, isapres y seguros complementarios? | Define qué reglas revisar y cuánto depende del Estado. Con seguro complementario, la cuenta pasa por dos revisores | Entrevistas; pedir el desglose de cuentas por pagador en el diagnóstico pagado |
 | ¿Cuál es el desglose de la deuda a enero de 2026? | El de julio de 2025 (65 % Ley de Urgencia y rebases) puede haber cambiado | Pedirlo a Clínicas de Chile A.G. |
 | ¿Cuántas clínicas con hospitalización hay en total, acreditadas o no? | Las 71 acreditadas pueden subestimar el mercado | Listado de establecimientos del DEIS del Minsal |
+| ¿Cuántas de las 71 son independientes de los grandes grupos? | Son las compradoras realistas | Cruzar el listado de acreditadas con los grupos |
 | ¿Hay un error propio medido? Un resultado de búsqueda dice que en 2020 cerca del 80 % de las cuentas de pacientes derivados tenía errores administrativos | Sería la única cifra sobre error propio, pero no se abrió la página y no se usa como evidencia | Solo búsqueda ([DF](https://www.df.cl/df-mas/coffee-break/fonasa-se-pone-al-dia-con-las-clinicas-les-pago-135-mil-millones)); confirmar con Fonasa o en entrevistas |
 | ¿Factoring sobre cuentas auditadas? | Lo sugirió una revisión externa; el gremio dice que la revisión de Fonasa frena el factoring | Una pregunta en las entrevistas |
 | ¿Cuántos socios y pacientes tiene Clínicas de Chile A.G.? | Da el tamaño del gremio | Pedirlo al gremio; la fuente encontrada rechazó el acceso automático |
+
+**La prueba.** El orden de las conversaciones, las preguntas y los umbrales están en el informe, en "Cómo probarlas en seis semanas". Parte por las isapres, sigue con 5 clínicas medianas y termina con una propuesta escrita con precio.
 
 ## 9. Fuentes
 
 **Primarias**
 
 - [Norma Técnica General N°267, decreto 75 exento (Diario Oficial, 18-dic-2026)](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf)
+- [Resolución exenta 277 de 2011, Minsal: la norma que la 267 reemplazó (texto de agosto de 2015)](https://www.superdesalud.gob.cl/app/uploads/2011/06/articles-12715_recurso_1.pdf)
+- [Superintendencia de Salud: Circular IF 429, tramitación y pago de cuentas médicas](https://www.superdesalud.gob.cl/app/uploads/2023/05/articles-22820_recurso_2.pdf)
+- [Superintendencia de Salud: ICSA 2025, costos de las isapres](https://www.superdesalud.gob.cl/app/uploads/2026/03/1-resultados_icsa_2025.pdf)
 - [Fonasa, Resolución exenta 1G 8: convenios con pago por GRD (Diario Oficial, 11-feb-2026)](https://www.diariooficial.interior.gob.cl/publicaciones/2026/02/11/44373/01/2766636.pdf)
 - [Superintendencia de Salud: Circular IF 518, texto refundido](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)
 - [Suseso: Ley 20.584, artículo 13](https://www.suseso.gob.cl/612/w3-propertyvalue-130630.html)
@@ -225,6 +249,9 @@ Esta sección es inferencia.
 - [Nuevo Poder: deuda de Fonasa con Red Dávila](https://www.nuevopoder.cl/fonasa-acumula-deuda-de-73-mil-mills-con-red-davila-advierten-impacto-en-sus-finanzas/)
 - [Hora12: clínicas y factoring](https://hora12.cl/2025/09/30/crisis-de-liquidez-clinicas-privadas-elevan-el-tono-por-deuda-estatal-record-de-424-mil-millones/)
 - [DF, 1-nov-2025: Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) y [sitio de Finapsys](https://www.finapsys.cl/)
+- [DF, 15-may-2026: ronda de Finapsys](https://www.df.cl/df-mas/coffee-break/olivo-capital-jaime-arrieta-buk-y-alfonso-eyzaguirre-jp-morgan-entran)
+- [Licitación 4642-52-LQ24 de Carabineros, codificación GRD](https://www.ganalicitaciones.cl/resultados/e79f343f-9397529), [Metamodelo: auditoría del Hospital El Carmen](https://www.metamodelo.cl/2026/10/26/resultados-de-auditoria-grd-hospital-el-carmen-2024/) y [Medilex](https://www.medilex.cl/)
+- Rivio: [Startups](https://startups.com.br/negocios/rodada-de-investimento/rivio-fecha-serie-a-de-r-180m-e-passa-de-r-1-bi-em-valuation/) y [Bloomberg Línea](https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/) (solo búsqueda). Revena: [Baguete](https://baguete.com.br/public/noticias/revena-capta-r-40-mi-com-canary)
 - [Waystar, 23-jul-2025: anuncio de la compra de Iodine Software](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/) y [cierre, 1-oct-2025](https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/)
 - [Alimarket: acuerdo de Asho con MetaModelo](https://www.alimarket.es/sanidad/noticia/353420/asho-se-expande-a-chile-gracias-a-un-acuerdo-con-la-compania-local-metamodelo) (solo búsqueda)
 - [RedSalud: contraloría médica con IA](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial)

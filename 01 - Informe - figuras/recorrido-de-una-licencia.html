@@ -1,0 +1,115 @@
+<!-- Figura del informe: el recorrido de una licencia médica y dónde entran las alternativas 4 y 5.
+     Para regenerar el PNG: python herramientas/armar_figuras.py
+     Los pasos salen de la Suseso (proyección 2026, Compendio de licencias médicas y dictamen
+     R-01-S-112737-2025). Dónde entra cada alternativa es inferencia propia, como dice el pie. -->
+<meta name="ancho" content="1400">
+<style>
+:root{
+  --dark:#14232B; --light:#F8F7F3; --body:#3E4A52; --muted:#5B6770; --line:#C3CBC6;
+  --a4:#94500C; --a4-claro:#F8E6D2;
+  --a5:#A3264B; --a5-claro:#F7E0E7;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{background:var(--light);}
+body{width:1400px;font-family:Inter,Arial,sans-serif;color:var(--body);-webkit-font-smoothing:antialiased;}
+.figura{padding:44px 48px 40px;}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:34px;line-height:1.15;color:var(--dark);}
+.bajada{font-size:19px;line-height:1.4;color:var(--muted);margin-top:10px;max-width:1240px;}
+
+.mapa{display:grid;grid-template-columns:52px 469px repeat(4,177px);column-gap:15px;margin-top:30px;}
+.carril-titulo{grid-row:1;align-self:start;font-size:16px;line-height:1.3;padding-bottom:10px;}
+.carril-titulo b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:19px;line-height:1.2;}
+.c1{grid-column:3;color:var(--a4);}
+.c2{grid-column:4;color:var(--muted);}
+.c3{grid-column:5;color:var(--a5);}
+.c4{grid-column:6;color:var(--muted);}
+
+.etapa{grid-column:2;align-self:end;font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:16px 0 10px;border-bottom:2px solid var(--line);margin-bottom:4px;}
+.linea{grid-column:1;position:relative;}
+.linea::before{content:"";position:absolute;left:24.5px;top:0;bottom:0;width:3px;background:var(--line);}
+
+.num{grid-column:1;position:relative;display:flex;justify-content:center;}
+.num::before{content:"";position:absolute;left:24.5px;top:0;bottom:0;width:3px;background:var(--line);}
+.num.primero::before{top:32px;}
+.num.ultimo::before{bottom:auto;height:32px;}
+.num span{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin-top:12px;border-radius:50%;background:var(--dark);color:#fff;font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:21px;}
+
+.paso{grid-column:2;padding:12px 0 18px;}
+.paso h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:23px;line-height:1.2;color:var(--dark);}
+.paso p{font-size:18px;line-height:1.38;margin-top:5px;}
+
+.barra{margin:8px 0;border-radius:10px;padding:12px 12px;font-size:16px;line-height:1.32;}
+.barra.a4{grid-column:3;background:var(--a4);color:#fff;}
+.barra.a4.claro{background:var(--a4-claro);color:#7A4008;}
+.barra.a5{grid-column:5;background:var(--a5);color:#fff;}
+.barra.a5.claro{background:var(--a5-claro);color:var(--a5);}
+.barra.vecino{background:transparent;border:2px dashed var(--muted);color:var(--dark);padding:10px;}
+
+.pie{margin-top:26px;border-top:2px solid var(--line);padding-top:18px;}
+.leyenda{display:flex;gap:34px;font-size:16px;color:var(--body);}
+.leyenda span{display:flex;align-items:center;gap:10px;}
+.leyenda i{display:inline-block;width:34px;height:20px;border-radius:5px;}
+.leyenda .solido{background:var(--muted);}
+.leyenda .claro{background:#DCE1DB;}
+.leyenda .vecino{border:2px dashed var(--muted);}
+.nota{font-size:17px;line-height:1.4;color:var(--body);margin-top:14px;}
+.fuente{font-size:14px;line-height:1.4;color:var(--muted);margin-top:10px;}
+</style>
+
+<div class="figura">
+<h1>El recorrido de una licencia médica y dónde entran las alternativas 4 y 5</h1>
+<p class="bajada">Caso típico: una persona con isapre. Con Fonasa, la Compin hace los pasos 3 a 5. La alternativa 4 le vende a la isapre, y la 5, al empleador público que espera el reembolso.</p>
+
+<div class="mapa">
+<p class="carril-titulo c1"><b>Alternativa 4</b>Control de licencias para isapres</p>
+<p class="carril-titulo c2"><b>Vecinos de la 4</b>Ya le venden a la isapre</p>
+<p class="carril-titulo c3"><b>Alternativa 5</b>Recuperar subsidios para empleadores públicos</p>
+<p class="carril-titulo c4"><b>Vecinos de la 5</b>Ya le venden al municipio</p>
+
+<p class="etapa" style="grid-row:2">Antes de la isapre</p>
+
+<div class="num primero" style="grid-row:3"><span>1</span></div>
+<div class="paso" style="grid-row:3"><h2>Emisión</h2><p>El médico atiende y genera la licencia, casi siempre electrónica.</p></div>
+<div class="num" style="grid-row:4"><span>2</span></div>
+<div class="paso" style="grid-row:4"><h2>Empleador</h2><p>La completa en el sistema y la envía a la isapre. Si es público, sigue pagando el sueldo.</p></div>
+
+<div class="linea" style="grid-row:5"></div>
+<p class="etapa" style="grid-row:5">En la isapre</p>
+
+<div class="num" style="grid-row:6"><span>3</span></div>
+<div class="paso" style="grid-row:6"><h2>Revisión</h2><p>La isapre tiene 3 días hábiles para pronunciarse.</p></div>
+<div class="num" style="grid-row:7"><span>4</span></div>
+<div class="paso" style="grid-row:7"><h2>Peritaje</h2><p>Si hay dudas, otro médico evalúa a la persona.</p></div>
+<div class="num" style="grid-row:8"><span>5</span></div>
+<div class="paso" style="grid-row:8"><h2>Decisión</h2><p>Autoriza, reduce o rechaza. Firma el contralor médico.</p></div>
+
+<div class="linea" style="grid-row:9"></div>
+<p class="etapa" style="grid-row:9">Después de la decisión</p>
+
+<div class="num" style="grid-row:10"><span>6</span></div>
+<div class="paso" style="grid-row:10"><h2>Compin</h2><p>Revisa todo rechazo o reducción, haya reclamo o no.</p></div>
+<div class="num" style="grid-row:11"><span>7</span></div>
+<div class="paso" style="grid-row:11"><h2>Suseso</h2><p>Última instancia, si alguien apela a la Compin.</p></div>
+<div class="num ultimo" style="grid-row:12"><span>8</span></div>
+<div class="paso" style="grid-row:12"><h2>Pago o reembolso</h2><p>El subsidio va al trabajador. Si el empleador es público, va al empleador, que ya pagó el sueldo: debe pedirlo en 6 meses a la Compin, o en 5 años a la isapre o a la caja.</p></div>
+
+<p class="barra a4" style="grid-row:6/9">Ayuda a elegir qué autorizar, qué mandar a peritaje y con qué expediente. Decide el contralor, no el software</p>
+<p class="barra a4 claro" style="grid-row:10/12">Menos rechazos que la Compin o la Suseso dan vuelta</p>
+<p class="barra vecino" style="grid-column:4;grid-row:6/9">Peritajes: Cetep y TrustDoc, que también audita licencias en lote. Fraude: ALTO Inmune</p>
+<p class="barra a5" style="grid-row:4">Registra cada licencia, quién debe pagarla y cuándo vence el plazo</p>
+<p class="barra a5" style="grid-row:12">Cobra el reembolso y reclama lo que falta antes de que prescriba</p>
+<p class="barra vecino" style="grid-column:6;grid-row:4">Software: Codesil, CAS-Chile y SMC</p>
+<p class="barra vecino" style="grid-column:6;grid-row:12">Consultoras a comisión: Brokers Asociados, Valia y Gestor Plus, entre otras</p>
+</div>
+
+<div class="pie">
+<div class="leyenda">
+<span><i class="solido"></i>Dónde trabaja</span>
+<span><i class="claro"></i>Dónde se nota su efecto</span>
+<span><i class="vecino"></i>Servicio vecino, ya en venta</span>
+</div>
+<p class="nota">Las dos alternativas chocan: en el paso 8, la isapre es quien le debe al empleador público. No se le puede vender a una y cobrarle para el otro.</p>
+<p class="nota">VigIA, la inteligencia artificial de la Suseso, vigila todo el recorrido: busca redes de licencias fraudulentas. No decide licencias.</p>
+<p class="fuente">Fuentes: Suseso, proyección 2026 (plazos), Compendio de licencias médicas (Libros II y III) y dictamen R-01-S-112737-2025; Ley 19.117 y Ley 18.196, art. 12; TrustDoc; DF, 19-jun-2025; Mercado Público (licitaciones 2078-25-LE26, 2455-3-LQ24 y 1658-229-LQ25); Contraloría, informe 347-19; Codesil; Radio Universidad de Chile, 28-sep-2026. Dónde entra cada alternativa es inferencia propia.</p>
+</div>
+</div>

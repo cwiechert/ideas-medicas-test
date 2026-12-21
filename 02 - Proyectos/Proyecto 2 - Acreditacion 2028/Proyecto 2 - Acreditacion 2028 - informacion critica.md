@@ -1,6 +1,6 @@
 # Proyecto 2: preparación para la acreditación obligatoria de 2028
 
-Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026. Complementa el [informe de las tres alternativas](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto quedó segundo.
+Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026, con las correcciones de la [revisión crítica](<../../03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>). Complementa el [informe](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto queda cuarto, detrás de la auditoría de cuentas, del control de licencias médicas y de la recuperación de subsidios para empleadores públicos. Las cifras que se repiten en varios archivos están en la [hoja de datos](<../../00 - Hoja de datos.md>).
 
 **Cómo leer este archivo.** Cada dato lleva su fuente. "Inferencia" marca una conclusión propia a partir de la evidencia. "Solo búsqueda" marca un dato visto en resultados de búsqueda sin abrir la página. Las copias de texto de las fuentes primarias están en [04 - Fuentes primarias/](<../../04 - Fuentes primarias/README.md>).
 
@@ -9,8 +9,8 @@ Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026
 - **Qué es.** Preparar a un centro de salud para aprobar la acreditación de la Superintendencia: diagnóstico contra el estándar, protocolos, evaluaciones internas de prueba y seguimiento hasta la evaluación en terreno.
 - **Por qué ahora.** El DS 29 de 2025 exige acreditación para dar GES a los prestadores de odontología y a los laboratorios de anatomía patológica desde el 1-jul-2028. También la exige al 80 % de los centros de atención primaria en la misma fecha ([Diario Oficial, 16-ene-2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/01/16/44350/01/2748196.pdf)). La atención abierta privada que da GES, de cualquier complejidad, ya debe estar acreditada hoy: no es mercado nuevo.
 - **El hallazgo nuevo.** Al 30-sep-2026 había solo 1 prestador odontológico y 2 laboratorios de anatomía patológica acreditados en todo Chile ([Boletín N°3-2026](https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-acreditacion-enero-septiembre-2026-1.pdf)).
-- **Riesgo principal.** No encontré pruebas de que alguien pague a un tercero por prepararse, y el Estado apoya gratis a la red pública ([COMGES 2026](https://www.minsal.cl/wp-content/uploads/2026/03/Orientaciones-Tecnicas-COMGES-2026-Version-1.1-FINAL-Marzo-2026.pdf)).
-- **Lo que falta saber.** Cuántos prestadores de odontología y de anatomía patológica dan GES y quedan obligados, y si pagan por ayuda.
+- **Riesgo principal.** Los montos son chicos y ya hay competencia: consultoras con más de quince años vendiendo esta preparación (sección 7), y el Estado, que apoya gratis a la red pública ([COMGES 2026](https://www.minsal.cl/wp-content/uploads/2026/03/Orientaciones-Tecnicas-COMGES-2026-Version-1.1-FINAL-Marzo-2026.pdf)).
+- **Lo que falta saber.** Cuántos prestadores de odontología y de anatomía patológica dan GES y quedan obligados, si tienen presupuesto para ayuda y qué cobran las consultoras que ya existen.
 
 ## 2. La obligación: DS 29 de 2025, artículo 15
 
@@ -110,14 +110,16 @@ No encontré en la página del trámite el arancel para odontología ni para ana
 | Actor | Rol | Fuente |
 | --- | --- | --- |
 | Servicios de Salud | Apoyo gratuito a los centros de su red | [COMGES 2026](https://www.minsal.cl/wp-content/uploads/2026/03/Orientaciones-Tecnicas-COMGES-2026-Version-1.1-FINAL-Marzo-2026.pdf) |
-| Entidades acreditadoras | Evalúan; no preparan. Están en un registro público de la Superintendencia | [Registro](https://www.superdesalud.gob.cl/tax-registros/registro-de-entidades-acreditadoras-4330/en-orden-alfabetico-4743) (solo búsqueda) |
-| Consultoras de acreditación | No encontré ninguna con oferta pública ni licitaciones municipales de asesoría. Es ausencia de evidencia, no prueba | — |
+| Entidades acreditadoras | Evalúan, y también pueden asesorar. No pueden evaluar a un prestador al que hayan dado, "en los últimos doce meses, asesoría en materias de calidad en salud, acreditación…". Están en un registro público de la Superintendencia | [DS 15 de 2007, art. 24 b](https://www.ispch.cl/sites/default/files/decreto_15_reglamento_sistema_acreditacion.pdf), texto original; [registro](https://www.superdesalud.gob.cl/tax-registros/registro-de-entidades-acreditadoras-4330/en-orden-alfabetico-4743) (solo búsqueda) |
+| Consultoras de acreditación | Venden justo este servicio. Acreditasur, creada en 2010, es además acreditadora y declara más de 40 procesos. Acredita Chile dice asesorar desde 2008. Más Calidad en Salud vende autoevaluación y acompañamiento. Son declaraciones propias, sin precios. Qualitypro, Akredita y A&A aparecieron solo en búsqueda | [Acreditasur](https://acreditasur.cl/); [Acredita Chile](https://acreditachilespa.cl/quienes-somos/); [Más Calidad en Salud](https://mascalidadensalud.com/) |
 | Proveedores de ficha clínica | Canal o competidor: Rayen declara operar en 4 de cada 5 recintos | [TXS+](https://txsplus.com/2026/09/capacidades-tecnologicas-transacciones/) |
 | Grandes grupos privados | Lo hacen en casa: RedSalud revisa fichas con su propia IA | [RedSalud](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial) |
 
+**Qué significa** [Inferencia]. Una versión anterior decía "no encontré ninguna" consultora: era falso. Que existan desde hace años indica que alguien paga, pero también que un entrante necesita una diferencia. La más clara es el segmento dental, donde casi nadie está acreditado. No encontré licitaciones municipales de asesoría: hay que buscarlas a mano en Mercado Público.
+
 ## 8. Precio y tamaño
 
-- Supuesto del informe: si los cerca de 390 CESFAM que faltaban pagaran entre $ 5 y 7 millones por ciclo, el mercado público sería de $ 1.900 a 2.700 millones cada tres años, unos US$ 0,7 a 1 millón al año. No está validado y no incluye a los privados.
+- Supuesto del informe: si los cerca de 390 CESFAM que faltaban pagaran entre $ 5 y 7 millones por ciclo, el mercado público sería de $ 1.900 a 2.700 millones cada tres años, unos US$ 0,7 a 1 millón al año. Es el techo: con un 10 % de esos centros serían US$ 0,07 a 0,1 millones al año. No está validado y no incluye a los privados.
 - El segmento de odontología y anatomía patológica no tiene tamaño: falta contar a los prestadores obligados.
 
 ## 9. Equipo mínimo
@@ -135,9 +137,12 @@ Esta sección es inferencia.
 | ¿Cuántos prestadores de odontología y de anatomía patológica dan GES? | Es el segmento con la obligación más clara y casi sin acreditados | Preguntar a la Intendencia de Prestadores; revisar las redes GES de las isapres |
 | ¿El alza del per cápita 2027 quedó en la ley aprobada? | Define la plata municipal de 2027 | Leer la Ley de Presupuestos 2027, partida 16 |
 | ¿Quién paga el arancel en los centros públicos? | Afecta lo que queda para preparación | Preguntar a la Superintendencia o a un Servicio de Salud |
-| ¿Los municipios compran asesoría de acreditación? | Hoy no hay ninguna prueba | Buscar a mano en Mercado Público y entrevistar a 5 departamentos de salud municipales |
-| ¿Puede una entidad acreditadora asesorar a quien evalúa? | Define si las acreditadoras compiten | Leer las inhabilidades del reglamento DS 15 de 2007 en [BCN](https://www.bcn.cl/leychile/navegar?idNorma=262240) |
+| ¿Los municipios compran asesoría de acreditación? | Hay consultoras, pero no encontré compras municipales | Buscar a mano en Mercado Público y entrevistar a departamentos de salud municipales |
+| ¿Qué cobran las consultoras que ya existen, y a quién le venden? | Fija el precio de referencia y muestra si queda espacio | Pedir una cotización; preguntar a prestadores ya acreditados |
+| Cerrada: ¿puede una entidad acreditadora asesorar a quien evalúa? | No, si lo asesoró en los últimos doce meses. Sí puede asesorar a otros, así que las acreditadoras compiten | [DS 15 de 2007, art. 24 b](https://www.ispch.cl/sites/default/files/decreto_15_reglamento_sistema_acreditacion.pdf). Leí el texto original: falta comprobar si fue modificado |
 | ¿Se postergará 2028? | Chile ya postergó la ley de datos personales | Seguir al Minsal y a la Superintendencia; la Ley 21.855 movió esa ley al 15-oct-2027 ([Digital Policy Alert](https://digitalpolicyalert.org/event/46538-law-no-21855-postponed-entry-into-force-of-law-no-21719-regulating-protection-and-processing-of-personal-data-to-15-october-2027)) |
+
+**La prueba.** Este proyecto es el plan de respaldo: se prueba con 5 prestadores dentales que den GES si ni las isapres ni las clínicas reaccionan. El detalle está en el informe, en "Cómo probarlas en seis semanas".
 
 ## 11. Fuentes
 
@@ -150,6 +155,7 @@ Esta sección es inferencia.
 - [Superintendencia de Salud: recomendaciones REG 1.1](https://www.superdesalud.gob.cl/app/uploads/2026/08/reg-1-1-sis.pdf)
 - [Superintendencia de Salud: Circular IP N°68](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-ip-n-68-modifica-version-n-6_0001-1.pdf)
 - [Superintendencia de Salud: propuesta de nuevo modelo de estándar, 2026](https://www.superdesalud.gob.cl/app/uploads/2026/03/doc_nuevo-modelo-estandar-acreditacion-4.pdf)
+- [DS 15 de 2007, reglamento del sistema de acreditación, texto original](https://www.ispch.cl/sites/default/files/decreto_15_reglamento_sistema_acreditacion.pdf)
 - [Minsal: Orientaciones Técnicas COMGES 2026](https://www.minsal.cl/wp-content/uploads/2026/03/Orientaciones-Tecnicas-COMGES-2026-Version-1.1-FINAL-Marzo-2026.pdf)
 - [ChileCompra: Compra Ágil](https://www.chilecompra.gob.cl/ley-compra-agil/)
 - [Dipres: proyecto de Ley de Presupuestos 2027, partida del Minsal](https://www.dipres.gob.cl/597/articles-431281_doc_pdf.pdf)
@@ -158,6 +164,7 @@ Esta sección es inferencia.
 
 - [Emol: Minsal y alcaldes, 13-may-2026](https://www.emol.com/noticias/Nacional/2026/05/13/1199929/minsal-reunion-alcaldes-recortes-salud.html)
 - [TXS+: capacidades tecnológicas de Rayen](https://txsplus.com/2026/09/capacidades-tecnologicas-transacciones/)
+- [Acreditasur](https://acreditasur.cl/), [Acredita Chile](https://acreditachilespa.cl/quienes-somos/) y [Más Calidad en Salud](https://mascalidadensalud.com/)
 - [RedSalud: contraloría médica con IA](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial)
 - [Digital Policy Alert: Ley 21.855](https://digitalpolicyalert.org/event/46538-law-no-21855-postponed-entry-into-force-of-law-no-21719-regulating-protection-and-processing-of-personal-data-to-15-october-2027)
 
@@ -166,4 +173,4 @@ Esta sección es inferencia.
 - [SII: valores de la UTM 2026](https://www.sii.cl/valores_y_fechas/utm/utm2026.htm)
 - [Superintendencia de Salud: estándar odontológico, 2021](https://www.superdesalud.gob.cl/noticias/2021/10/intendenta-de-prestadores-presento-nuevo-estandar-odontologico/)
 - [Superintendencia de Salud: registro de entidades acreditadoras](https://www.superdesalud.gob.cl/tax-registros/registro-de-entidades-acreditadoras-4330/en-orden-alfabetico-4743)
-- [BCN: reglamento DS 15 de 2007](https://www.bcn.cl/leychile/navegar?idNorma=262240)
+- Otras consultoras: [Qualitypro](https://qualityprochile.cl/pro/), [Akredita](https://akredita.cl/) y [A&A](https://acreditacionesyasesoriasensalud.cl/nuestros-servicios/). Sus sitios rechazaron la lectura automática

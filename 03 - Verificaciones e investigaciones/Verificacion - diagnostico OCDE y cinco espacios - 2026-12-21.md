@@ -1,5 +1,7 @@
 # Verificación: diagnóstico OCDE y cinco espacios para emprender
 
+> **Nota posterior.** Este archivo compara con el orden de alternativas que había entonces. Ese orden cambió con la [revisión crítica](<Revision critica del proyecto - 2026-12-21.md>), y la Norma 267 dejó de contar como regla nueva.
+
 21 de diciembre de 2026. El usuario pegó un documento externo, probablemente escrito por otra IA. Tiene cuatro partes: una comparación de Chile con la OCDE, cinco problemas del sistema, cinco deudas tecnológicas y cinco espacios para emprender. Aquí reviso cada afirmación y evalúo si algún espacio supera a la alternativa 1 del [informe](<../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>).
 
 Marcas, iguales a las del informe:

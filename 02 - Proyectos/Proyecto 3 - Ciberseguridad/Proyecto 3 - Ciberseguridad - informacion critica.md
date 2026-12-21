@@ -1,6 +1,6 @@
 # Proyecto 3: ciberseguridad y cumplimiento para prestadores de salud
 
-Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026. Complementa el [informe de las tres alternativas](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto quedó tercero.
+Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026, con las correcciones de la [revisión crítica](<../../03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>). Complementa el [informe](<../../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>), donde este proyecto queda quinto y condicionado. Las cifras que se repiten en varios archivos están en la [hoja de datos](<../../00 - Hoja de datos.md>).
 
 **Cómo leer este archivo.** Cada dato lleva su fuente. "Inferencia" marca una conclusión propia a partir de la evidencia. "Solo búsqueda" marca un dato visto en resultados de búsqueda sin abrir la página. Las copias de texto de las fuentes primarias están en [04 - Fuentes primarias/](<../../04 - Fuentes primarias/README.md>).
 
@@ -9,7 +9,7 @@ Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026
 - **Qué es.** Preparar a hospitales y clínicas para cumplir la Ley 21.663 y acompañarlos cuando ocurre un incidente: diagnóstico, sistema de gestión, planes de continuidad, capacitación y reporte al CSIRT Nacional.
 - **Por qué ahora.** Los deberes de los operadores de importancia vital (OIV), el reporte de incidentes y las sanciones rigen desde el 1-mar-2025 ([Carey](https://www.carey.cl/carey3/en/entry-into-force-of-the-cybersecurity-law)). La ANCI ya calificó a prestadores de salud como OIV en dos etapas ([Diario Oficial, 24-jul-2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf)).
 - **Quién paga.** Prestadores de salud OIV, que tienen más deberes y multas mayores, y el resto de los hospitales y clínicas, con deberes básicos.
-- **Riesgo principal.** El espacio ya lo ocupan empresas de seguridad y estudios de abogados, y el servicio exige credenciales y respuesta a toda hora. Por eso el informe lo deja tercero y condicionado: solo es viable con un socio que aporte esas dos cosas.
+- **Riesgo principal.** El espacio ya lo ocupan empresas de seguridad y estudios de abogados, y el servicio exige credenciales y respuesta a toda hora. Además, no encontré ningún contrato de ciberseguridad de una clínica o un hospital chileno. Por eso el informe lo deja cuarto y condicionado: solo es viable con un socio que aporte esas dos cosas.
 - **Lo que falta saber.** Cuántos prestadores OIV aún no tienen proveedor, cuánto pagan, y cuándo habrá certificadores autorizados por la ANCI.
 
 ## 2. La ley: Ley 21.663, Ley Marco de Ciberseguridad
@@ -46,7 +46,7 @@ Al 30-sep-2026 había 124 prestadores de atención cerrada de alta complejidad a
 
 ## 4. Incidentes y presión externa
 
-- La ANCI recibió 566 reportes de incidentes significativos entre enero y el 15-oct-2026, frente a 213 en todo 2025. En salud pasaron de unos 20 a casi 50 ([BioBio](https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/07/ciberataques-a-servicios-esenciales-organismos-han-reportado-566-incidentes-significativos-en-2026.shtml)).
+- La ANCI recibió 566 reportes de incidentes significativos entre enero y el 15-oct-2026, frente a 213 en 2025. En salud pasaron de unos 20 a casi 50 ([BioBio](https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/07/ciberataques-a-servicios-esenciales-organismos-han-reportado-566-incidentes-significativos-en-2026.shtml)). El reporte es obligatorio desde el 1-mar-2025, así que los 213 cubren diez meses y no el año. En promedio mensual, pasó de unos 21 a unos 60 [Inferencia].
 - En diciembre de 2025 se filtraron unos 250 GB de Clínica Dávila tras una intrusión externa, y el Sernac ofició a la clínica ([CNN Chile](https://www.cnnchile.com/pais/sernac-oficia-a-clinica-davila-y-a-servicios-medicos-por-filtracion-de-datos-sensibles-tras-hackeo_20251224/), [Meganoticias](https://www.meganoticias.cl/nacional/510235-sernac-oficia-clinica-davila-filtracion-de-datos-hackeo-24-12-2025.html)).
 - La ley de datos personales (Ley 21.719) suma un segundo regulador desde el 15-oct-2027. La Ley 21.855, publicada el 23-nov-2026, movió a esa fecha la entrada en vigencia ([Garrigues](https://www.garrigues.com/es_ES/noticia/chile-aplaza-octubre-2027-entrada-vigencia-nueva-ley-proteccion-datos-personales-modifica), [Diario Constitucional](https://www.diarioconstitucional.cl/legislativo/publican-ley-que-posterga-la-entrada-en-vigor-de-la-normativa-sobre-proteccion-de-datos-personales)).
 
@@ -106,8 +106,8 @@ Se reabre si las entrevistas del proyecto 1 muestran clínicas sin proveedor par
 
 ## 6. Precio y tamaño
 
-- Supuesto del informe: si las 114 instituciones de salud OIV pagaran entre US$ 40 mil y 120 mil al año, el mercado sería de US$ 4,6 a 13,7 millones al año, sin contar a quienes no son OIV. No está validado y buena parte ya lo atienden proveedores establecidos.
-- No encontré licitaciones de hospitales chilenos con montos adjudicados por servicios de ciberseguridad.
+- Supuesto del informe: si las 114 instituciones de salud OIV pagaran entre US$ 40 mil y 120 mil al año, el mercado sería de US$ 4,6 a 13,7 millones al año, sin contar a quienes no son OIV. Es el techo: con un 10 % de ellas serían US$ 0,46 a 1,37 millones. No está validado, y buena parte ya la atenderían proveedores establecidos [Inferencia].
+- Prueba de pago en salud: ninguna. Busqué dos veces contratos o licitaciones de ciberseguridad de clínicas u hospitales chilenos y no aparecieron. Las fichas de Mercado Público no se dejan leer bien de forma automática: hay que buscarlas a mano.
 
 ## 7. Equipo mínimo
 
@@ -129,6 +129,8 @@ Esta sección es inferencia.
 | ¿Las clínicas grandes ya tienen proveedor para la Ley 21.719? | Ellas no tienen el año de amonestación | Preguntarlo en las entrevistas del proyecto 1 |
 | ¿La evaluación de impacto del art. 15 ter alcanza a todo prestador de salud? | Si es así, casi todos la necesitan antes del 15-oct-2027, y omitirla es gravísima | Preguntarlo a un abogado y seguir la lista orientativa de la Agencia |
 | ¿La amonestación del primer año excluye la multa? | La ley dice que la Agencia "podrá" amonestar a las empresas de menor tamaño. De eso depende cuánto arriesga un centro pequeño entre octubre de 2027 y octubre de 2028 | Preguntarlo a un abogado |
+
+**La prueba.** Este proyecto no entra en la secuencia de seis semanas del informe. Solo se prueba si aparece un socio con credenciales en seguridad.
 
 ## 9. Fuentes
 

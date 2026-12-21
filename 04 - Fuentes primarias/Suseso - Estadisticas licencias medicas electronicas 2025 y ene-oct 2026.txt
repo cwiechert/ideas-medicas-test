@@ -1,0 +1,1114 @@
+                                                        Superintendencia de Seguridad Social
+                                                              Unidad de Estudios y Estadísticas
+
+1. Resumen​                                                                         2
+
+2. Introducción​                                                                    3
+
+3. Evolución general: Licencias Médicas Electrónicas emitidas​                      4
+
+4. Características de las licencias médicas electrónicas de origen común con
+
+pronunciamiento​                                                                    5
+
+4.1. Según seguro de salud y período de emisión​                                    6
+
+4.2. Según seguro de salud, sexo y período de emisión​                              6
+
+4.3. Según seguro de salud, tipo de trabajador y período de emisión​                7
+
+4.4. Según principales grupos de diagnósticos y período de emisión​                 9
+
+4.5. Según tipo de resolución, seguro de salud y período de emisión​                10
+
+4.6. Tasas de rechazo de primera y última instancia según principales grupos de
+
+diagnóstico, seguro de salud y período de emisión​                                  11
+
+4.7. Según tramo de días autorizados, seguro de salud y período de emisión​         12
+
+5. Uso por parte de las personas trabajadoras​                                      13
+
+5.1. Número de personas trabajadoras que utilizaron LME según período​              14
+
+5.2. Número de personas trabajadoras que utilizaron LME según seguro de salud y
+
+período​                                                                            16
+
+5.3. Número de personas trabajadoras que utilizaron LME según sexo y período​ 17
+
+5.4. Número de personas trabajadoras que utilizaron LME según tipo de trabajador y
+
+período​                                                                            18
+
+5.5. Número de personas trabajadoras que utilizaron LME según días de licencia y
+
+periodo​                                                                            19
+
+                                                                                    1
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+ 1.​ Resumen
+Durante el período enero-octubre de 2026 se emitieron más de 5,7 millones de licencias
+médicas electrónicas, un 12,4% menos que en igual período de 2025. Esta reducción se
+mantiene al analizar únicamente las licencias de origen común (tipos 1, 2 y 7) con
+pronunciamiento, que representan el 93,7% de las licencias pronunciadas, las que
+disminuyeron un 13,1%.
+En octubre de 2026, el número de licencias médicas emitidas por enfermedad o accidente
+disminuyó un 13,2% respecto del mismo mes del año anterior. La caída volvió a ser de dos
+dígitos, tal como ocurrió durante los primeros cinco meses del año. En lo que va de 2026,
+solo durante los meses de junio y agosto se registraron aumentos.
+La disminución observada se presenta de manera transversal en los distintos grupos
+analizados. Entre enero y octubre de 2026, el número de licencias disminuyó tanto en
+FONASA (-13,3%) como en ISAPRES (-12,1%), en hombres y mujeres, en trabajadores del
+sector público y privado. Asimismo, la duración promedio de las licencias también disminuyó
+respecto de igual período de 2025, pasando de 12,7 a 11,5 días por licencia.
+La composición de las licencias también presentó cambios relevantes. Los trastornos
+mentales continuaron siendo el principal diagnóstico, aunque redujeron su participación
+dentro del total y registraron la mayor disminución en el número de licencias emitidas
+respecto de igual período del año anterior.
+Finalmente, desde la perspectiva de las personas trabajadoras, durante enero-octubre de
+2026 disminuyó tanto el número de personas trabajadoras que utilizaron licencias médicas,
+pasando de 2,1 millones a 2,0 millones, como la intensidad de uso entre quienes hicieron
+uso del sistema. En promedio, las licencias por trabajador/a disminuyeron de 2,7 a 2,6,
+mientras que los días autorizados por trabajador/a se redujeron de 33,5 a 28,5 días.
+Asimismo, aumentó la proporción de personas trabajadoras que utilizó una sola licencia
+médica y disminuyó la participación de quienes registraron múltiples licencias y mayores
+períodos de reposo.
+
+                                                                                                                                       2
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+ 2.​ Introducción
+
+La licencia médica es el derecho que tiene la persona trabajadora de ausentarse o reducir
+su jornada de trabajo durante un tiempo determinado, en cumplimiento de una indicación
+clínica certificada por un profesional habilitado1.
+
+La licencia médica puede ser emitida de forma electrónica o en papel en situaciones
+excepcionales2. La cobertura de la licencia médica electrónica (LME) sobre el total de
+licencias es de aproximadamente el 98%.
+
+Actualmente existen 8 tipos de licencia médica, los cuales se diferencian según la
+contingencia que buscan proteger y su fuente de financiamiento. Estas pueden agruparse
+en licencias de origen común, maternal, laboral y del seguro para el acompañamiento de
+niños y niñas (SANNA).
+
+El flujo de una licencia médica se inicia con su emisión, continúa con su tramitación y
+finaliza con su pronunciamiento y posterior pago del subsidio. Sin embargo, no todas las
+licencias emitidas cuentan con pronunciamiento al momento de confección del presente
+reporte, ya sea porque existe un desfase entre la emisión y su resolución, o bien porque en
+algunos casos el proceso de tramitación no se completa, impidiendo que la licencia avance
+a etapas posteriores.
+
+En una primera parte, este informe presenta la evolución reciente de las licencias médicas
+electrónicas emitidas en el sistema. Posteriormente, el análisis se centra en las licencias
+médicas electrónicas de origen común, correspondientes a los tipos 1, 2 y 7, examinando
+sus principales características. Finalmente, se analiza el uso de licencias médicas por parte
+de las personas trabajadoras.
+
+El objetivo de este informe es describir la evolución reciente de las licencias médicas
+electrónicas, caracterizando los principales cambios observados entre enero-octubre de
+2025 y enero-octubre de 2026. Adicionalmente, se incorpora información correspondiente al
+año 2025 completo con el propósito de facilitar la consulta de información sobre dicho año.
+
+Cabe señalar que durante el período analizado se implementaron diversas medidas
+orientadas a fortalecer el control y fiscalización del sistema de licencias médicas. Entre
+ellas, destacan la difusión de los resultados del Informe Consolidado de Información
+Circularizada N° 9 (CIC N° 9) de la Contraloría General de la República, referido al uso de
+licencias médicas por funcionarios públicos y sus salidas del país durante el período de
+reposo, las fiscalizaciones realizadas por SUSESO mediante cruces masivos de datos, el
+fortalecimiento de las fiscalizaciones a médicos emisores y la entrada en vigencia de
+modificaciones legales que aumentaron las sanciones asociadas a la emisión de licencias
+sin fundamento médico. Si bien este informe no tiene por objeto evaluar el efecto de estas
+medidas, es importante tenerlas presentes al momento de interpretar las variaciones
+observadas.
+
+1Conforme a lo dispuesto en el artículo 1 del Decreto Supremo N° 3, de 1984, del Ministerio de Salud, se
+encuentran facultados para emitir licencias médicas los siguientes profesionales de la salud: médicos(as)
+cirujanos, cirujanos dentistas y matronas(es).
+2 De acuerdo a lo instruido en el Ord B10 N° 333, de 15 de enero de 2021, de la Subsecretaría de Salud Pública.
+Ministerio de Salud https://www.suseso.cl/619/articles-624766_archivo_01.pdf
+
+                                                                                                                                       3
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+Por último, es importante considerar que la evolución del sistema responde también a
+cambios en la población cotizante a FONASA e ISAPRES con derecho a licencias médicas.
+Sin embargo, dicha información no se encuentra disponible con la oportunidad necesaria
+para el monitoreo de las variaciones recientes de emisión y pronunciamiento. Por este
+motivo, la evolución de la población protegida no ha sido incorporada en el presente
+análisis.
+
+3.​ Evolución general: Licencias Médicas Electrónicas emitidas
+
+A continuación, se analiza la evolución reciente del sistema. El siguiente cuadro presenta el
+número de licencias médicas electrónicas (LME) emitidas3 durante el período comprendido
+entre enero de 2025 y octubre de 2026, desagregadas en licencias de origen común (tipos
+1, 2 y 7) y el resto de las licencias médicas, que corresponden a aquellas de origen
+maternal y laboral (3, 4, 5 y 6).
+
+Cuadro 1: Número de LME emitidas desagregadas según mes de emisión y grupos de
+licencia.
+
+Mes emisión           Año 2025         Año 2026 (Ene-Oct)                  Variación c/r a igual mes
+                        Resto                                              año anterior (sólo común)
+             Común              Total  Común Resto                  Total
+                                                                                       -25,1%
+Enero        595.163 36.365 631.528 445.673 33.823 479.496                             -20,7%
+                                                                                       -18,1%
+Febrero      530.743 31.860 562.603 420.733 30.731 451.464                             -24,2%
+                                                                                       -22,6%
+Marzo        674.067 38.471 712.538 552.180 38.818 590.998                              2,0%
+                                                                                       -3,4%
+Abril        707.054 38.129 745.183 536.138 37.303 573.441                              4,6%
+                                                                                       -4,3%
+Mayo         712.071 36.862 748.933 550.974 35.614 586.588                             -14,0%
+
+Junio        581.094 35.977 617.071 592.895 37.487 630.382                             -13,1%
+
+Julio        600.177 38.790 638.967 579.986 39.192 619.178
+
+Agosto       570.377 37.428 607.805 596.396 39.042 635.438
+
+Septiembre 574.655 38.452 613.107 550.037 38.444 588.481
+
+Octubre      635.184 39.051 674.235 546.546 38.391 584.937
+
+Noviembre 592.932 35.954 628.886
+
+Diciembre 547.215 38.470 585.685
+
+Total LME 7.320.732 445.809 7.766.541 5.371.558 368.845 5.740.403
+
+Distribución % 94,3%  5,7%      100%   93,6%  6,4%                  100%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa del cuadro anterior que el número de licencias de origen común emitidas
+durante el período comprendido por los meses de enero y octubre del año 2026, disminuyó
+en un -13,1% en comparación con igual período del año 2025. Esta disminución fue de un
+-12,4% al considerar todos los tipos de licencias.
+
+Considerando que existe un desfase en el pronunciamiento de las licencias, en el siguiente
+cuadro se presenta la emisión de LME desagregada según el tipo de licencia por el cual
+fueron pronunciadas, junto con su variación porcentual.
+
+3 En este reporte no se incluyen las licencias médicas SANNA, debido a que utilizan un formulario electrónico
+distinto. El número de LME SANNA del año 2025 ascendió a 5.469 y a 6.354 entre los meses de enero y octubre
+de 2026.
+
+                                                                                                                                       4
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+Cuadro 2: Número de LME emitidas desagregado según tipo de licencia y año de emisión.
+
+Tipo licencia pronunciada                 Año 2025            Año 2025 Año 2026 Variación % 2026-2025
+
+                                                              (Ene-Oct) (Ene-Oct)  (igual período)
+
+1: Enfermedad o Accidente Común           6.919.465 5.842.538 5.073.913            -13,2%
+
+2: Prórroga Medicina Preventiva           1.672               1.418   736          -48,1%
+
+3: Licencia Maternal Pre y Post Natal     153.396 128.239 131.003                  2,2%
+
+4: Enfermedad Grave Hijo Menor de 1 año   198.156 164.788 161.783                  -1,8%
+
+5: Accidente del Trabajo o del Trayecto   48.373              40.112  41.566       3,6%
+
+6: Enfermedad Profesional                 15.418              12.822  11.710       -8,7%
+
+7: Patología del Embarazo                 108.190 91.197              83.236       -8,7%
+
+Sin pronunciamiento                       321.871 270.856 236.456                  -12,7%
+
+Total LME Emitidas                        7.766.541 6.551.970 5.740.403            -12,4%
+
+Total LME con pronunciamiento             7.444.670 6.281.114 5.503.947            -12,4%
+
+Total LME con pronunciamiento (1, 2 y 7)  7.029.327 5.935.153 5.157.885            -13,1%
+
+LME con pronunciamiento (1, 2 y 7)/ total pronunciadas 94,4%  94,5%   93,7%        -0,8%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+En el cuadro anterior se observa que en el período enero-octubre del año 2026, las licencias
+médicas emitidas de origen común con pronunciamiento disminuyeron en un -13,1% en
+comparación con igual período del año anterior.
+
+Es importante señalar que para las licencias de origen laboral (tipo 5 y 6), el uso de la LME
+es obligatorio sólo para las personas trabajadoras protegidas por el Instituto de Seguridad
+Laboral (ISL) y para los médicos tratantes que no pertenecen a un organismo administrador.
+Las mutualidades continúan emitiendo órdenes de reposo por afecciones de origen laboral
+para sus trabajadoras y trabajadores afiliados, las cuales no se encuentran incorporadas en
+la información analizada en este informe.
+
+Finalmente, el 4,1% de las licencias médicas emitidas durante el año 2025 aún no cuenta
+con pronunciamiento4. Igual proporción se observa en las licencias emitidas entre enero y
+octubre de 2026.
+
+Considerando que las licencias de origen común (tipos 1, 2 y 7) concentran la mayor parte
+del sistema, y que presentan diferencias en su financiamiento, tramitación y uso respecto de
+otros tipos de licencia, en las siguientes secciones el análisis se centra sólo en este tipo de
+licencias.
+
+4.​ Características de las licencias médicas electrónicas de origen común con
+    pronunciamiento
+
+En esta sección se analizan las principales características de las licencias médicas
+electrónicas de origen común con pronunciamiento, considerando su distribución según
+seguro de salud, sexo, tipo de trabajador, diagnóstico, tipo de resolución y duración.
+
+4 El 95% de las LME sin pronunciamiento correspondientes al año 2025 permanece en estado “otorgadas”, sin
+registrar avances en el flujo de tramitación hacia estados posteriores. Esta situación se explica porque, en
+prácticamente la totalidad de estos casos, el empleador no se encuentra registrado en el portal de tramitación de
+licencias médicas, por lo que las licencias médicas deben ser tramitadas directamente por el trabajador ante el
+empleador o la entidad pagadora, lo que en la práctica no ocurre, impidiendo el avance de la licencia en el
+proceso.
+
+                                                                                                                                       5
+                                                                                    Superintendencia de Seguridad Social
+                                                                                          Unidad de Estudios y Estadísticas
+
+4.1.​ Según seguro de salud y período de emisión
+
+En el siguiente cuadro se presenta el número de licencias médicas electrónicas de origen
+común emitidas con pronunciamiento, los días autorizados promedio por licencia y su
+variación, según seguro de salud y período de emisión.
+
+Cuadro 3: Número de LME y días promedio por licencia, según seguro de salud y período
+de emisión.
+
+                             Año 2025          Año 2025 (Ene-Oct) Año 2026 (Ene-Oct)                  Variación % 2026-2025
+                                                                                                           (igual período)
+Seguro de salud
+
+                             N° LME  Días por  N° LME       Días por  N° LME                Días por  N° LME  Días por
+                                                                                                              licencia
+                                     licencia               licencia                        licencia  -16,4%  -10,4%
+                                                                                                       -6,5%   -9,8%
+FONASA CCAF 4.032.697 13,6 3.416.019 13,7 2.854.798 12,3                                              -13,3%  -10,4%
+                                                                                                      -12,1%   -3,5%
+FONASA pago directo 1.889.568 12,3 1.582.340 12,5 1.479.999 11,3                                      -13,1%   -9,7%
+
+Subtotal FONASA 5.922.265 13,2 4.998.359 13,3 4.334.797 11,9
+
+Subtotal ISAPRE 1.107.062 9,3                  936.794      9,4       823.088               9,0
+
+       Total     7.029.327 12,6 5.935.153 12,7 5.157.885 11,5
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa del cuadro anterior que, en el período enero-octubre de 2026, el número de
+LME emitidas con pronunciamiento disminuyó en un -13,3% en FONASA y en un -12,1% en
+ISAPRE, en comparación con igual período del año anterior. Al interior de FONASA, la
+disminución se observa tanto en las personas trabajadoras cuyos empleadores están
+afiliados a CCAF (-16,4%) como en aquellas sin dicha afiliación (-6,5%).
+
+Asimismo, se observa una disminución en los días autorizados promedio por licencia en
+ambos seguros de salud, alcanzando 11,9 días en FONASA y 9,0 días en ISAPRE, lo que
+representa reducciones de -10,4% y -3,5%, respectivamente. Por su parte, la diferencia en
+la duración promedio entre ambos seguros disminuyó de 3,9 días entre enero y octubre de
+2025 a 2,9 días en igual período de 2026.
+
+4.2.​ Según seguro de salud, sexo y período de emisión
+
+En el siguiente cuadro se presenta el número de LME de origen común emitidas con
+pronunciamiento, los días autorizados promedio por licencia y sus variaciones, desagregado
+según seguro de salud, sexo de la persona trabajadora y periodo de emisión.
+
+Cuadro 4: Número de LME y días promedio por licencia desagregado según seguro de
+
+salud, sexo y período de emisión.
+
+Seguro de                                 Año 2025          Año 2025 (Ene-Oct)                                 Variación % 2026-2025
+                       Sexo                       Días por                Días por  Año 2026 (Ene-Oct)
+
+  salud                              N° LME                  N° LME                                                 (igual período)
+                                                  licencia                licencia
+                                                                                    N° LME  Días por  N° LME  Días por
+
+                                                                                            licencia          licencia
+
+              Mujer          3.705.164 12,2 3.118.253 12,4 2.719.996 10,9 -12,8% -11,9%
+
+FONASA        Hombre         2.217.101 14,8 1.880.106 14,9 1.614.801 13,7 -14,1% -8,3%
+
+        Subtotal FONASA 5.922.265 13,2 4.998.359 13,3 4.334.797 11,9 -13,3% -10,4%
+
+              Mujer                  636.127 8,6 537.836 8,7 480.219 8,3 -10,7% -4,6%
+
+ISAPRE        Hombre                 470.935 10,2 398.958 10,3 342.869 10,1 -14,1% -1,8%
+
+        Subtotal ISAPRE 1.107.062 9,3 936.794 9,4 823.088 9,0 -12,1% -3,5%
+
+Total         Mujer          4.341.291 11,7 3.656.089 11,8 3.200.215 10,5 -12,5% -11,1%
+
+                                                                                                                        6
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+       Hombre    2.688.036 14,0 2.279.064 14,1 1.957.670 13,0                      -14,1%    -7,5%
+                                                                                   -13,1%    -9,7%
+         Total   7.029.327 12,6 5.935.153 12,7 5.157.885 11,5
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa del cuadro anterior que existen diferencias por sexo en el uso de licencias
+médicas, las mujeres concentran una mayor cantidad de licencias, mientras que los
+hombres presentan una mayor duración promedio por licencia en todos los períodos
+analizados. En línea con lo anterior, las mujeres concentran el 62% del total de LME del año
+2025, proporción que alcanza el 63% en FONASA y el 57% en ISAPRES5.
+
+Entre enero y octubre de 2026, tanto el número de licencias médicas utilizadas como los
+días promedio por licencia disminuyeron respecto de igual período del año 2025 en ambos
+sexos, con una reducción más pronunciada en las mujeres en el caso de los días y de los
+hombres para el número de licencias.
+
+La desagregación según seguro de salud y sexo, muestra que en ambos sexos, FONASA
+registró mayores reducciones que las ISAPRES, tanto en el número de licencias como en
+los días promedio por licencia, aunque la caída en el número de licencias de los hombres
+fue igual en ambos seguros.
+
+4.3.​ Según seguro de salud, tipo de trabajador y período de emisión
+
+En el siguiente cuadro se presenta el número de LME de origen común emitidas con
+pronunciamiento, los días autorizados promedio por licencia y sus variaciones,
+desagregados según tipo de trabajador y periodo de emisión.
+
+Cuadro 5a: Número de LME y días promedio por licencia desagregado según tipo de
+
+trabajador y período de emisión.
+
+Tipo trabajador      Año 2025            Año 2025 (Ene-Oct)                                Variación % 2026-2025
+                              Días por                 Días por  Año 2026 (Ene-Oct)
+
+                 N° LME                  N° LME                                                 (igual período)
+                               licencia                licencia
+                                                                 N° LME  Días por  N° LME    Días por
+
+                                                                         licencia            licencia
+
+Privado          4.457.799 14,6 3.792.129 14,6 3.255.594 13,2 -14,1% -9,4%
+
+Público          2.342.824 8,8 1.949.942 9,0 1.727.264 8,0                         -11,4% -10,2%
+
+Independiente 48.432 18,2 40.757 18,2 41.465 17,8                                  1,7%      -2,1%
+
+Sin información 180.272 11,3 152.325 11,4 133.562 10,6 -12,3% -6,5%
+
+Total            7.029.327 12,6 5.935.153 12,7 5.157.885 11,5 -13,1% -9,7%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Nota: La clasificación del tipo de trabajador/a se realiza utilizando el RUT de la entidad empleadora registrado en
+
+la licencia médica electrónica (LME). Cuando este dato no está disponible, la licencia se clasifica como “sin
+
+información”; si coincide con el RUN de la persona trabajadora, se clasifica como “independiente”. Las restantes
+
+licencias se clasifican como del “sector público” cuando el empleador se encuentra incluido en la nómina de
+
+instituciones públicas disponible en SUSESO y como del “sector privado” en los demás casos.
+
+La nómina utilizada por SUSESO para esta clasificación ha sido construida a partir de antecedentes
+
+proporcionados por la Contraloría General de la República (CGR), Servicio de Impuestos Internos (SII), entre
+
+otras fuentes. Esta incluye entidades de distinta naturaleza jurídica, entre ellas organizaciones sin fines de lucro
+
+e instituciones privadas que reciben financiamiento público. Por tanto, la clasificación tiene fines exclusivamente
+
+5 Esta diferencia entre seguros de salud está influenciada por la composición de los cotizantes: en ISAPRE los
+hombres representan el 61% del total, mientras que en FONASA constituyen el 55%. En contraste, las mujeres
+en ISAPRE representan un 39% y en FONASA un 45%. Sin embargo, las mujeres presentan una mayor
+concentración del total de LME en comparación con su participación en el total de cotizantes en ambos seguros
+de salud.
+
+                                                                                                                  7
+                                                                            Superintendencia de Seguridad Social
+                                                                                  Unidad de Estudios y Estadísticas
+
+estadísticos y no implica que todas las personas clasificadas en el sector público tengan la calidad de
+funcionarias públicas.
+
+Durante 2025, el 63,4% de las LME correspondió a trabajadores y trabajadoras del sector
+privado y el 33,3% al sector público. Este resultado debe interpretarse teniendo en
+consideración que la composición de la población protegida también difiere según tipo de
+trabajador.
+
+Entre enero y octubre de 2026, el número de licencias disminuyó en ambos grupos respecto
+de igual período de 2025, un -14,1% en el sector privado y un -11,4% en el sector público.
+​
+En cuanto a la duración promedio, las licencias de las personas trabajadoras del sector
+privado presentan una mayor extensión que las del sector público durante todos los
+períodos analizados. Entre enero y octubre de 2026, las licencias del sector privado
+registraron un promedio de 13,2 días autorizados, mientras que en el sector público
+alcanzaron 8,0 días.
+
+Con el objetivo de complementar el análisis anterior, el siguiente cuadro presenta los
+mismos indicadores, incorporando la desagregación según seguro de salud.
+
+Cuadro 5b: Número de LME y días promedio por licencia desagregado según seguro de
+
+salud, tipo de trabajador y período de emisión.
+
+Seguro de  Tipo trabajador      Año 2025           Año 2025 (Ene-Oct)       Año 2026 (Ene-Oct)      Variación % 2026-2025
+  salud                                 Días por                 Días por                 Días por       (igual período)
+                                                                                                                   Días por
+                            N° LME                  N° LME                  N° LME
+                                         licencia                 licencia                licencia   N° LME
+                                                                                                                    licencia
+
+           Privado          3.883.939 15,0 3.305.440 15,1 2.825.598 13,6 -14,5% -10,0%
+
+           Público          1.835.558 9,3 1.521.996 9,5 1.353.072 8,4 -11,1% -11,4%
+
+FONASA Independiente 41.816 18,7 35.130 18,7 36.148 18,2                                            2,9%  -2,7%
+
+           Sin información 160.952 12,1 135.793 12,2 119.979 11,3 -11,6% -7,4%
+
+           Subtotal FONASA 5.922.265 13,2 4.998.359 13,3 4.334.797 11,9 -13,3% -10,4%
+
+           Privado          573.860 11,3 486.689 11,4 429.996 11,0 -11,6% -3,3%
+
+           Público          507.266 7,1 427.946 7,2 374.192 6,8 -12,6% -4,6%
+
+ISAPRE Independiente 6.616 14,8 5.627 14,9 5.317 15,1 -5,5%                                               1,6%
+
+           Sin información 19.320 5,0 16.532 5,0 13.583 5,2 -17,8% 3,7%
+
+           Subtotal ISAPRE 1.107.062 9,3 936.794 9,4 823.088 9,0 -12,1% -3,5%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+Nota: La clasificación del tipo de trabajador/a se realiza utilizando el RUT de la entidad empleadora registrado en
+la licencia médica electrónica (LME). Cuando este dato no está disponible, la licencia se clasifica como “sin
+información”; si coincide con el RUN de la persona trabajadora, se clasifica como “independiente”. Las restantes
+licencias se clasifican como del “sector público” cuando el empleador se encuentra incluido en la nómina de
+instituciones públicas disponible en SUSESO y como del “sector privado” en los demás casos.
+La nómina utilizada por SUSESO para esta clasificación ha sido construida a partir de antecedentes
+proporcionados por la Contraloría General de la República (CGR), Servicio de Impuestos Internos (SII), entre
+otras fuentes. Esta incluye entidades de distinta naturaleza jurídica, entre ellas organizaciones sin fines de lucro
+e instituciones privadas que reciben financiamiento público. Por tanto, la clasificación tiene fines exclusivamente
+estadísticos y no implica que todas las personas clasificadas en el sector público tengan la calidad de
+funcionarias públicas.
+
+Al incorporar la desagregación por seguro de salud, se observa que los resultados descritos
+previamente se mantienen. Tanto en FONASA como en ISAPRE, las personas trabajadoras
+del sector privado presentan licencias de mayor duración que las del sector público.
+
+                                                                                                                 8
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+A continuación, el análisis se centra en las características propias de las licencias emitidas,
+considerando aspectos como el diagnóstico asociado, su resolución y la duración del reposo
+autorizado.
+
+4.4.​ Según principales grupos de diagnósticos y período de emisión
+
+En esta sección se analiza la evolución de las LME según principales grupos de
+diagnósticos.
+
+Con el objetivo de conocer si las variaciones observadas generaron un cambio en la
+composición de las LME por diagnósticos, en el siguiente cuadro se presenta la distribución
+de las LME según principales grupos de diagnósticos.
+
+Cuadro 6: Distribución del número de LME según principales grupos de diagnósticos y año.
+
+Capítulo CIE 10             Año 2025           Año 2025            Año 2026   Variación 2026-2025 en pp
+                                               (Ene-Oct)           (Ene-Oct)         (igual período)
+
+Trastornos mentales                  31,0%     31,2%               27,5%                -3,7
+
+Musculoesqueléticas                  17,5%     17,5%               17,2%                -0,3
+
+Respiratorias                        14,3%     14,4%               15,3%                0,9
+
+Traumatismos                         7,4%      7,4%                8,0%                 0,6
+
+Digestivas                           5,1%      5,1%                5,4%                 0,3
+
+Infecciosas y parasitarias           6,1%      5,8%                6,3%                 0,5
+
+Sist. Nervioso                       3,3%      3,2%                3,4%                 0,1
+
+Otros                                15,5%     15,3%               16,9%                1,5
+
+Total LME pronunciadas               100%      100%                100%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Los resultados muestran que los trastornos mentales siguen concentrando la mayor
+proporción de licencias médicas pronunciadas, pero su peso relativo disminuye en 3,7
+puntos porcentuales durante 2026. En paralelo, otros grupos diagnósticos aumentan su
+participación dentro del total, especialmente el grupo Otros, las enfermedades respiratorias,
+los traumatismos y las enfermedades infecciosas y parasitarias. Esto refleja que la
+reducción observada en las LME ha sido más intensa en algunos diagnósticos que en otros,
+modificando la composición de las causas que las originan.
+
+En el siguiente cuadro se presenta el número de LME, la duración promedio de las licencias
+y sus respectivas variaciones, según principales grupos de diagnósticos.
+
+Cuadro 7: Número de LME y días promedio por licencia según principales grupos de
+
+diagnósticos y año.
+
+                            Año 2025           Año 2025 (Ene-Oct)                            Variación % 2026-2025
+                                                                   Año 2026 (Ene-Oct)
+Capítulo CIE 10
+                                                                                                   (igual período)
+
+                            N° LME   Días por  N° LME  Días por    N° LME     Días por  N° LME  Días por
+
+                                     licencia          licencia               licencia          licencia
+
+Trastornos mentales         2.175.737 16,0 1.854.114 16,2 1.420.453 13,9 -23,4% -13,9%
+
+Musculoesqueléticas         1.227.200 13,6 1.039.702 13,7 889.416 12,5 -14,5% -8,5%
+
+Respiratorias               1.001.700 3,9 855.433 3,9              791.594    3,8       -7,5%   -4,6%
+
+Traumatismos                523.086 17,3 438.055 17,4 411.048 16,8 -6,2% -3,0%
+
+Digestivas                  360.224         8,5 299.929 8,6        276.167    8,7       -7,9%   0,9%
+
+                                                                                                          9
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+Infecciosas y parasitarias 426.048 3,0 345.031 3,1 325.114 3,0        -5,8%   -3,0%
+                                                                      -9,6%   -10,7%
+Sist. Nervioso        228.670 13,5 192.323 13,6 173.867 12,2          -4,4%   -3,3%
+                                                                      -13,1%  -9,7%
+          Otros       1.086.662 15,2 910.566 15,3 870.226 14,8
+
+Total LME pronunciadas 7.029.327 12,6 5.935.153 12,7 5.157.885 11,5
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa del cuadro anterior que todos los grupos de diagnósticos presentan una
+disminución en el número de LME pronunciadas respecto de enero-octubre de 2025. Sin
+embargo, la magnitud de la caída es muy distinta entre diagnósticos. Los trastornos
+mentales registran la mayor reducción (-23,4%), seguidos por las enfermedades
+musculoesqueléticas (-14,5%) y las del sistema nervioso (-9,6%).
+
+Este resultado permite concluir que la reducción observada en 2026 no afecta por igual a
+todos los problemas de salud, sino que se concentra especialmente en algunos grupos de
+diagnósticos específicos.
+
+Respecto de los días por licencia, se observa que los grupos de diagnósticos presentan
+diferencias importantes en la duración promedio de las licencias médicas. Las
+enfermedades musculoesqueléticas, los trastornos mentales, los traumatismos y las
+enfermedades del sistema nervioso concentran los períodos de reposo más prolongados,
+con promedios superiores a 12 días por licencia. En contraste, las enfermedades
+respiratorias y las enfermedades infecciosas y parasitarias se caracterizan por licencias
+considerablemente más breves, con duraciones promedio inferiores a 4 días. Los
+diagnósticos digestivos se sitúan en una posición intermedia, con una duración promedio
+cercana a 9 días por licencia. Esto evidencia que la duración del reposo médico varía
+significativamente según el tipo de afección que origina la licencia, lo cual es consistente
+con las orientaciones clínicas vigentes establecidas en el Decreto Supremo N° 7, de 2013,
+del Ministerio de Salud6.
+
+Al comparar enero-octubre de 2025 y 2026, se observa que la mayoría de los grupos
+diagnósticos presentan una disminución en los días promedio por licencia. Destacan los
+trastornos mentales (-13,9%), las enfermedades del sistema nervioso (-10,7%) y las
+musculoesqueléticas (-8,5%). La única excepción corresponde a las enfermedades
+digestivas, cuyo promedio de duración aumenta levemente (+0,9%).
+
+4.5.​ Según tipo de resolución, seguro de salud y período de emisión
+
+En el siguiente cuadro se presenta el número de LME con pronunciamiento según estado
+de resolución, seguro de salud y año de emisión. Adicionalmente, se presentan las tasas de
+rechazo en primera y última instancia disponible. Dichas tasas corresponden a la razón
+entre el número de licencias médicas rechazadas y el número de licencias médicas emitidas
+que cuentan con pronunciamiento.
+
+Cuadro 8: Número de LME desagregado según estado de resolución, seguro de salud y
+
+período.
+
+Estado de resolución  Año 2025  Año 2025 (Ene-Oct)                    Año 2026 (Ene-Oct)
+
+6 Decreto N°7, de 2013, del Ministerio de Salud, que aprueba el reglamento sobre guías clínicas referenciales
+relativas a los exámenes, informes y antecedentes que deben respaldar la emisión de licencias médicas.
+
+                                                                                          10
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+                      FONASA ISAPRE Total FONASA ISAPRE Total FONASA ISAPRE Total
+
+Autorizada            5.512.825 991.418 6.504.243 4.650.368 839.293 5.489.661 3.961.033 735.903 4.696.936
+
+Rechazada             332.936 93.334 426.270 282.539 78.545 361.084 284.594 70.712 355.306
+
+Ampliada              19.933 136 20.069 17.141 128 17.269 10.087                  44    10.131
+
+Reducida              56.525 22.174 78.699 48.273 18.828 67.101 30.596 16.429 47.025
+
+Pendiente de resolución 46         46    38                         38    48.487        48.487
+
+Total LME pronunciadas 5.922.265 1.107.062 7.029.327 4.998.359 936.794 5.935.153 4.334.797 823.088 5.157.885
+
+Tasa rechazo primera  5,8%  21,6%  8,3%  5,8% 21,8% 8,3%                  5,6% 18,8% 7,7%
+       instancia
+
+Tasa rechazo última   5,6%  8,4%   6,1%  5,7%  8,4%                 6,1%  6,6%    8,6%  6,9%
+      instancia
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+Nota 1: Las cifras respecto del primer pronunciamiento, podrían sufrir pequeñas variaciones en el futuro.
+Nota 2: Las cifras de ISAPRE en 2025 incorporan la regularización de pronunciamientos instruida por SUSESO,
+
+lo que explica la disminución de las licencias rechazadas y la tasa de rechazo de última instancia respecto de las
+cifras publicadas anteriormente. Estos valores podrían presentar variaciones menores en los próximos meses,
+
+debido a casos que aún se encuentran en proceso de regularización.
+
+Del cuadro anterior se observa que la tasa de rechazo en primera instancia correspondiente
+al año 2025 fue de un 8,3%, mientras que la de última instancia alcanzó un 6,1%. Esta
+diferencia se explica principalmente por los resultados observados en ISAPRE, donde la
+tasa de rechazo en primera instancia fue de un 21,6%, superando en 13,2 puntos
+porcentuales la tasa de última instancia (8,4%). En FONASA, en cambio, la diferencia fue
+menor: 5,8% en primera instancia y 5,6% en última instancia.
+
+Durante el año 2026 se observa que en FONASA la tasa de rechazo de última instancia es
+superior a la de primera instancia. Esta situación se explica por la existencia del estado
+"Pendiente de Resolución", que puede ser utilizado por las COMPIN cuando se requieren
+antecedentes adicionales. Como parte de este proceso, una parte de las licencias
+clasificadas inicialmente con este estado es posteriormente resuelta como rechazada,
+incrementando la tasa de rechazo de última instancia. Por su parte, en ISAPRES la tasa de
+rechazo disminuyó 10,2 puntos porcentuales, pasando de 18,8% a 8,6%.
+
+Respecto de la evolución interanual, la tasa de rechazo en primera instancia del período
+enero a octubre 2026 fue de 7,7%, lo que representa una disminución de -0,6 puntos
+porcentuales respecto de igual período del año 2025. Por su parte, la tasa de rechazo de
+última instancia alcanzó un 6,9%, cifra 0,8 puntos porcentuales superior a la registrada en el
+mismo periodo del año anterior. Sin embargo, es importante señalar que esta cifra aún
+puede variar con el tiempo, ya que las licencias rechazadas pueden ser apeladas conforme
+a la normativa vigente, lo que dificulta hacer comparaciones precisas entre años.
+
+4.6.​ Tasas de rechazo de primera y última instancia según principales grupos de
+      diagnóstico, seguro de salud y período de emisión
+
+Los resultados anteriores muestran que las tasas de rechazo difieren entre FONASA e
+ISAPRE y entre la primera y última instancia de resolución. A continuación, se analiza si
+estas diferencias se presentan de manera similar en los principales grupos de diagnósticos.
+
+En el siguiente cuadro se presentan las tasas de rechazo considerando el primer
+pronunciamiento, esto es, sin incluir los cambios producto de las instancias de apelación y
+
+                                                                                        11
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+reclamación establecidas en la normativa, y el último disponible desagregado según
+principales grupos de diagnóstico, seguro de salud y período de emisión.
+
+Cuadro 9: Tasas de rechazo según principales grupos de diagnóstico, seguro de salud y
+
+período de emisión.
+
+Capítulo CIE 10    Instancia                Año 2025  Año 2025 (Ene-Oct)  Año 2026 (Ene-Oct)
+
+                              FONASA ISAPRE Total FONASA ISAPRE Total FONASA ISAPRE Total
+
+                              Primera 11,4% 52,6% 16,2% 11,3% 52,9% 16,1% 11,5% 47,6% 15,9%
+Trastornos mentales
+
+                              Última 11,9% 21,1% 13,0% 11,9% 20,6% 12,9% 14,4% 23,4% 15,5%
+
+                              Primera 5,9%  23,3% 8,0% 5,9%  23,3% 8,0%   6,3% 20,1% 8,0%
+Musculoesqueléticas                         7,5% 5,0% 4,7%   7,5% 5,0%    6,3% 7,3% 6,5%
+
+                               Última 4,6%
+
+Respiratorias        Primera 0,6% 6,0% 1,8% 0,5% 6,0% 1,8% 0,6% 5,1% 1,6%
+                     Última 0,6% 2,8% 1,1% 0,6% 2,8% 1,1% 0,9% 2,7% 1,3%
+
+Traumatismos         Primera 2,6%           16,5% 4,9% 2,6%  16,2% 4,8%   3,1% 15,1% 4,9%
+                     Última 2,3%            4,9% 2,7% 2,4%   5,1% 2,8%    3,2% 4,9% 3,4%
+
+Digestivas           Primera 1,3% 7,9% 2,6% 1,3% 8,0% 2,7% 1,4% 7,1% 2,5%
+                     Última 1,3% 3,5% 1,8% 1,3% 3,6% 1,8% 1,6% 3,4% 1,9%
+
+Infecciosas y        Primera 0,5% 6,3% 1,7% 0,5% 6,5% 1,8% 0,7% 5,2% 1,6%
+parasitarias         Última 0,6% 3,1% 1,2% 0,6% 3,1% 1,2% 0,9% 2,9% 1,3%
+
+Sist. Nervioso       Primera 6,7%           20,2% 9,0% 6,7%  20,2% 9,0%   7,3% 17,9% 9,1%
+                     Última 5,1%            7,8% 5,5% 5,1%   7,8% 5,5%    7,1% 7,6% 7,2%
+
+Otros                Primera 3,0%           13,7% 5,0% 3,0%  13,6% 5,0%   3,1% 12,3% 4,7%
+                     Última 2,6%            5,4% 3,1% 2,6%   5,4% 3,1%    3,2% 5,4% 3,6%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Nota: En las licencias por trastornos mentales de trabajadores afiliados a FONASA, la tasa de rechazo de última
+
+instancia es superior a la de primera instancia. Esto se explica porque algunas licencias fueron clasificadas en
+
+primera instancia con el estado "Pendiente de Resolución", para luego ser resueltas como rechazadas en la
+
+resolución final.
+
+Al revisar las tasas de rechazo por diagnóstico, los trastornos mentales destacan por
+presentar las mayores diferencias entre FONASA e ISAPRE. En el período enero a octubre
+de 2026, la tasa de rechazo en primera instancia alcanza un 47,6% en ISAPRE, frente a un
+11,5% en FONASA, una brecha de 36,1 puntos porcentuales. Las enfermedades
+musculoesqueléticas, traumatismos y del sistema nervioso también muestran diferencias
+importantes entre ambos seguros.
+
+También se aprecian diferencias importantes entre la tasa de rechazo del primer y del último
+pronunciamiento en ISAPRE. Durante el período enero a octubre de 2026, las mayores
+variaciones, medidas en puntos porcentuales, se registraron en los trastornos mentales y
+las enfermedades musculoesqueléticas, con diferencias de 23,2 y 12,8 puntos porcentuales,
+respectivamente. Este patrón se observa en todos los períodos analizados.
+
+4.7.​ Según tramo de días autorizados, seguro de salud y período de emisión
+
+En el siguiente gráfico se presenta la distribución del número de LME autorizadas con y sin
+modificación según tramo de días autorizados, seguro de salud y periodo.
+
+Gráfico 1: Distribución de las licencias médicas autorizadas, reducidas o ampliadas, según
+tramo de días autorizados, seguro de salud y período.
+
+                                                                                              12
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+Nota: Considera sólo a las licencias médicas autorizadas, reducidas o ampliadas.
+
+Al analizar los resultados según seguro de salud, se observan claras diferencias en la
+distribución de las LME según tramo de días autorizados entre las y los trabajadores
+afiliados a ISAPRES y FONASA. En el año 2025, el 40,0% de las LME de las personas
+trabajadoras afiliadas a ISAPRES se concentraron en el tramo de “Hasta 3 días”, mientras
+que para las y los trabajadores afiliados a FONASA, este tramo representó sólo el 24,0%
+del total. En contraste, el 28,2% de las LME de las personas trabajadoras afiliadas a
+FONASA se concentraron en el tramo de “16 a 30 días”, proporción que en ISAPRES
+alcanzó sólo el 19,8%.
+Durante el período enero a octubre de 2026, en comparación con igual periodo de 2025, la
+distribución de las licencias médicas se desplazó hacia tramos de menor duración. En el
+total, las licencias de hasta 3 días aumentaron de 25,9% a 29,5% (+3,6 pp), mientras que
+aquellas de 16 a 30 días disminuyeron de 27,3% a 23,4% (-3,9 pp). Este cambio fue más
+marcado en FONASA, aunque también se presentó en ISAPRE. Los restantes tramos
+mostraron variaciones menores.
+ 5.​ Uso por parte de las personas trabajadoras
+Las secciones anteriores describen el comportamiento de las licencias médicas emitidas.
+Sin embargo, una variación en el número de licencias puede deberse a cambios en la
+cantidad de personas que utilizan el sistema, en el número de licencias que recibe cada
+una, o a una combinación de ambos factores. Por ello, en esta sección el análisis cambia
+desde las licencias hacia las personas trabajadoras que hicieron uso del sistema.
+Para este análisis, en los casos en que una persona trabajadora mantiene más de una
+relación laboral y el período de reposo coincide, las licencias se consideran una sola vez.
+Este ajuste evita duplicar tanto el número de licencias como los días de reposo asociados.
+
+                                                                                                                                     13
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+5.1.​ Número de personas trabajadoras que utilizaron LME según período
+
+En el siguiente cuadro se presenta el número de personas trabajadoras que utilizaron
+licencias médicas electrónicas de origen común, junto con el número promedio de licencias
+y de días autorizados por trabajador/a, según período.
+
+Cuadro 10: Indicadores de uso de licencias médicas por trabajador/a según período.
+
+Período                                Trabajadores  Licencias por          Días por
+Año 2025                                2.363.626     trabajador           trabajador
+
+                                                           2,9                36,0
+
+Año 2025 (Ene-Oct)                     2.147.426                    2,7    33,5
+
+Año 2026 (Ene-Oct)                     1.986.149                    2,6     28,5
+                                                                           -14,8%
+Variación % 2026-2025 (igual período)  -7,5%                        -6,0%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa del cuadro anterior que 2.363.626 personas trabajadoras utilizaron al menos
+una licencia médica electrónica (LME) durante el año 2025. Entre enero y octubre de 2026
+disminuyó el número de personas trabajadoras que utilizaron licencias médicas respecto del
+mismo período del año anterior en un -7,5%. Asimismo, quienes hicieron uso del sistema
+registraron, en promedio, un menor número de licencias por trabajador/a (-6,0%) y una
+menor cantidad de días autorizados por trabajador/a (-14,8%).
+
+Para profundizar el análisis, el siguiente gráfico presenta la distribución de las personas
+trabajadoras según el número de licencias médicas electrónicas utilizadas en cada período,
+permitiendo identificar si las variaciones observadas se concentran en quienes utilizaron
+pocas o muchas licencias.
+
+Gráfico 2: Distribución del número de trabajadores/as según número de licencias
+utilizadas y período.
+
+                                                                                       14
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa en el gráfico anterior que la gran mayoría de las personas trabajadoras utilizan
+una o dos licencias médicas. Para el año 2025, el 41,8% de las y los trabajadores
+registraron sólo una licencia. En tanto, para el período enero-octubre de 2026, el 46,0% de
+las personas trabajadoras utilizó una sola licencia, proporción superior a la observada en
+igual período de 2025. A su vez, se aprecia que disminuyó la participación de quienes
+utilizaron un mayor número de licencias. Lo anterior da cuenta de que, durante
+enero-octubre de 2026, una mayor proporción de personas trabajadoras utilizó una menor
+cantidad de licencias médicas.
+El siguiente gráfico presenta la distribución del total de licencias médicas según el número
+de licencias utilizadas por las y los trabajadores en cada período. De esta forma, permite
+identificar qué proporción del total de licencias se concentra en trabajadores/as que
+utilizaron una licencia, dos licencias, tres licencias y así sucesivamente.
+
+                                                                                                                                     15
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+Gráfico 3: Distribución del total de licencias médicas según número de licencias utilizadas
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa de la relación de ambos gráficos que, si bien la mayoría de las personas
+trabajadoras utiliza una o dos licencias médicas, estas concentran una proporción bastante
+menor del total de licencias. En el año 2025, quienes utilizaron una licencia representaron el
+41,8% de las y los trabajadores, pero concentraron solo el 14,3% del total de licencias. En
+contraste, el 5,6% del total de personas trabajadoras utilizó nueve o más licencias y
+concentraron el 22,6% del total de licencias.
+Para el período enero a octubre de 2026 se observa que aumentó la participación de las
+licencias utilizadas por trabajadores/as con una sola licencia (de 16,1% a 17,9%) y
+disminuyó la participación de quienes registraron cinco o más licencias.
+
+      5.2.​ Número de personas trabajadoras que utilizaron LME según seguro de salud y
+             período
+
+En el siguiente cuadro se presentan el número de personas trabajadoras que utilizaron
+licencias médicas, junto con el promedio de licencias y de días autorizados por trabajador/a,
+desagregados según seguro de salud y período.
+
+                                                                                                                                     16
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+Cuadro 11: Indicadores de uso de licencias médicas por trabajador/a según seguro de
+
+salud y período.
+
+Período                       Seguro de salud  Trabajadores         Licencias por   Días por
+                                                                     trabajador    trabajador
+
+                              FONASA           1.948.436            3,0            38,6
+
+Año 2025                      ISAPRE           415.190              2,6            23,8
+
+                              Total            2.363.626            2,9            36,0
+
+                              FONASA           1.770.065            2,8            35,9
+
+2025 Ene-Oct                  ISAPRE           377.361              2,4            22,1
+
+                              Total            2.147.426            2,7            33,5
+
+                              FONASA           1.641.480            2,6            30,2
+
+2026 Ene-Oct                  ISAPRE           344.669              2,3            20,6
+
+                              Total            1.986.149            2,6            28,5
+
+Variación % 2026-2025 (igual  FONASA           -7,3%                -6,5%          -16,0%
+            período)          ISAPRE           -8,7%                -3,3%          -6,6%
+                                Total          -7,5%                -6,0%          -14,8%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+La disminución en el uso de licencias médicas se observa tanto en FONASA como en
+ISAPRE. Sin embargo, las personas trabajadoras de FONASA continúan presentando un
+mayor uso de licencias, tanto en número de licencias como en días promedio por
+trabajador/a. Al comparar enero-octubre de 2026 con igual período de 2025, la reducción en
+los días por trabajador/a fue más pronunciada en FONASA (-16,0%) que en ISAPRE
+(-6,6%), mientras que las licencias por trabajador/a disminuyeron en un -6,5% en FONASA
+y -3,3% en ISAPRES.
+
+5.3.​ Número de personas trabajadoras que utilizaron LME según sexo y período
+
+El siguiente cuadro presenta indicadores de uso de licencias médicas por trabajador/a,
+según sexo y período, permitiendo comparar el número de licencias y de días autorizados
+entre hombres y mujeres.
+
+Cuadro 12: Indicadores de uso de licencias médicas por trabajador/a según sexo y período.
+
+Período                       Sexo             Trabajadores         Licencias por  Días por
+
+                                                                    trabajador     trabajador
+
+                              Mujer            1.331.505            3,2            36,8
+
+Año 2025                      Hombre           1.032.121            2,6            35,0
+
+                              Total            2.363.626            2,9            36,0
+
+                              Mujer            1.222.174            3,0            33,8
+
+2025 Ene-Oct                  Hombre           925.252              2,4            33,0
+
+                              Total            2.147.426            2,7            33,5
+
+                              Mujer            1.144.895            2,8            28,2
+
+2026 Ene-Oct                  Hombre           841.254              2,3            29,0
+
+                              Total            1.986.149            2,6            28,5
+
+Variación % 2026-2025          Mujer           -6,3%                -6,5%          -16,7%
+     (igual período)          Hombre           -9,1%                -5,5%          -12,3%
+                                               -7,5%                -6,0%          -14,8%
+                               Total
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+En los períodos enero-octubre de 2025 y 2026, las mujeres presentan un mayor número de
+licencias por trabajador/a que los hombres. No obstante, en 2026 los hombres registran, en
+
+                                                                                               17
+                                                                    Superintendencia de Seguridad Social
+                                                                          Unidad de Estudios y Estadísticas
+
+promedio, una mayor cantidad de días de licencia por trabajador/a. Al comparar
+enero-octubre de 2026 con igual período de 2025, la disminución del uso de licencias fue
+más marcada entre las mujeres, tanto en licencias por trabajadora (-6,5%) como en días por
+trabajadora (-16,7%).
+
+5.4.​ Número de personas trabajadoras que utilizaron LME según tipo de trabajador y
+      período
+
+Además del seguro de salud y el sexo, el uso de las licencias médicas también presenta
+diferencias según el tipo de trabajador. En el siguiente cuadro se presenta el número de
+personas trabajadoras que utilizaron licencias médicas, junto con el promedio de licencias y
+de días autorizados por trabajador/a, desagregados según tipo de trabajador y período.
+
+Cuadro 13: Indicadores de uso de licencias médicas por trabajador/a según tipo de
+
+trabajador y período.
+
+Período                       Tipo trabajador  Trabajadores         Licencias por   Días por
+                                                                     trabajador    trabajador
+
+                              Privado          1.636.864            2,7                      37,8
+
+                              Público          621.305              3,7                      32,3
+
+Año 2025                      Independiente    20.503               2,3                      39,7
+
+                              Sin información  84.954               2,3                      28,5
+
+                              Total            2.363.626            2,9                      36,0
+
+                              Privado          1.473.084            2,5                      35,6
+
+                              Público          581.837              3,3                      28,8
+
+2025 Ene-Oct                  Independiente    18.173               2,2                      37,2
+
+                              Sin información  74.332               2,2                      26,8
+
+                              Total            2.147.426            2,7                      33,5
+
+                              Privado          1.351.034            2,4                      30,3
+
+                              Público          548.268              3,1                      24,4
+
+2026 Ene-Oct                  Independiente    18.930               2,1                      35,2
+
+                              Sin información  67.917               2,0                      24,2
+
+                              Total            1.986.149            2,6                      28,5
+
+                              Privado          -8,3%                -6,3%                    -14,9%
+
+Variación % 2026-2025 (igual      Público      -5,8%                -5,9%                    -15,3%
+            período)          Independiente    4,2%                 -3,6%                    -5,4%
+
+                              Total            -7,5%                -6,0%                    -14,8%
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Nota: La clasificación del tipo de trabajador/a se realiza utilizando el RUT de la entidad empleadora registrado en
+
+la licencia médica electrónica (LME). Cuando este dato no está disponible, la licencia se clasifica como “sin
+
+información”; si coincide con el RUN de la persona trabajadora, se clasifica como “independiente”. Las restantes
+
+licencias se clasifican como del “sector público” cuando el empleador se encuentra incluido en la nómina de
+
+instituciones públicas disponible en SUSESO y como del “sector privado” en los demás casos.
+
+La nómina utilizada por SUSESO para esta clasificación ha sido construida a partir de antecedentes
+
+proporcionados por la Contraloría General de la República (CGR), Servicio de Impuestos Internos (SII), entre
+
+otras fuentes. Esta incluye entidades de distinta naturaleza jurídica, entre ellas organizaciones sin fines de lucro
+
+e instituciones privadas que reciben financiamiento público. Por tanto, la clasificación tiene fines exclusivamente
+
+estadísticos y no implica que todas las personas clasificadas en el sector público tengan la calidad de
+
+funcionarias públicas.
+
+Se observa que los trabajadores del sector público registran, en promedio, un mayor
+número de licencias médicas por trabajador que los trabajadores del sector privado. Sin
+
+                                                                                                     18
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+embargo, estos últimos presentan una mayor cantidad de días autorizados por trabajador/a,
+lo que refleja que, en promedio, utilizan menos licencias, pero de mayor duración.
+Entre enero y octubre de 2026 disminuyó el número de personas trabajadoras que utilizó
+licencias médicas en todas las categorías, excepto entre los independientes, que
+aumentaron un 4,2%. En todas las categorías disminuyeron los promedios de licencias y de
+días autorizados por trabajador.
+
+      5.5.​ Número de personas trabajadoras que utilizaron LME según días de licencia y
+             periodo
+
+Finalmente en esta sección se analiza el número de personas trabajadoras que utilizan
+licencias, según el número de días acumulados en el período.
+Gráfico 4: Número de trabajadores/as y frecuencia acumulada por rango de días y período.
+
+                                                                                                                                     19
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+Fuente: SUSESO, Panel de Monitoreo LME al 14 de noviembre de 2026.
+
+Se observa que la mayor parte de las y los trabajadores concentra una cantidad
+relativamente baja de días autorizados. Entre enero y octubre de 2026, el 56,7% de las
+personas trabajadoras registró hasta 15 días autorizados y el 75,1% acumuló hasta 30 días,
+proporciones superiores a las observadas en igual período de 2025 (53,1% y 71,2%,
+respectivamente). Asimismo, el 88,0% de las y los trabajadores registró hasta 60 días
+autorizados, lo que evidencia un desplazamiento de la distribución hacia tramos de menor
+duración y una menor concentración de personas trabajadoras en períodos prolongados de
+
+                                                                                                                                     20
+                                                                           Superintendencia de Seguridad Social
+                                                                                 Unidad de Estudios y Estadísticas
+
+licencias médicas.
+En conjunto, los resultados muestran que la disminución observada en el uso de licencias
+médicas durante el período enero a octubre de 2026 se explica tanto por una reducción en
+el número de personas trabajadoras que utilizaron licencias médicas como por un menor
+uso entre quienes hicieron uso del sistema. En efecto, disminuyeron el número de
+trabajadoras y trabajadores con licencias, las licencias promedio por trabajador/a y los días
+autorizados promedio por trabajador/a. Asimismo, aumentó la proporción de personas
+trabajadoras que utilizó una sola licencia médica, reduciéndose la participación de aquellos
+con múltiples licencias y mayores días de reposo acumulado.
+
+                                                                                                                                     21
+
