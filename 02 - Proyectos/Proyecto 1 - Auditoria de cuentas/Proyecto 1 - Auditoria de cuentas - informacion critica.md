@@ -16,7 +16,7 @@ Información crítica para desarrollarlo. Actualizado el 21 de diciembre de 2026
 
 ### Mapa de canales de pago
 
-Una clínica privada cobra por al menos seis canales. La última columna es inferencia.
+Una clínica privada cobra por al menos siete canales. La última columna es inferencia.
 
 | Canal | Quién paga y cómo | Regla clave | Qué revisaría el servicio |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Una clínica privada cobra por al menos seis canales. La última columna es infe
 | Compras de Fonasa pagadas por GRD | Fonasa, por grupo de diagnóstico | Convenios de la Res. Ex. 1G 8 (detalle abajo) | La codificación clínica |
 | Sistema de Acceso Priorizado | Fonasa | Derivación a privados para endoprótesis de rodilla y de cadera, o atención por Libre Elección. Sube 11,4 % en el proyecto de presupuesto 2027 ([LyD](https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf)) | Las reglas del canal por el que entre el paciente |
 | Isapres: paquetes PAD y cuentas | Isapres | PAD con valor único desde el 1-dic-2026 ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)) | Que la cuenta calce con el paquete |
+| Seguros complementarios por ventanilla única | Aseguradoras de vida, después de la isapre | La clínica envía la cuenta a la aseguradora cuando la isapre ya emitió los bonos. El trámite toma "entre 45 días a 6 meses aproximadamente" ([EuroAmerica](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)) | Que la cuenta pase las dos revisiones |
 
 - **MCC.** La Modalidad de Cobertura Complementaria de Fonasa no es un canal. Su licitación quedó desierta en junio de 2025, sin ofertas ([BioBio](https://www.biobiochile.cl/noticias/nacional/chile/2025/06/23/reves-para-fonasa-declaran-desierta-la-licitacion-para-crear-la-modalidad-de-cobertura-complementaria.shtml)). Volvió a quedar desierta en mayo de 2026: solo Zurich ofertó, por 1 de 7 tramos, y el Minsal ordenó una revisión integral ([Pauta](https://www.pauta.cl/actualidad/2026/05/12/fonasa-declara-desierta-segunda-licitacion-de-la-mcc-tras-falta-de-interes-de-las-aseguradoras.html)).
 - **Tendencia.** El proyecto de presupuesto 2027 refuerza las compras a privados ([LyD](https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf)):
@@ -137,14 +138,21 @@ Una revisión externa sugirió lo mismo: auditar bajo mandato o dentro de la cl�
 
 **Quién decide la compra.** Es una hipótesis a validar en entrevistas: la gerencia de finanzas, la jefatura de facturación o de cuentas médicas, y la contraloría médica. El cargo existe: un aviso de "auditor/a médico de autorizaciones" pide título de médico y posgrado en auditoría médica ([Medicus en Techstars Jobs](https://jobs.techstars.com/companies/medicus/jobs/68533120-auditor-a-medico-de-autorizaciones); solo búsqueda).
 
+**Fonasa revisa con sus propios datos, y no le compró a un tercero.** En 2021 licitó un modelo de ciencia de datos "para detectar comportamientos atípicos en los prestadores en convenio" de Libre Elección y priorizar sus fiscalizaciones ([ChileCompra, 26-oct-2021](https://www.chilecompra.gob.cl/2021/10/fonasa-licita-desarrollo-tecnologico-para-sistema-de-prevencion-de-fraudes/)). La licitación quedó desierta; tenía $ 30 millones para 6 meses ([Mercado Público, 591-41-LE21](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=591-41-LE21)). En septiembre de 2026, Fonasa se querelló contra cinco laboratorios por cerca de $ 8 mil millones en bonos. Lo detectó porque los exámenes crecían al doble de velocidad que las consultas ([T13, 9-sep-2026](https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026)). Dos lecturas [Inferencia]: Fonasa no es un comprador para una empresa nueva, y vigila cada vez más los cobros de Libre Elección, lo que hace más valiosa la revisión previa de la clínica. Detalle en la [investigación de pagadores vecinos](<../../03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>).
+
 ## 5. Competencia y sustitutos
 
 | Actor | Qué hace | Fuente |
 | --- | --- | --- |
-| Finapsys | Seguimiento de cuentas con IA. Más de 20 clientes, unos US$ 90 millones al mes en cuentas, 14 personas y unos US$ 400 mil levantados | [DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) |
-| Finapsys, oferta | "No requiere integración" y piloto gratis; un cliente reporta 75 % menos plazo para digitar coberturas y facturar a isapres | [Finapsys](https://www.finapsys.cl/) |
+| Finapsys | Gestión del ciclo de cobro con IA, para clínicas y aseguradoras. Más de 20 clientes, entre ellos tres aseguradoras, las clínicas de Bupa y la Clínica de la Universidad de los Andes; dice trabajar con "las clínicas más grandes de Chile". Unos US$ 90 millones al mes en cuentas, crece "un 10% mensual", 14 personas y unos US$ 400 mil levantados | [DF, 1-nov-2025](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) |
+| Finapsys, oferta | "La solución completa al ciclo de ingresos de cuentas hospitalarias", con suscripción mensual, piloto gratis y "No requiere integración". Un cliente reporta 75 % menos plazo para digitar coberturas y facturar a isapres. El sitio no menciona auditoría, ficha clínica, respaldo, codificación, GRD, objeciones, Libre Elección ni la Norma 267 (leído el 21-dic-2026) | [Finapsys](https://www.finapsys.cl/) |
 | Equipos internos | RedSalud construyó una IA de contraloría médica dentro de TrakCare: pasó de 200 fichas en seis semanas a 750 en cinco días, y el cumplimiento de protocolos subió de 71,9 % a 86,9 % | [RedSalud](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial) |
+| Codificación GRD externalizada | El Hospital Clínico Mutual de Seguridad codifica desde 2015 "el 100% de los egresos hospitalarios a través de una empresa de codificación externalizada". La tesis que lo evalúa concluye que internalizar es "la alternativa más rentable". No sé qué empresa es | [Universidad de Chile, 2023](https://repositorio.uchile.cl/handle/2250/196054) |
+| Software de codificación | MetaModelo representa en Chile, desde 2022, el software de codificación hospitalaria AshoIndex, de la española Asho (solo búsqueda) | [Alimarket](https://www.alimarket.es/sanidad/noticia/353420/asho-se-expande-a-chile-gracias-a-un-acuerdo-con-la-compania-local-metamodelo) |
 | Auditoras externas de cuentas | No encontré ninguna en Chile. Es ausencia de evidencia en mis búsquedas, no prueba de que no existan | — |
+| Antecedente fuera de Chile | Waystar, software de pagos de salud con unos 30.000 clientes, compró Iodine Software, que se define como "AI-powered clinical intelligence": documentación clínica y revisión previa al cobro, en más de 1.000 hospitales. Valor empresa de US$ 1.250 millones; anunciada el 23-jul-2025 y cerrada el 1-oct-2025. Waystar dijo que la compra amplía su mercado en más de 15 % | [Anuncio](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/) y [cierre](https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/) |
+
+**Dónde no compite (inferencia).** Finapsys mueve la cuenta por los pagadores; este servicio revisaría lo que la cuenta contiene, contra la ficha. Copiar a Finapsys no es viable, y la propuesta es centrar el servicio en la revisión clínica. El detalle y los cambios propuestos a la prueba están en la [investigación sobre Finapsys](<../../03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>).
 
 ## 6. Precio y tamaño
 
@@ -181,7 +189,7 @@ Esta sección es inferencia.
 | ¿Puede un auditor externo revisar fichas o registros de respaldo? | Define cómo se diseña el servicio | Informe de un abogado de salud antes del piloto |
 | ¿Cuánto pagarían y con qué modelo? | Todo el tamaño de mercado es un supuesto | Pilotos pagados con 2 o 3 clínicas |
 | ¿Hay demanda de revisión de codificación GRD? | Sería un segundo producto | Preguntar a clínicas con convenios GRD de Fonasa |
-| ¿Qué parte de lo que cobra cada clínica va por Libre Elección, Ley de Urgencia, GRD e isapres? | Define qué reglas revisar y cuánto depende del Estado | Entrevistas; pedir el desglose de cuentas por pagador en el diagnóstico pagado |
+| ¿Qué parte de lo que cobra cada clínica va por Libre Elección, Ley de Urgencia, GRD, isapres y seguros complementarios? | Define qué reglas revisar y cuánto depende del Estado. Con seguro complementario, la cuenta pasa por dos revisores | Entrevistas; pedir el desglose de cuentas por pagador en el diagnóstico pagado |
 | ¿Cuál es el desglose de la deuda a enero de 2026? | El de julio de 2025 (65 % Ley de Urgencia y rebases) puede haber cambiado | Pedirlo a Clínicas de Chile A.G. |
 | ¿Cuántas clínicas con hospitalización hay en total, acreditadas o no? | Las 71 acreditadas pueden subestimar el mercado | Listado de establecimientos del DEIS del Minsal |
 | ¿Hay un error propio medido? Un resultado de búsqueda dice que en 2020 cerca del 80 % de las cuentas de pacientes derivados tenía errores administrativos | Sería la única cifra sobre error propio, pero no se abrió la página y no se usa como evidencia | Solo búsqueda ([DF](https://www.df.cl/df-mas/coffee-break/fonasa-se-pone-al-dia-con-las-clinicas-les-pago-135-mil-millones)); confirmar con Fonasa o en entrevistas |
@@ -214,9 +222,15 @@ Esta sección es inferencia.
 - [Puranoticia: deuda del Estado con clínicas](https://puranoticia.pnt.cl/nacional/deuda-del-estado-con-clinicas-privadas-llega-a-476-mil-millones-al-cierre)
 - [Nuevo Poder: deuda de Fonasa con Red Dávila](https://www.nuevopoder.cl/fonasa-acumula-deuda-de-73-mil-mills-con-red-davila-advierten-impacto-en-sus-finanzas/)
 - [Hora12: clínicas y factoring](https://hora12.cl/2025/09/30/crisis-de-liquidez-clinicas-privadas-elevan-el-tono-por-deuda-estatal-record-de-424-mil-millones/)
-- [DF: Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) y [sitio de Finapsys](https://www.finapsys.cl/)
+- [DF, 1-nov-2025: Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) y [sitio de Finapsys](https://www.finapsys.cl/)
+- [Waystar, 23-jul-2025: anuncio de la compra de Iodine Software](https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments/) y [cierre, 1-oct-2025](https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/)
+- [Alimarket: acuerdo de Asho con MetaModelo](https://www.alimarket.es/sanidad/noticia/353420/asho-se-expande-a-chile-gracias-a-un-acuerdo-con-la-compania-local-metamodelo) (solo búsqueda)
 - [RedSalud: contraloría médica con IA](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial)
 - [Anahp: observatorio de hospitales en Brasil](https://www.anahp.com.br/wp-content/uploads/2026/04/Balanco-Observatorio-9.pdf)
+- [Universidad de Chile, 2023: tesis sobre la codificación GRD de la Mutual de Seguridad](https://repositorio.uchile.cl/handle/2250/196054)
+- [ChileCompra, 26-oct-2021: Fonasa licita un sistema de prevención de fraudes](https://www.chilecompra.gob.cl/2021/10/fonasa-licita-desarrollo-tecnologico-para-sistema-de-prevencion-de-fraudes/) y [Mercado Público: la licitación 591-41-LE21 quedó desierta](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=591-41-LE21)
+- [T13, 9-sep-2026: fraude a Fonasa por $ 8 mil millones](https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026)
+- [EuroAmerica: ventanilla única de reembolso hospitalario](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)
 
 **Solo búsqueda**
 

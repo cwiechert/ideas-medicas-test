@@ -1,0 +1,467 @@
+Décima Octava Versión, vigente desde el 05 de noviembre de 2026  Fecha de impresión: 21/12/2026
+
+Compendio de Normas sobre Licencias Médicas, Subsidios
+por Incapacidad Laboral y Seguro SANNA
+
+ / LIBRO VI. CONTROL EN EL OTORGAMIENTO DE LICENCIAS MÉDICAS / TÍTULO V. GESTIÓN DE RIESGO DE OBTENCIÓN IMPROCEDENTE DE BENEFICIOS
+
+TÍTULO V. GESTIÓN DE RIESGO DE OBTENCIÓN IMPROCEDENTE
+DE BENEFICIOS
+
+  1. DEFINICIONES
+
+Para efectos de las presentes instrucciones, se entiende por obtención improcedente de bene cios, la autorización de una
+licencia médica o el pago del subsidio por incapacidad laboral derivado de ésta, sin cumplir los requisitos legales o
+reglamentarios para ello, mediante la presentación de antecedentes o documentos que no se corresponden con la situación
+real del solicitante. Constituye una manifestación de obtención improcedente de bene cios la simulación o inexistencia del
+vínculo laboral invocado para acceder a una licencia médica o al subsidio por incapacidad laboral derivado de ella, conforme a
+lo dispuesto en literal b), del numeral 6, Título V del Libro II de este Compendio.
+
+La obtención improcedente de bene cios puede ser cometida tanto por personas naturales en calidad de bene ciarios, como
+por personas naturales o jurídicas que actúen como entidades empleadoras, así como por profesionales o prestadores que
+intervengan en la emisión o tramitación de licencias médicas irregularmente sin cumplir con los requisitos exigidos para ello.
+
+La obtención improcedente de bene cios en una Isapre o COMPIN puede tener un impacto negativo en su reputación,
+comprometiendo la con anza de los a liados y bene ciarios. Esto puede afectar directamente los bene cios de la seguridad
+social, erosionando la credibilidad tanto de la entidad como del Sistema de Salud, en su conjunto.
+
+Por lo anterior, tanto las COMPIN, a través de la Secretaría Regional Ministerial de Salud (SEREMI de Salud), como las Isapres
+deberán adoptar un enfoque preventivo y estructurado para la gestión del riesgo de obtención improcedente de bene cios,
+alineado con el apetito de riesgo vigente y articulado con los sistemas de gestión de riesgos ya implementados, y con la
+información y antecedentes disponibles al interior de cada una de dichas instituciones.
+
+2. GESTIÓN DEL RIESGO DE OBTENCIÓN IMPROCEDENTE DE BENEFICIOS
+
+   Las COMPIN, a través de la SEREMI de Salud respectiva, y las Isapres, con la información disponible, deberán establecer un
+   sistema integral de gestión del riesgo de obtención improcedente de bene cios o de recursos que contemple, al menos, las
+   siguientes fases críticas: prevención, detección, respuesta y reporte.
+
+   Este sistema deberá estar alineado con los sistemas de gestión de riesgos ya implementados y deberá considerar el uso de
+   herramientas tecnológicas adecuadas, basadas en ciencia de datos, para su identificación y mitigación.
+
+   Además, el sistema complementará la evaluación de los riesgos operacionales y sus de niciones, para así identi car las áreas
+   más vulnerables dentro de los procesos, líneas de negocio y áreas organizacionales de la entidad, que puedan ser afectadas
+   por el riesgo de obtención improcedente de beneficios.
+
+   El enfoque adoptado por las COMPIN a través de la SEREMI de Salud respectiva y por las Isapres, podrá estar basado en el uso
+   de estándares internacionales o hacer referencia a alguno de ellos, considerando las buenas prácticas existentes, y
+   garantizando una gestión estructurada y proactiva del riesgo de obtención improcedente de bene cios. Esto implica la
+   evaluación continua de los riesgos, la implementación de controles especí cos y el uso de análisis de datos para la detección
+   temprana de patrones sospechosos, así como la respuesta oportuna y el seguimiento de cualquier obtención improcedente de
+   beneficios detectados o materializados.
+
+   La gestión del riesgo de obtención improcedente de beneficios deberá considerar, como mínimo, los siguientes aspectos:
+
+     a.) Desarrollo e implementación de la Política de Gestión del Riesgo: Las COMPIN a través de la SEREMI de Salud respectiva y
+         las Isapres deben desarrollar una política clara y detallada que establezca las directrices para la prevención, detección y
+         respuesta ante obtención improcedente de bene cios. Esta política debe estar alineada con las normativas vigentes y los
+         estándares internacionales de buenas prácticas.
+
+         Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben desarrollar e implementar procedimientos
+         especí cos para aplicar la política de gestión del riesgo de obtención improcedente de bene cios en los procesos y líneas
+         de negocio considerados como vulnerables por la organización, con exibilidad en la metodología que adopte. Para lo
+         anterior, deberán efectuar un levantamiento de actividades con riesgo crítico y sus mitigadores e incorporarlos en su
+         matriz de riesgos interna. Esto incluye la creación de controles preventivos, mecanismos de detección y protocolos de
+         respuesta.
+     b.) Revisión periódica de la Política de Gestión del Riesgo: La Política de Gestión de Riesgo de obtención improcedente de
+         beneficios deberá ser revisada anualmente, adecuándose a los escenarios cambiantes de este tipo de riesgo.
+
+         Asimismo, se deben efectuar evaluaciones periódicas del riesgo de obtención improcedente de bene cios en todas las
+         líneas de negocio y procesos, identi cando las áreas más vulnerables y adaptando los controles según sea necesario para
+         mitigar estos riesgos.
+
+     c). Promoción de una Cultura Ética: Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben promover una
+         cultura organizacional basada en la ética, fomentando la transparencia en todas las operaciones relacionadas con la
+         tramitación de licencias médicas y el pago del subsidio por incapacidad laboral. Esto incluye la implementación de
+         programas de capacitación y concientización para todos los niveles de la institución.
+
+     d). Monitoreo y revisiones: Se debe implementar y mantener un sistema de monitoreo continuo del riesgo de obtención
+         improcedente de bene cios y desarrollar revisiones internas para la detección de actividades sospechosas y la evaluación
+         de la efectividad de los controles existentes dentro del sistema de gestión del riesgo de obtención improcedente de
+         bene cios. Esto incluye el uso de herramientas tecnológicas idóneas para el análisis de datos, la detección de patrones
+         anómalos, y la identificación temprana de riesgos emergentes.
+
+     e). Gestión de Incidentes: Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben gestionar los incidentes
+         de obtención improcedente de bene cios que se detecten, incluyendo la recolección de antecedentes, la coordinación de
+         investigaciones internas y externas, su reporte y denuncia, así como la implementación de medidas correctivas.
+
+     f.) Establecimiento de Canales de Denuncia: Se debe garantizar la existencia de uno o más canales de denuncia, seguros y
+         con denciales que permitan a los trabajadores, a liados y otros a reportar actividades tendientes a la obtención
+         improcedente de beneficios.
+
+3. ACTIVIDADES DE PREVENCIÓN
+
+  3.1 POLÍTICA DE GESTIÓN DEL RIESGO DE OBTENCIÓN IMPROCEDENTE DE
+  BENEFICIOS O DE RECURSOS
+
+      Las Compin a través de la SEREMI de Salud respectiva y las Isapres deben desarrollar y mantener una política de gestión del
+      Riesgo de obtención improcedente de bene cios clara y comprensiva, que esté alineada con los estándares internacionales y
+      la normativa vigente.
+      Esta política debe, al menos, incluir:
+
+        a.) Directrices claras: Establecer qué comportamientos serán considerados como un indicio o una señal de una posible
+             obtención improcedente de beneficios, debiendo contener un catálogo no taxativo de éstos.
+
+        b.) Difusión y capacitación: Asegurar que los trabajadores o funcionarios estén familiarizados con la Política de Gestión de
+             Riesgo de obtención improcedente de bene cios, mediante programas de capacitación y comunicación continua y la
+             realización de programas de comunicación continua para sus grupos de interés.
+
+        c.) Actualización Continua: La política de gestión de Riesgo de obtención improcedente de bene cios debe ser revisada y
+             actualizada al menos anualmente, para re ejar cambios en las formas de realización, la legislación y normativa, el
+             entorno de riesgo y las mejores prácticas.
+
+  3.2 EVALUACIÓN DE RIESGOS
+
+      Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben realizar evaluaciones exhaustivas y anuales del
+      riesgo de obtención improcedente de bene cios en todas sus líneas de negocio, procesos y áreas organizacionales
+      relacionadas con la tramitación de licencias médicas y pago de subsidio por incapacidad laboral.
+      Esta evaluación deberá contemplar, al menos:
+
+        a.) Identi cación de Procesos y líneas de negocio vulnerables: Detectar las áreas relacionadas con la tramitación de
+             licencias médicas y pago de subsidio por incapacidad laboral más susceptibles al riesgo de obtención improcedente de
+             beneficios dentro de la organización.
+
+        b.) Matriz de Riesgos: Complementar su matriz de riesgos, categorizando y priorizando las áreas identi cadas según su
+             nivel de exposición al riesgo de obtención improcedente de beneficios.
+
+        c.) Controles Preventivos: Establecer controles especí cos para mitigar los riesgos de obtención improcedente de bene cios
+             identi cados. Tratándose de las Isapres, estos controles deberán estar alineados con el Sistema de Prevención de
+             Delitos que cada institución posea.
+  3.3 CONTROLES INTERNOS Y PROCEDIMIENTOS PREVENTIVOS
+
+      Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán implementar un sistema de controles internos
+      que incluyan procedimientos preventivos especí cos diseñados para reducir la probabilidad o impacto de la eventual
+      materialización del riesgo de obtención improcedente de bene cios en sus procesos, líneas de negocio y áreas
+      organizacionales relacionadas con la tramitación de licencias médicas y pago de subsidio por incapacidad laboral.
+      Dichos controles deberán considerar una clara separación de responsabilidades entre las distintas funciones operativas
+      para evitar que una sola persona tenga control sobre todo el proceso de tramitación de licencias médicas y pago de subsidio
+      por incapacidad laboral, reduciendo así el riesgo de obtención improcedente de beneficios.
+      Asimismo, se deben requerir aprobaciones y validaciones con la robustez necesaria para transacciones y procesos de
+      relevancia, como la concesión, cálculo y pago de subsidios por incapacidad laboral, para garantizar la legitimidad de las
+      operaciones.
+
+  3.4 PREVENCIÓN DE OBTENCIÓN IMPROCEDENTE DE BENEFICIOS
+
+      Para minimizar este riesgo interno, las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán implementar
+      controles especí cos en sus procesos, incluyendo el monitoreo periódico de los accesos, operaciones y manejo de
+      información para los funcionarios o trabajadores en posiciones críticas, especialmente aquellos que manejan fondos,
+      autorizan la concesión, cálculo y pago de beneficios, o tienen acceso a información sensible.
+
+  3.5 CAPACITACIÓN Y SENSIBILIZACIÓN
+
+      La prevención de la obtención improcedente de bene cios requiere una cultura organizacional que promueva la ética y la
+      integridad. Para ello, las COMPIN a través de la SEREMI de Salud respectiva y las Isapres podrán al menos establecer:
+
+        a). Programas de Capacitación Continua: Ofrecer programas de capacitación regulares a todos los trabajadores, orientados
+             a identificar, prevenir y denunciar actividades de obtención improcedente de beneficios, al menos anualmente.
+
+        b.) Sensibilización del Personal: Realizar campañas de sensibilización que refuercen la importancia de la ética en las
+             operaciones diarias y promuevan la responsabilidad individual en la prevención de la obtención improcedente de
+             beneficios.
+
+        c.) Formación en Normativas Relevantes: Asegurar que el personal esté capacitado no sólo con las políticas y manuales que
+             regulan los procesos internos, sino también en materia de prevención de delitos de la Ley N°20.393 y prevención del
+             lavado de activos y financiamiento del terrorismo, de la Ley N°19.913.
+
+  3.6 INFORMACIÓN AL PÚBLICO PARA LA PREVENCIÓN
+
+      Como parte de las medidas preventivas y de respuesta, las COMPIN a través de la SEREMI de Salud respectiva y las Isapres
+      deberán mantener al público informado sobre los riesgos de obtención improcedente de beneficios. Estas acciones incluyen:
+
+        a.) Campañas de Sensibilización: Desarrollar y difundir, de manera individual o en conjunto con otras entidades, campañas
+             educativas para informar a los a liados y al público en general sobre el riesgo de obtención improcedente de bene cios,
+             las consecuencias de incurrir en estas acciones y qué hacer si sospechan de actividades de este tipo.
+
+        b.) Publicación de Alertas y Boletines: Publicar alertas periódicas y boletines informativos en los canales o ciales de las
+             COMPIN e Isapres, incluyendo su sitio web y redes sociales, para concientizar sobre el riesgo de obtención improcedente
+             de beneficios.
+
+        c). Guías Prácticas para A liados: Proporcionar guías prácticas y fáciles de entender que expliquen el uso correcto de los
+             bene cios y el riesgo de obtención improcedente de éstos, las consecuencias de estas acciones y cómo reportar
+             cualquier actividad sospechosa.
+
+4. ACTIVIDADES DE DETECCIÓN
+
+   La detección oportuna es esencial para minimizar el impacto de estos eventos en las COMPIN e Isapres. Las actividades de
+   detección deben estar diseñadas para identi car patrones sospechosos y posibles intentos de obtención improcedente de
+   beneficios antes de que se materialicen o para detectarlos lo antes posible si ya han ocurrido.
+   A continuación, se detallan las principales actividades de detección que al menos, deben ser consideradas en la
+   implementación:
+4.1 MONITOREO CONTINUO Y ANÁLISIS DE DATOS
+
+   Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben emplear herramientas tecnológicas para el
+   monitoreo continuo de sus operaciones, utilizando análisis de datos para detectar patrones inusuales o sospechosos.
+   Estas actividades pueden incluir:
+
+     a). Sistemas de Detección: Implementación de software especializado, basado en ciencia de datos, para monitorear
+         transacciones y generar alertas ante comportamientos anómalos que puedan indicar un intento de obtención
+         improcedente de beneficios.
+
+     b). Análisis Predictivo: Uso de técnicas de análisis predictivo para identi car patrones históricos y aplicar esos modelos para
+         prever posibles intentos futuros.
+
+     c). Cruces de Bases de Datos: Realización de cruces de información entre distintas bases de datos, para detectar
+         inconsistencias o irregularidades que puedan sugerir la existencia de un intento de obtención improcedente de
+         beneficios.
+
+     d). Seguridad de la Información y Protección de Datos: Implementación de medidas específicas para proteger la información
+         sensible y los datos utilizados en la detección de intentos de obtención improcedente de bene cios. Esto incluye la
+         protección contra accesos no autorizados y la implementación de tecnologías de encriptación y monitoreo de sistemas
+         informáticos, cuando corresponda.
+
+4.2 REVISIONES PERIÓDICAS
+
+   Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres podrán considerar la realización de revisiones internas
+   y/o externas para detectar la obtención improcedente de bene cios o de recursos. Estas revisiones deben ser exhaustivas y
+   enfocarse en áreas críticas identificadas en las evaluaciones de riesgo. Estas actividades pueden incluir:
+
+     a). Identi cación de Procesos y líneas de negocio vulnerables: Detectar las áreas más susceptibles al riesgo dentro de la
+         organización.
+
+     b.) Matriz de Riesgos: Complementar la matriz de riesgos categorizando y priorizando las áreas identi cadas según su nivel
+         de exposición al riesgo de obtención improcedente de beneficios.
+
+     c.) Controles Preventivos: Establecer controles especí cos para mitigar los riesgos de obtención improcedente de bene cios
+         identi cados. Tratándose de las Isapres, dichos controles deberán estar alineados con el Sistema de Prevención de
+         Delitos que hayan implementado.
+
+4.3 EVALUACIÓN DE SEÑALES DE ALERTA
+
+   Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán desarrollar y mantener una serie de indicadores
+   que actúen como señales de alerta ante posibles intentos de obtención improcedentes de bene cios. Estas señales de alerta
+   pueden incluir, entre otros:
+
+     a.) Transacciones inusuales: Identi cación de transacciones inusuales o inconsistentes que podrían indicar la presencia de
+         actividades desarrolladas con el fin de obtener en forma improcedente beneficios de las COMPIN e Isapres.
+
+     b.) Comportamientos Sospechosos del Personal: Monitoreo para la identi cación de comportamientos atípicos del personal
+         en el desarrollo de sus funciones en las COMPIN e Isapres, los que podrían sugerir su participación en la obtención
+         improcedente de beneficios.
+
+     c). Alertas Generadas por el Sistema: Respuesta rápida a las alertas generadas por los sistemas de detección, asegurando
+         que se investiguen de inmediato las posibles irregularidades.
+
+     d). Inconsistencias en el vínculo laboral: Entidades empleadoras respecto de las cuales se registren múltiples licencias
+         médicas asociadas a trabajadores cuya huella laboral no resulte veri cable, o cuyo domicilio registrado no sea ubicable
+         en las diligencias de fiscalización.
+
+4.4 ACTIVACIÓN DE SEÑALES DE ALERTA Y MEDIDAS DE SUSPENSIÓN DE
+BENEFICIOS
+
+   Durante las actividades de detección, si las COMPIN e Isapres identi can señales de alerta asociadas al riesgo de obtención
+   improcedente de beneficios, podrán activar las siguientes medidas:
+
+     a.) Investigación y con rmación de la obtención improcedente de bene cios: En caso de que se activen alguna señal de
+             alerta que indique la posibilidad de una obtención improcedente de bene cios, en las actividades de detección, las
+             COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben iniciar un proceso de investigación, que no
+             supere los 10 días hábiles para determinar la veracidad de los antecedentes de la operación o transacción. En caso que
+             se estime necesario, se podrá ampliar la investigación por otros 10 días hábiles, situación que deberá quedar
+             debidamente documentada en los antecedentes de investigación.
+
+             En casos excepcionales y debidamente fundados, podrá solicitarse a la Superintendencia una prórroga del plazo,
+             siempre que se haga antes del vencimiento del plazo ampliado.
+
+             Sin perjuicio de lo anterior, las COMPIN e Isapres, tan pronto tomen conocimiento, deberán informar a la
+             Superintendencia de Seguridad Social, por medio del Procedimiento Administrativo Electrónico (PAE), cualquier conducta
+             sospechosa relacionada con el riesgo de obtención improcedente de bene cios, que respecto de la tramitación y pago
+             de subsidios por incapacidad laboral derivados de una licencia médica.
+
+             Durante el desarrollo de la investigación, las COMPIN e Isapres podrán rechazar la licencia médica como medida
+             preventiva, sin perjuicio de que debe redictaminarla de o cio si, como resultado de la investigación, no se acredita una
+             situación de obtención improcedente de bene cios. Tratándose de la obligación establecida para las Isapres en el
+             artículo 3° de la Ley 20.585, el envío de los antecedentes a la COMPIN sólo deberá efectuarse luego de terminada la
+             investigación y en caso de que como resultado de ésta, se confirme el rechazo preventivo de la licencia médica.
+
+        b). Suspensión Temporal del pago del subsidio por incapacidad laboral: En caso de detectar indicios de materialización del
+             riesgo de obtención improcedente de bene cios, las Compin e Isapres podrán implementar la suspensión temporal del
+             pago del subsidio por incapacidad laboral de las personas involucradas, conforme a las políticas internas establecidas y
+             el proceso de investigación que se realice y el alcance del riesgo obtención improcedente de beneficios identificado.
+
+             La subsecuente suspensión de bene cios se mantendrá hasta la nalización de la investigación correspondiente; cuyo
+             objetivo es determinar si efectivamente se ha materializado el riesgo de obtención improcedente de bene cios o se ha
+             intentado obtener dichos bene cios o recursos. Esta investigación, junto con la con rmación de la obtención
+             improcedente de beneficios, formará parte de las acciones de respuesta a implementar.
+
+  4.5 CANALES DE DENUNCIA Y LÍNEA ÉTICA
+
+      Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán contar con canales de denuncia con denciales y
+      accesibles que permitan a trabajadores, afiliados y terceros reportar actividades sospechosas. Lo anterior puede incluir:
+
+        a). Línea Ética: Establecimiento de una línea ética que permita a cualquier parte interesada reportar cualquier indicio de
+             obtención improcedente de beneficios.
+
+        b.) Proceso de Escalamiento: De nición de un proceso claro de escalamiento para los reportes recibidos, asegurando que
+             cada denuncia sea investigada de manera adecuada y en un plazo razonable.
+
+        c). Seguimiento de Denuncias: Implementación de un sistema de seguimiento para garantizar que las denuncias sean
+             tratadas con la debida diligencia y que se tomen las medidas correctivas necesarias en caso de con rmarse una
+             obtención improcedente de beneficios.
+
+  4.6 REVISIÓN Y ACTUALIZACIÓN DE PROCEDIMIENTOS DE DETECCIÓN
+
+      Las Compin a través de la SEREMI de Salud respectiva y las Isapres deben revisar y actualizar periódicamente sus
+      procedimientos de detección de obtención improcedente de bene cios, adaptándose a nuevos riesgos y tecnologías. Para
+      estos efectos, se podrá considerar:
+
+        a.) Actualización de Algoritmos de Detección: Ajuste y mejora continua de los algoritmos utilizados para la detección de
+             acciones tendientes a la obtención improcedente de bene cios, asegurando que se adapten a las nuevas tácticas
+             empleadas por quienes cometen dichos actos.
+
+        b.) Capacitación del Personal en Detección: Formación continua de los empleados encargados de la detección de acciones
+             de obtención improcedente de beneficios, incluyendo las mejores prácticas y las nuevas tecnologías.
+
+        c.) Mejora de Protocolos de Detección: Revisión y mejora de los protocolos de detección basados en incidentes anteriores y
+             en la evolución del entorno de riesgo.
+
+5. ACTIVIDADES DE RESPUESTA
+
+   Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deben implementar actividades de respuesta para mitigar
+   el impacto de las acciones de obtención improcedente de bene cios detectadas, así como medidas correctivas que eviten su
+recurrencia. Dichas entidades deben seguir un enfoque estructurado para la gestión de incidentes de obtención improcedente
+de beneficios, asegurando una respuesta rápida, efectiva y conforme a las normativas vigentes.
+
+5.1 INVESTIGACIÓN Y CONFIRMACIÓN DE LA OBTENCIÓN IMPROCEDENTE DE
+BENEFICIOS O DE RECURSOS
+
+   Una vez detectada una posible obtención improcedente de bene cios, las Compin a través de la SEREMI de Salud respectiva
+   y las Isapres deben proceder con una investigación para con rmar la naturaleza y el alcance del incidente. Las acciones a
+   seguir pueden incluir:
+
+     a). Constitución de un Equipo de Investigación: Designación de un equipo especializado que puede incluir a personal de
+         auditoría interna, scalía o de otros departamentos relevantes, para llevar a cabo una investigación detallada, liderados
+         por el área especializada en el riesgo de obtención improcedente de beneficios.
+
+     b.) Recolección y Resguardo de Antecedentes: Recopilación y resguardo de todas las pruebas relacionadas con el incidente,
+         asegurando su integridad para posibles procedimientos judiciales.
+
+     c.) Evaluación del Impacto: Determinación del impacto financiero, operativo y reputacional de la obtención improcedente de
+         beneficios en la entidad.
+
+5.2 DESARROLLO DE PROTOCOLOS DE RESPUESTA
+
+   Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán desarrollar protocolos detallados para la gestión
+   de la obtención improcedente de beneficios, que pueden incluir:
+
+     a.) Investigación Interna o Externa: De nición clara de cuándo realizar investigaciones internas y cuándo involucrar a
+         entidades externas.
+
+     b.) Escalamiento de la obtención improcedente de bene cios: Procedimientos para la noti cación y escalamiento del
+         incidente, especificando los niveles jerárquicos a ser notificados y los plazos máximos de notificación.
+
+     c.) Plan de Respuesta: Implementación de un plan de respuesta frente a la obtención improcedente de bene cios que
+         detalle los efectos de estas acciones y los mecanismos de respaldo de la información, incluyendo el resguardo de
+         pruebas para posibles procedimientos judiciales.
+
+5.3 IMPLEMENTACIÓN DE MEDIDAS CORRECTIVAS
+
+   Como parte de las medidas correctivas, las COMPIN a través de la SEREMI de Salud respectiva y las Isapres podrán aplicar:
+
+     a.) Denegación o Suspensión de Bene cios: En los casos donde se con rme la materialización del riesgo de obtención
+         improcedente de bene cios o el intento de obtenerlos, las COMPIN e Isapres deberán denegar o suspender cualquiera
+         de los bene cios otorgados a el o las personas involucradas. Esta medida se aplicará en aquellos casos donde se
+         identi que que la actuación tendiente a la obtención improcedente de bene cios o recursos ha permitido a la persona
+         involucrada obtener un beneficio al que no se tenía derecho, por no cumplir con los requisitos para acceder a éste.
+
+     b). Aplicación de Sanciones Internas: Además de la suspensión de bene cios, las COMPIN a través de la SEREMI de Salud
+         respectiva y las Isapres deberán, de acuerdo a lo establecido en el Estatuto Administrativo o Reglamento Interno de
+         Orden, Higiene y Seguridad, según corresponda, evaluar la aplicación de sanciones internas a sus trabajadores o
+         funcionarios involucrados, informando de dichas acciones tanto a la Superintendencia de Seguridad Social como a otras
+         autoridades competentes.
+
+     c). Restitución y Recuperación de Fondos: En aquellos casos donde la obtención improcedente de bene cios o de recursos
+         haya resultado en el pago de subsidios por incapacidad laboral, las COMPIN a través de la SEREMI de Salud respectiva y
+         las Isapres deberán implementar mecanismos para la recuperación de los referidos fondos. Lo anterior, sin perjuicio
+         que, debido a circunstancias cali cadas, puedan remitir la obligación de restituir esas cantidades, conforme a lo
+         establecido en el artículo 3° del D.L. N°3.536, de 1981.
+
+     d). Comunicación al Personal: Informar al personal sobre las sanciones aplicadas y las medidas correctivas implementadas,
+         para reforzar la cultura organizacional y disuadir futuras acciones tendientes a la obtención improcedente de
+         beneficios.
+
+     e.) Cobranza extrajudicial: Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán realizar las
+         gestiones de cobro extrajudicial a n de obtener la restitución de los subsidios por incapacidad laboral obtenidos
+         improcedentemente. Adicionalmente, deberán evaluar la pertinencia de interponer las acciones judiciales que
+         correspondan en contra de las personas o entidades que hayan obtenido un bene cio indebidamente o bien hayan
+         colaborado en su materialización, lo que deberá ser informado a esta Superintendencia.
+  5.4 REPORTE INMEDIATO
+
+      Las COMPIN e Isapres están obligadas a realizar un reportar inmediatamente a la Superintendencia de Seguridad Social,
+      utilizando la plataforma existente, cuando se detecte una obtención improcedente de bene cios, conforme a las siguientes
+      directrices:
+
+        a.) Plazo de Reporte: La obtención improcedente de bene cios veri cada según lo de nido en el presente Título, debe ser
+             reportado a la Superintendencia de Seguridad Social dentro de los tres (3) días hábiles siguientes al término de la
+             investigación, a través de la Plataforma PAE, opción "Otros Ingresos". Asimismo, se estará obligado a enviar reportes de
+             los casos con rmados de uso improcedente de bene cios. El envío de esta información se hará mensualmente de forma
+             consolidada y durante los primeros diez (10) días del mes siguiente a aquel que se informa.
+
+             Adicionalmente, se deberá mantener registro de aquellos casos que hayan sido investigados pero que no fueron
+             reportados por no ser verificados.
+
+        b). Contenido del Reporte: El reporte debe incluir detalles del incidente, las medidas iniciales tomadas, y una evaluación
+             preliminar del impacto.
+
+        c). Noti cación a Autoridades Competentes: En caso de que la obtención improcedente de bene cios implique posibles
+             delitos, las COMPIN a través de la SEREMI de Salud respectiva y las Isapres también deben notificar al Ministerio Público,
+             para asegurar que se inicien las investigaciones penales pertinentes.
+
+  5.5 SEGUIMIENTO Y EVALUACIÓN POST-INCIDENCIA
+
+      Después de la implementación de las medidas correctivas, las COMPIN a través de la SEREMI de Salud respectiva y las
+      Isapres deben realizar un seguimiento continuo para evaluar la efectividad de las acciones tomadas, a través de las
+      siguientes actividades:
+
+        a.) Revisión Periódica: Evaluar regularmente las áreas afectadas por la obtención improcedente de bene cios para asegurar
+             que los controles implementados funcionan adecuadamente.
+
+        b.) Informe de Resultados: Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán preparar un
+             informe anual de los resultados de las medidas desarrolladas, el que debe ser remitido, por medio del Procedimiento
+             Administrativo Electrónico (PAE) a la Superintendencia a más tardar el 31 de marzo del año siguiente a aquel que se
+             informa.
+
+6. INTERACCIÓN CON OTRAS ENTIDADES Y COLABORACIÓN INTERINSTITUCIONAL
+
+   Para fortalecer la gestión del riesgo de obtención improcedente de bene cios, las COMPIN a través de la SEREMI de Salud
+   respectiva y las Isapres podrán establecer y mantener mecanismos de colaboración activa entre ellas y con otras entidades
+   relevantes, tales como el Ministerio de Salud, FONASA, la Unidad de Análisis Financiero (UAF), la Policía de Investigaciones, el
+   Ministerio Público, y otras instituciones públicas y privadas que participan en la prevención y detección de obtención
+   improcedente de bene cios o de recursos y delitos nancieros. Esta colaboración es esencial para asegurar un enfoque
+   integral y coordinado en la lucha contra la obtención improcedente de bene cios, especialmente en lo que respecta a delitos
+   como el lavado y blanqueo de activos.
+
+7. PLAN DE IMPLEMENTACIÓN
+
+   Las instrucciones contenidas en los numerales precedentes, deberán implementadas en las etapas y fechas que a
+   continuación se describen:
+
+     a.) Primera Fase (al 30 de junio de 2026)
+
+         Diagnóstico y Evaluación Inicial: Las COMPIN a través de la SEREMI de Salud respectiva y las Isapres deberán realizar una
+         evaluación exhaustiva de sus sistemas actuales de gestión de riesgos y obtención improcedente de bene cios, y
+         desarrollar un diagnóstico para identificar las áreas críticas de mejora en relación con lo estipulado en este Título.
+
+            i). Estructura y Capacitación del Personal: De nir el área especializada en la gestión del riesgo de obtención
+                improcedente de bene cios e Iniciar programas de capacitación especí cos para la alta dirección y el personal
+                encargado de la implementación del sistema de gestión.
+
+           ii.) Desarrollo y Aprobación de Políticas, Procedimientos y herramientas tecnológicas: Las COMPIN a través de la SEREMI
+                de Salud respectiva y las Isapres deberán desarrollar y aprobar las políticas, procedimientos especí cos y
+                herramientas tecnológicas del sistema de gestión del riesgo de obtención improcedente de beneficios.
+b.) Segunda Fase (al 30 de septiembre de 2026)
+
+    Implementación de la gestión de Riesgo: Incorporar la gestión del riesgo de obtención improcedente de bene cios,
+    considerando la tramitación de licencias médicas y pago de Subsidio por Incapacidad Laboral.
+
+c). Tercera Fase (al 31 de diciembre de 2026)
+
+       i). Implementación Operativa Completa: Todos los procesos críticos y controles establecidos deberán estar en
+           funcionamiento, incluyendo la ejecución del monitoreo continuo, cruces de bases de datos y la utilización de
+           indicadores.
+
+      ii.) Revisión y Monitoreo Inicial: Realización de revisiones internas y pruebas piloto del sistema de gestión de obtención
+           improcedente de bene cios para veri car la efectividad de los controles y ajustes necesarios antes del cierre del
+           periodo de implementación.
+
+     iii.) Implementación de Herramientas Tecnológicas: Iniciar la integración de las herramientas tecnológicas adecuadas para
+           la prevención, detección y reporte del riesgo de obtención improcedente de beneficios.
+

@@ -48,6 +48,8 @@ ul{font-size:28px;line-height:1.35;margin:0;padding-left:36px;}
 li{margin-bottom:14px;}
 table{font-size:24px;color:var(--body);margin-top:32px;width:100%;}
 th{font-weight:600;color:var(--dark);text-align:left;}
+th,td{padding-top:5px;padding-bottom:5px;vertical-align:top;}
+th+th,td+td{padding-left:40px;}
 .source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--muted);margin:0;}
 .foda{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px;}
 .quad{background:var(--tone);border-radius:12px;padding:28px 32px;box-sizing:border-box;}
@@ -94,9 +96,9 @@ body{overflow:hidden;}
 </section>
 <section id="resumen" lang="es">
 <p class="eyebrow">En una página</p>
-<h2>Un servicio con comprador probado y techo bajo</h2>
+<h2>Una regla nueva, pocos compradores y un pago por probar</h2>
 <div class="cards">
-<div class="card"><h3>El comprador ya paga</h3><p>Finapsys, que sigue cuentas con IA, tiene más de 20 clientes y procesa unos US$ 90 millones al mes.</p></div>
+<div class="card"><h3>Pagan por algo vecino</h3><p>Más de 20 clientes le pagan a Finapsys por el ciclo de cobro. Por revisar el respaldo clínico no encontré pagos a terceros.</p></div>
 <div class="card"><h3>La regla se endureció</h3><p>Desde el 21 de diciembre de 2026, Fonasa solo paga una prestación si existe respaldo de su realización.</p></div>
 <div class="card"><h3>Los compradores son pocos</h3><p>Unas decenas: 71 clínicas privadas con hospitalización estaban acreditadas en septiembre de 2026.</p></div>
 </div>
@@ -127,23 +129,25 @@ body{overflow:hidden;}
 <li>El programa de atención se presenta hasta 210 días después del egreso; fuera de plazo hay que justificar.</li>
 <li>El respaldo se guarda al menos 5 años, y la ficha al menos 15.</li>
 <li>En las isapres, los paquetes PAD rigen desde el 1 de diciembre de 2026, sin cobro de diferencias.</li>
+<li>Fonasa vigila con sus datos: en septiembre de 2026 se querelló contra cinco laboratorios por cerca de $ 8 mil millones en bonos.</li>
 </ul></div>
 </div>
-<p class="source">Fuentes: Diario Oficial, 18-dic-2026 (decreto 75 exento, Norma Técnica General N°267); Superintendencia de Salud, Circular IF 518.</p>
+<p class="source">Fuentes: Diario Oficial, 18-dic-2026 (decreto 75 exento, Norma Técnica General N°267); Superintendencia de Salud, Circular IF 518; T13, 9-sep-2026.</p>
 </section>
 <section id="canales" class="tone" lang="es">
 <p class="eyebrow">Por dónde cobra una clínica</p>
 <h2>Cada canal de pago tiene sus reglas</h2>
 <table>
 <tr><th style="width:28%">Canal</th><th style="width:40%">Regla clave</th><th>Qué revisaría el servicio</th></tr>
-<tr><td>Fonasa, Libre Elección</td><td>Solo paga lo que tiene respaldo, y puede revisar de oficio</td><td>Respaldo, códigos y recargos</td></tr>
+<tr><td>Fonasa, Libre Elección</td><td>Solo paga lo respaldado; puede revisar de oficio</td><td>Respaldo, códigos y recargos</td></tr>
 <tr><td>Ley de Urgencia y rebases</td><td>La clínica prefactura y Fonasa valida antes de pagar</td><td>Que la cuenta llegue completa</td></tr>
 <tr><td>Compras de Fonasa por GRD</td><td>Convenios vigentes hasta 2027 y 2028</td><td>La codificación, que fija el monto</td></tr>
 <tr><td>Sistema de Acceso Priorizado</td><td>Fonasa contacta al paciente y lo deriva a un privado en convenio</td><td>Las reglas del canal por el que entra</td></tr>
 <tr><td>Isapres: PAD y cuentas</td><td>Paquetes PAD con valor único desde el 1 de diciembre de 2026</td><td>Que la cuenta calce con el paquete</td></tr>
+<tr><td>Seguros complementarios</td><td>La cuenta va a la aseguradora después de la isapre; tarda de 45 días a 6 meses</td><td>Que pase las dos revisiones</td></tr>
 </table>
 <p class="callout">El proyecto de presupuesto 2027 sube el Sistema de Acceso Priorizado 11,4 % y la provisión de prestaciones 40 %. Entre 2022 y 2025, 892.414 personas pasaron de isapres a Fonasa. <b>Inferencia:</b> más cuentas seguirán las reglas de Fonasa.</p>
-<p class="source">Fuentes: Diario Oficial (Norma 267; Res. Ex. 1G 8); La Tercera, 5-sep-2025; CNN Chile, 23-ene-2026; LyD, minuta del presupuesto 2027; La Tercera (afiliados a Fonasa); Circular IF 518.</p>
+<p class="source">Fuentes: Diario Oficial (Norma 267; Res. Ex. 1G 8); La Tercera, 5-sep-2025; CNN Chile, 23-ene-2026; LyD, minuta del presupuesto 2027; La Tercera (afiliados a Fonasa); Circular IF 518; EuroAmerica (ventanilla única).</p>
 </section>
 <section id="que-revisa" class="tone" lang="es">
 <p class="eyebrow">El servicio</p>
@@ -181,12 +185,12 @@ body{overflow:hidden;}
 <p class="eyebrow">Competencia</p>
 <h2>Un actor directo y los equipos internos de los grandes</h2>
 <div class="cards">
-<div class="card"><h3>Finapsys</h3><p>Seguimiento de cuentas con IA: más de 20 clientes, 14 personas y unos US$ 400 mil levantados. Ofrece piloto gratis y dice que “no requiere integración”.</p></div>
+<div class="card"><h3>Finapsys</h3><p>Ciclo de cobro con IA: más de 20 clientes, entre ellos clínicas grandes, y crece 10 % al mes. Piloto gratis y sin integración. Su sitio no ofrece revisión clínica.</p></div>
 <div class="card"><h3>Equipos internos</h3><p>RedSalud creó su propia IA de contraloría médica: pasó de revisar 200 fichas en seis semanas a 750 en cinco días.</p></div>
 <div class="card"><h3>Auditoras externas</h3><p>No encontré ninguna en Chile. Es ausencia de evidencia en las búsquedas, no prueba de que no existan.</p></div>
 </div>
 <p class="callout">Hipótesis a validar: el espacio está en clínicas medianas y regionales que no construyen en casa y no usan Finapsys.</p>
-<p class="source">Fuentes: DF y sitio de Finapsys; RedSalud, 9 de diciembre de 2026.</p>
+<p class="source">Fuentes: DF, 1-nov-2025, y sitio de Finapsys, leído el 21-dic-2026; RedSalud, 9 de diciembre de 2026.</p>
 </section>
 <section id="riesgo-datos" lang="es">
 <p class="eyebrow">Riesgo principal</p>
@@ -218,9 +222,9 @@ body{overflow:hidden;}
 </section>
 <section id="foda" lang="es">
 <p class="eyebrow">FODA</p>
-<h2>Hay quien paga, pero pocos compradores</h2>
+<h2>Pagan por lo vecino, pero hay pocos compradores</h2>
 <div class="foda">
-<div class="quad"><h3>Fortalezas</h3><ul><li>El comprador ya paga: Finapsys tiene más de 20 clientes.</li><li>Se puede partir sin integrarse a los sistemas de la clínica.</li><li>El valor se mide en días de cobro y en pesos objetados.</li></ul></div>
+<div class="quad"><h3>Fortalezas</h3><ul><li>Pagan a terceros por lo vecino: el ciclo de cobro (Finapsys) y la codificación GRD.</li><li>Se puede partir sin integrarse a los sistemas de la clínica.</li><li>El valor se mide en días de cobro y en pesos objetados.</li></ul></div>
 <div class="quad"><h3>Debilidades</h3><ul><li>Pocos compradores: 71 clínicas; seis grupos tienen el 40 % de las camas.</li><li>El acceso a la ficha está restringido por ley.</li><li>Exige dominar reglas de cobro detalladas.</li></ul></div>
 <div class="quad"><h3>Oportunidades</h3><ul><li>Norma 267: sin respaldo no hay pago, y Fonasa revisa de oficio.</li><li>Paquetes PAD en las isapres desde el 1 de diciembre de 2026.</li><li>Más compras públicas a privados en 2027, incluidas compras pagadas por GRD.</li></ul></div>
 <div class="quad"><h3>Amenazas</h3><ul><li>65 % de la deuda era Ley de Urgencia y rebases: depende de Fonasa.</li><li>Los grandes grupos lo construyen en casa.</li><li>Una cuenta impecable igual espera si Fonasa no la revisa.</li></ul></div>
@@ -248,7 +252,7 @@ body{overflow:hidden;}
 <tr><td>¿Puede un auditor externo revisar fichas o respaldos?</td><td>Informe de un abogado de salud</td></tr>
 <tr><td>¿Cuánto pagarían, y con qué modelo de cobro?</td><td>Pilotos pagados con 2 o 3 clínicas</td></tr>
 <tr><td>¿Hay demanda de revisión de codificación GRD?</td><td>Clínicas con convenios GRD de Fonasa</td></tr>
-<tr><td>¿Qué parte de lo que cobran va por Libre Elección, Ley de Urgencia, GRD e isapres?</td><td>Entrevistas y diagnóstico pagado</td></tr>
+<tr><td>¿Qué parte de lo que cobran va por Libre Elección, Ley de Urgencia, GRD, isapres y seguros complementarios?</td><td>Entrevistas y diagnóstico pagado</td></tr>
 </table>
 <p class="source">Detalle en el archivo “Proyecto 1: información crítica” de la carpeta del proyecto.</p>
 </section>
@@ -273,6 +277,7 @@ body{overflow:hidden;}
 <li><a href="https://www.latercera.com/pulso/noticia/clinicas-alertan-por-fuerte-aumento-en-ultimos-dos-meses-de-la-deuda-que-el-estado-mantiene-con-ellas-apuntan-a-hacienda/">La Tercera: composición de la deuda, 5-sep-2025</a></li>
 <li><a href="https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf">LyD: minuta del presupuesto de salud 2027</a></li>
 <li><a href="https://www.cnnchile.com/pais/fonasa-activa-sap-2026-cirugias-priorizadas-35-mil-millones_20260123/">CNN Chile: Sistema de Acceso Priorizado 2026</a></li>
+<li><a href="https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026">T13: fraude a Fonasa por $ 8 mil millones</a> y <a href="https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf">EuroAmerica: ventanilla única</a></li>
 <li><a href="https://www.latercera.com/pulso/noticia/fonasa-supera-por-primera-vez-los-17-millones-de-afiliados-tras-sumar-275-mil-personas-en-el-primer-semestre/">La Tercera: Fonasa supera los 17 millones</a></li>
 <li><a href="https://www.dipres.gob.cl/598/articles-51683_Otrasleyes_ley19628.pdf">Dipres: copia de la Ley 19.628</a> (solo búsqueda)</li>
 </ul></div>

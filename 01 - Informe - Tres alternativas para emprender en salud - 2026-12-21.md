@@ -2,25 +2,27 @@
 
 Versión 2 · 21 de diciembre de 2026
 
-> Esta versión corrige la del mismo día tras una revisión externa (Gemini), verificada punto por punto contra las fuentes. El orden de las alternativas no cambió. Ese mismo día se revisó un segundo documento externo, con una comparación con la OCDE y cinco espacios para emprender, y el orden tampoco cambió ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Los cambios están al final, en "Cambios de esta versión". La copia en línea ([Claude](https://claude.ai/artifact/7SnKGEXUrzVX6MRSCy3t2o)) quedó en la versión 1: la de referencia es este archivo.
+> Esta versión corrige la del mismo día tras una revisión externa (Gemini), verificada punto por punto contra las fuentes. El orden de las alternativas no cambió. Ese mismo día se revisó un segundo documento externo, con una comparación con la OCDE y cinco espacios para emprender, y el orden tampoco cambió ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Después se siguieron los pagadores vecinos y se buscaron oportunidades nuevas: apareció una pista en licencias médicas, que queda fuera del ranking, y el orden no cambió ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). Por último se revisó si se puede competir con Finapsys: copiarla no es viable, y la alternativa 1 solo tiene espacio como revisión clínica de las cuentas ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Los cambios están al final, en "Cambios de esta versión". La copia en línea ([Claude](https://claude.ai/artifact/7SnKGEXUrzVX6MRSCy3t2o)) quedó en la versión 1: la de referencia es este archivo.
 
 **Marcas.** [Supuesto]: número propio, sin validar. [Inferencia]: conclusión mía a partir de la evidencia. [Solo búsqueda]: visto en resultados de búsqueda, sin abrir la página. Lo que no lleva marca está en la fuente enlazada. Los términos técnicos se explican en el anexo final.
 
 ## Resumen
 
-La alternativa más viable sigue siendo auditar las cuentas hospitalarias antes de enviarlas a Fonasa o a las isapres, partiendo como servicio. Es la única de las tres donde el comprador ya demostró que paga por algo parecido: [Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) tiene más de 20 clientes. Tiene dos límites: los compradores son unas decenas de clínicas, y la mayor parte de la deuda que reclaman depende del pagador, no de errores que el servicio pueda corregir.
+La alternativa más viable sigue siendo auditar las cuentas hospitalarias antes de enviarlas a Fonasa o a las isapres, partiendo como servicio. Es la única de las tres con pagos a terceros cerca: más de 20 clientes le pagan a [Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) por gestionar el ciclo de cobro, y la Mutual de Seguridad externaliza su codificación GRD. Nadie demostró todavía pagar por lo que este servicio agrega: revisar contra la ficha el respaldo y la codificación antes del envío. Copiar a Finapsys no sería viable ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Tiene además dos límites: los compradores son unas decenas de clínicas, y la mayor parte de la deuda que reclaman depende del pagador, no de errores que el servicio pueda corregir.
 
 | Puesto | Alternativa | Por qué ese lugar |
 | --- | --- | --- |
-| 1 | Auditoría de cuentas hospitalarias antes del envío | El comprador ya paga. La Norma 267 de Fonasa exige respaldo de cada cobro desde el 21-dic-2026, y el presupuesto 2027 aumenta las compras públicas a privados |
+| 1 | Auditoría de cuentas hospitalarias antes del envío | Hay pagos a terceros en lo vecino: el ciclo de cobro (Finapsys) y la codificación GRD. La Norma 267 de Fonasa exige respaldo de cada cobro desde el 21-dic-2026, y el presupuesto 2027 aumenta las compras públicas a privados |
 | 2 | Preparación para la acreditación obligatoria de 2028 | La fecha es firme, pero entre los privados solo suma odontología y anatomía patológica, y nadie demostró pagarle a un tercero |
 | 3 | Ciberseguridad y cumplimiento para prestadores de salud (condicional) | Es la obligación más dura, pero el terreno tiene dueños. Solo es viable con un socio que aporte credenciales de seguridad y operación las 24 horas |
 
 Las tres se ordenaron por su viabilidad propia, no por el perfil de quien las intente: si el comprador ya paga, cuánta plata hay en juego, si una regla con fecha obliga a gastar, quién más lo resuelve y cuántos compradores hay. Ninguna es hoy una empresa grande. Las tres sirven para entrar al sector, cobrar desde el inicio y descubrir desde dentro qué software vale la pena construir.
 
+**Pista abierta.** El control de licencias médicas para isapres tiene plata medida y una regla nueva que pide ciencia de datos, pero ningún comprador demostró pagarle a un tercero. Queda fuera del ranking hasta validarla (sección "Pista abierta").
+
 ## Alternativa 1: auditoría de cuentas hospitalarias antes del envío
 
-Es la alternativa más viable: el comprador ya paga por algo parecido y, desde el 21-dic-2026, Fonasa exige respaldo para cada cobro. Su techo es bajo, y el servicio solo acorta la parte del atraso que es de la clínica.
+Es la alternativa más viable: hay pagos a terceros en lo vecino y, desde el 21-dic-2026, Fonasa exige respaldo para cada cobro. Su techo es bajo, y el servicio solo acorta la parte del atraso que es de la clínica.
 
 El servicio revisa cada cuenta antes de enviarla a Fonasa o a la isapre. Comprueba que cada cargo tenga respaldo en la ficha, que calce con el arancel o con el paquete PAD y que no traiga errores que provoquen objeciones. Parte con auditoras expertas apoyadas por software y automatiza lo repetible.
 
@@ -67,14 +69,14 @@ La deuda del Estado con las clínicas llegó a $ 476 mil millones en enero de 20
 | Fonasa | Pagador público y quien fija las reglas de cobro en Libre Elección | Norma Técnica General 267, vigente desde el 21-dic-2026 ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf), [ConsultorSalud](https://consultorsalud.com/nuevas-reglas-fonasa-chile/)). |
 | Isapres | Pagadores privados | Deben cubrir los paquetes PAD desde el 1-dic-2026 ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)). |
 | Clínicas de Chile A.G. | Gremio de las clínicas; mide la deuda del Estado | $ 476 mil millones a enero de 2026 ([Puranoticia](https://puranoticia.pnt.cl/nacional/deuda-del-estado-con-clinicas-privadas-llega-a-476-mil-millones-al-cierre)). |
-| [Finapsys](https://www.finapsys.cl/) | Competidor más cercano | Seguimiento de cuentas con IA: más de 20 clientes, 14 personas y unos US$ 400 mil levantados ([DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)). |
+| [Finapsys](https://www.finapsys.cl/) | Competidor más cercano, en el ciclo de cobro | Gestión del ciclo de cobro con IA. Más de 20 clientes, entre ellos tres aseguradoras, y dice trabajar con "las clínicas más grandes de Chile". Crece "un 10% mensual", con 14 personas y unos US$ 400 mil levantados ([DF, 1-nov-2025](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)). Su sitio no menciona revisión clínica, codificación ni la Norma 267 ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). |
 | Equipos internos de los grandes grupos | Sustituto | [RedSalud](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial) construyó su propia IA de auditoría médica dentro de TrakCare. |
 
 ### FODA
 
 **Fortalezas**
 
-- El comprador ya paga: Finapsys procesa unos US$ 90 millones al mes en cuentas para más de 20 clientes ([DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)).
+- Hay pagos a terceros en lo vecino. Finapsys procesa unos US$ 90 millones al mes en cuentas para más de 20 clientes ([DF](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas)), y la Mutual de Seguridad externaliza su codificación GRD. Por la revisión clínica previa, que es lo que agrega este servicio, no encontré pagos a terceros en Chile.
 - Se puede partir sin integrarse a los sistemas de la clínica: Finapsys ofrece su servicio con "no requiere integración" y piloto gratis ([Finapsys](https://www.finapsys.cl/)).
 - El valor se mide en días y pesos: un cliente de Finapsys reporta 75 % menos plazo para digitar coberturas y emitir facturas a isapres ([Finapsys](https://www.finapsys.cl/)).
 
@@ -89,6 +91,9 @@ La deuda del Estado con las clínicas llegó a $ 476 mil millones en enero de 20
 - La Norma 267 dice que "el cobro al Fondo por prestaciones de salud procede únicamente cuando exista respaldo de su realización", y Fonasa puede revisar una cuenta hospitalaria "a solicitud propia o de oficio" ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf)).
 - Las isapres deben cubrir los PAD desde el 1-dic-2026, con un valor único que no admite cobro de diferencias ([Circular IF 518](https://www.superdesalud.gob.cl/app/uploads/2026/06/circular-if-518-texto-refundido.pdf)).
 - Más compras públicas a privados en 2027: el Sistema de Acceso Priorizado sube 11,4 % y la provisión de prestaciones sube 40 %, con compra por GRD de atención de pacientes críticos ([LyD](https://lyd.org/wp-content/uploads/2026/10/Minuta-Presupuesto-Ministerio-de-Salud-2027.pdf)).
+- Hay un pagador para un trabajo vecino: el Hospital Clínico Mutual de Seguridad externaliza desde 2015 la codificación GRD de todos sus egresos ([Universidad de Chile, 2023](https://repositorio.uchile.cl/handle/2250/196054)), aunque la misma tesis concluye que internalizarla es más rentable.
+- Fonasa vigila más los cobros: en septiembre de 2026 se querelló contra cinco laboratorios por cerca de $ 8 mil millones en bonos de Libre Elección, detectados con sus propios datos ([T13](https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026)). No es un comprador: su licitación de 2021 para un modelo de detección quedó desierta ([Mercado Público](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=591-41-LE21)).
+- Con seguro complementario, la cuenta pasa por dos revisores: la clínica la envía a la aseguradora después de la isapre, y el trámite toma entre 45 días y 6 meses ([EuroAmerica](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)). Una cuenta bien armada sirve en las dos capas [Inferencia].
 
 **Amenazas**
 
@@ -245,7 +250,7 @@ Si las 114 instituciones de salud calificadas como OIV pagaran entre US$ 40 mil 
 
 ## Áreas operativas: primera pasada
 
-Hay problemas operativos grandes y medidos, pero su comprador es casi siempre público, y en cada uno ya hay empresas: unas en piloto y otras con clientes, como en inasistencias. Ninguna área supera a la alternativa 1, que junta un comprador que ya paga, plata medida y una regla que se endurece ahora. Es una primera pasada, con menos fuentes que el resto del informe. Cinco espacios parecidos, propuestos por un documento externo, se evaluaron aparte con el mismo resultado ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)).
+Hay problemas operativos grandes y medidos, pero su comprador es casi siempre público, y en cada uno ya hay empresas: unas en piloto y otras con clientes, como en inasistencias. Ninguna área supera a la alternativa 1, que es la que más se acerca a tres cosas: pagos a terceros, aunque en lo vecino; plata medida, y una regla que se endurece ahora. Es una primera pasada, con menos fuentes que el resto del informe. Cinco espacios parecidos, propuestos por un documento externo, se evaluaron aparte con el mismo resultado ([verificación](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)).
 
 | Área | Tamaño del problema | Comprador | Quién ya lo intenta | Veredicto [Inferencia] |
 | --- | --- | --- | --- | --- |
@@ -269,15 +274,15 @@ Esta tabla no cambia el orden, que sigue siendo por viabilidad. Dice qué hay qu
 
 ## Comparación
 
-La alternativa 1 gana porque es la única que junta tres cosas: un comprador que ya paga, plata medida y una regla que se endurece ahora. Las fuentes de cada dato están en la sección de cada alternativa.
+La alternativa 1 gana porque es la que más se acerca a tres cosas: pagos a terceros, aunque en lo vecino; plata medida, y una regla que se endurece ahora. Las fuentes de cada dato están en la sección de cada alternativa.
 
 | Criterio | 1. Auditoría de cuentas | 2. Acreditación 2028 | 3. Ciberseguridad |
 | --- | --- | --- | --- |
-| ¿El comprador ya paga por algo así? | Sí: Finapsys tiene más de 20 clientes | Sin pruebas: no encontré compras de asesoría | Hay oferta establecida de empresas de seguridad y abogados; no vi contratos con prestadores de salud |
+| ¿El comprador ya paga por algo así? | En lo vecino: más de 20 clientes pagan a Finapsys por el ciclo de cobro, y la Mutual externaliza su codificación GRD. Por la revisión clínica previa, sin pruebas | Sin pruebas: no encontré compras de asesoría | Hay oferta establecida de empresas de seguridad y abogados; no vi contratos con prestadores de salud |
 | Plata en juego | $ 476 mil millones de deuda a enero de 2026, concentrada en Ley de Urgencia y rebases. La parte que es error de la clínica no está medida | El costo de cumplir; no recupera plata | Multas de hasta 40.000 UTM para un OIV y el costo de una filtración |
 | Detonante | Norma 267 (21-dic-2026), PAD (1-dic-2026) y más compras públicas a privados en 2027 | 1-jul-2028 | Ley vigente; datos personales desde el 15-oct-2027 |
 | Compradores | Unas decenas: 71 clínicas acreditadas; seis grupos con el 40,3 % de las camas | Cientos de CESFAM públicos; entre los privados, solo odontología y anatomía patológica, sin contar | 114 prestadores OIV más los de la segunda etapa, y clínicas y centros con deberes básicos |
-| Competencia | Finapsys y equipos internos de los grandes grupos | El apoyo gratuito de los Servicios de Salud | Empresas de seguridad, estudios de abogados y proveedores de ficha |
+| Competencia | Finapsys en el ciclo de cobro, que podría sumar la revisión clínica, y equipos internos de los grandes grupos | El apoyo gratuito de los Servicios de Salud | Empresas de seguridad, estudios de abogados y proveedores de ficha |
 | Tamaño en Chile [Supuesto] | US$ 1,5 a 8 millones al año, cálculo plano por validar | US$ 0,7 a 1 millón al año en el sector público | US$ 4,6 a 13,7 millones al año, compartido con proveedores establecidos |
 | Tiempo al primer ingreso [Inferencia] | Corto: se puede partir como servicio, sin integrarse | Corto por Compra Ágil, pero con montos chicos y plata pública | Largo: exige credenciales, referencias y monitoreo |
 | Quién controla el resultado [Inferencia] | En parte el pagador: la deuda se concentra en Ley de Urgencia y rebases, y Fonasa revisa antes de pagar | El Estado: fija la fecha y da apoyo gratis | El cliente, que ya tiene proveedores conocidos |
@@ -290,7 +295,7 @@ La alternativa 1 gana porque es la única que junta tres cosas: un comprador que
 
 ## Ideas descartadas
 
-Las tres ideas originales no pasan tal como estaban escritas; dos sobreviven reformuladas como las alternativas 1 y 2. También descarté otras siete.
+Las tres ideas originales no pasan tal como estaban escritas; dos sobreviven reformuladas como las alternativas 1 y 2. También descarté otras nueve.
 
 | Idea | Veredicto | Motivo |
 | --- | --- | --- |
@@ -304,8 +309,23 @@ Las tres ideas originales no pasan tal como estaban escritas; dos sobreviven ref
 | Producto para la ley de datos personales | Descartada por ahora | No por la postergación: la ley rige el 15-oct-2027, en menos de 10 meses. Las razones son otras. El delegado de protección es voluntario (art. 49), y el primer año la Agencia puede sancionar con una amonestación escrita a las empresas de menor tamaño (artículo sexto transitorio) ([Ley 21.719](https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/13/44023/01/2583630.pdf)). Las clínicas grandes ya tienen asesoría legal [Inferencia], y ya hay oferta [Solo búsqueda]. A favor: la evaluación de impacto alcanzaría a casi todo prestador, y omitirla es gravísima (arts. 15 ter, 16 bis y 34 quáter) [Inferencia]. Se reabre si las entrevistas muestran clínicas sin proveedor, o si la lista orientativa de la Agencia confirma ese alcance. |
 | Interoperabilidad de fichas | Descartada por ahora | El reglamento de la Ley 21.668 sigue pendiente y su plazo de 18 meses ya venció ([Ley 21.668](https://www.diariooficial.interior.gob.cl/publicaciones/2024/05/28/43861/01/2498407.pdf), [EstadoDiario](https://estadodiario.com/columnas/la-ficha-clinica-ante-sus-nuevas-leyes/)). No existe certificación oficial ([FHIRon](https://fhiron.cl/ley-21668)). El 9-dic-2026 se publicó la Norma Técnica 231 v4.0, que define sus datos según HL7 FHIR. No es el reglamento: no cita la Ley 21.668 ni fija plazos o sanciones ([Diario Oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf)). Se reabre si el reglamento se publica con plazos. |
 | Competir con I-MED | Descartada | I-MED procesa casi todos los bonos electrónicos ([Diario Estrategia](https://www.diarioestrategia.cl/texto-diario/mostrar/6118314/tdlc-aprueba-acuerdo-extrajudicial-suscrito-entre-fne-e-i-med-elimina-restricciones-competencia-e-incorpora-pago-us-4-millones-beneficio-fiscal)). |
+| Detección de cobros atípicos para Fonasa | Descartada | Su licitación de 2021 para un modelo de ciencia de datos quedó desierta, con $ 30 millones para 6 meses ([Mercado Público](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=591-41-LE21)). Fonasa detecta con sus propios datos: así encontró un fraude de cerca de $ 8 mil millones en 2026 ([T13](https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026)). |
+| Revisión de cuentas para aseguradoras complementarias | Descartada por ahora | Reciben la cuenta de la clínica después de la isapre ([EuroAmerica](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)), pero no encontré que paguen a terceros por revisarla. Se reabre si una aseguradora lo confirma en entrevistas. |
 
 **Fuera del ranking: un software para un nicho que se pueda exportar.** Es la única ruta hacia algo grande que vi funcionar: HealthAtom opera en 25 países ([Ecosistema Startup](https://ecosistemastartup.com/healthatom-saas-chileno-de-salud-abre-sede-en-madrid/)). No encontré el nicho; ese se descubre en entrevistas, no buscando en internet.
+
+## Pista abierta: control de licencias médicas para isapres
+
+Apareció al seguir a los pagadores vecinos ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). No es una cuarta alternativa: le falta un comprador que ya le pague a un tercero.
+
+- **La regla.** La Circular 3895 de la Suseso (13-nov-2025) obliga a las isapres y a las Compin a gestionar el riesgo de licencias improcedentes. Entre las actividades que deben considerar está la "Implementación de software especializado, basado en ciencia de datos". Al 31-dic-2026 deben tener los controles funcionando, y cada marzo entregan un informe anual ([Suseso](https://www.suseso.gob.cl/622/w3-propertyvalue-833378.html)).
+- **La plata.** En 2024 las isapres pagaron $ 915.044 millones en subsidios de su cargo. El 51,8 % correspondió a licencias reclamadas y falladas a favor del afiliado ([Superintendencia de Salud](https://www.superdesalud.gob.cl/app/uploads/2026/03/ii-informe-del-gasto-sil-sistema-isapre.pdf)).
+- **Lo que falta:**
+  - no encontré a ninguna isapre que le pague a un tercero por esto;
+  - son diez isapres, y cuatro tienen el 78,2 % de los beneficiarios ([Superintendencia de Salud](https://www.superdesalud.gob.cl/noticias/2026/01/sistema-isapre-registra-25-millones-de-beneficiarios-a-septiembre-de-2025/));
+  - Empresas Banmédica tiene su propio plan desde 2020 ([Pauta](https://www.pauta.cl/actualidad/2025/06/02/empresas-banmedica-denuncia-a-mas-de-700-medicos-por-eventual-emision-fraudulenta-de-licencias.html));
+  - los plazos de la circular vencen en 2026, así que la primera ola ya está pasando [Inferencia].
+- **Si la validación sale bien**, entraría probablemente segunda, delante de la acreditación: tiene más plata y una regla más cercana, aunque menos compradores [Inferencia].
 
 ## Cómo probarlas en seis semanas
 
@@ -338,6 +358,11 @@ Ninguna prueba requiere escribir código. Cada una tiene umbrales fijados antes 
 - Entrevistar a 5 prestadores calificados como OIV: cómo cumplen hoy la alerta de 3 horas y a quién le pagan por eso.
 - Seguir si al menos 2 no tienen proveedor y aceptan una propuesta pagada.
 
+**Pista de licencias médicas (opcional)**
+
+- Entrevistar a las áreas de riesgo o de contraloría médica de las cuatro isapres grandes. Preguntar cómo cumplen la Circular 3895 (equipo propio o proveedor), si compraron software y a quién, cuánto les cuestan las licencias reclamadas y si pagarían por bajar esa cifra.
+- Seguir si al menos 2 de las 4 compraron o están comprando a terceros, o aceptan un piloto pagado. Descartarla si las cuatro lo resolvieron en casa.
+
 **Lo que necesita cualquiera de las tres**
 
 - Un socio con experiencia en el tema: ver "Requisitos de entrada". Las reglas de cobro y los estándares no se aprenden en internet.
@@ -365,6 +390,9 @@ Ninguna prueba requiere escribir código. Cada una tiene umbrales fijados antes 
 - **Prestadores de salud OIV.** La cifra de 114 viene de ECIJA; no la conté en la resolución de la ANCI.
 - **Cifras de empresas.** Los datos de Finapsys, HealthAtom, RedSalud, Rayen, Cero, Wisemed y Orquestra son declarados por las propias empresas o sus clientes, o recogidos por la prensa. RedSalud da plazos distintos en dos páginas (4 días en una de julio y 5 días en una de diciembre de 2026); usé la más reciente.
 - **Precios y tamaños.** Todos los tamaños de mercado son supuestos propios: ningún precio fue validado con compradores.
+- **Pista de licencias médicas.** No encontré noticias ni avisos sobre cómo cumplieron las isapres la Circular 3895, ni si alguna compró software. Un estudio sobre un sistema predictivo de contraloría médica hecho con Fonasa no se pudo leer.
+- **Aseguradoras complementarias.** La presentación de la Asociación de Aseguradores rechazó la lectura (error 403), y el plazo de 45 días a 6 meses viene de un documento comercial de EuroAmerica.
+- **Finapsys y objeciones.** No sé cuántas clínicas atiende Finapsys, porque un cliente puede ser un grupo, ni si está construyendo una revisión clínica. Tampoco encontré cifras públicas de cuánto objetan Fonasa y las isapres en Chile.
 
 ## Fuentes
 
@@ -384,11 +412,15 @@ Fuentes primarias primero: normas, documentos de organismos públicos y textos d
 - [Nuevo Poder: deuda de Fonasa con Red Dávila](https://www.nuevopoder.cl/fonasa-acumula-deuda-de-73-mil-mills-con-red-davila-advierten-impacto-en-sus-finanzas/)
 - [Hora12: clínicas y factoring](https://hora12.cl/2025/09/30/crisis-de-liquidez-clinicas-privadas-elevan-el-tono-por-deuda-estatal-record-de-424-mil-millones/)
 - [BioBio: primera licitación de la MCC desierta](https://www.biobiochile.cl/noticias/nacional/chile/2025/06/23/reves-para-fonasa-declaran-desierta-la-licitacion-para-crear-la-modalidad-de-cobertura-complementaria.shtml) y [Pauta: segunda licitación desierta](https://www.pauta.cl/actualidad/2026/05/12/fonasa-declara-desierta-segunda-licitacion-de-la-mcc-tras-falta-de-interes-de-las-aseguradoras.html)
-- [DF: Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) y [sitio de Finapsys](https://www.finapsys.cl/)
+- [DF, 1-nov-2025: Finapsys](https://www.df.cl/df-mas/punto-de-partida/en-stanford-nacio-la-idea-como-finapsys-acelero-el-cobro-de-cuentas) y [sitio de Finapsys](https://www.finapsys.cl/)
 - [RedSalud: contraloría médica con IA](https://www.redsalud.cl/observatorio/noticias/redsalud-transforma-la-contraloria-medica-con-inteligencia-artificial)
 - [La Tercera: participación de mercado de clínicas](https://www.latercera.com/pulso/noticia/empresas-banmedica-redsalud-y-la-achs-las-clinicas-que-lideran-en-participacion-de-mercado-a-nivel-nacional/)
 - [ConsultorSalud: nuevas reglas de Fonasa](https://consultorsalud.com/nuevas-reglas-fonasa-chile/)
 - [Anahp: observatorio de hospitales en Brasil](https://www.anahp.com.br/wp-content/uploads/2026/04/Balanco-Observatorio-9.pdf)
+- [Universidad de Chile, 2023: tesis sobre la codificación GRD de la Mutual de Seguridad](https://repositorio.uchile.cl/handle/2250/196054)
+- [ChileCompra, 26-oct-2021: Fonasa licita un sistema de prevención de fraudes](https://www.chilecompra.gob.cl/2021/10/fonasa-licita-desarrollo-tecnologico-para-sistema-de-prevencion-de-fraudes/) y [Mercado Público: la licitación 591-41-LE21 quedó desierta](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=591-41-LE21)
+- [T13, 9-sep-2026: fraude a Fonasa por $ 8 mil millones](https://www.t13.cl/noticia/nacional/un-examen-fertilidad-mujer-76-anos-forma-se-descubrio-fraude-fonasa-por-8-mil-m-9-9-2026)
+- [EuroAmerica: ventanilla única de reembolso hospitalario](https://www.euroamerica.cl/PDF/ficha-ventanilla-unica-ea.pdf)
 
 **Alternativa 2: acreditación 2028**
 
@@ -443,6 +475,10 @@ Fuentes primarias primero: normas, documentos de organismos públicos y textos d
 - [Ley 21.668 (Diario Oficial, 28-may-2024)](https://www.diariooficial.interior.gob.cl/publicaciones/2024/05/28/43861/01/2498407.pdf) y [decreto 74 exento, Norma Técnica 231 v4.0 (Diario Oficial, 9-dic-2026)](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf)
 
 **Verificación del diagnóstico OCDE y los cinco espacios**: las fuentes están en su [archivo](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>).
+
+**Pagadores vecinos y pista de licencias médicas**: las fuentes están en su [archivo](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>).
+
+**Competencia con Finapsys**: las fuentes están en su [archivo](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>).
 
 **Solo búsqueda**: los enlaces listados en "Lo que no está verificado".
 
@@ -508,3 +544,6 @@ Respecto de la versión 1, del mismo día:
   - Los archivos quedaron en carpetas numeradas. El mapa está en el [archivo de contexto](<00 - Contexto del proyecto.md>).
   - Las tres presentaciones existen ahora en local, en HTML y PDF, y se pusieron al día con este informe.
   - Nuevo: la evaluación de impacto de la Ley 21.719 alcanzaría a casi todo prestador, y omitirla es gravísima [Inferencia]. Se agregó a las alternativas 1 y 3. El orden no cambió.
+  - Nuevo: quién pagaría por arreglar cada problema del segundo documento externo ([verificación, sección 5](<03 - Verificaciones e investigaciones/Verificacion - diagnostico OCDE y cinco espacios - 2026-12-21.md>)). Casi todo lo paga el Estado, que compra atención y no gestión. Lo que hoy se paga a terceros se concentra en la cuenta entre el prestador y quien paga. El orden no cambió, y la alternativa 1 suma dos compradores vecinos posibles: Fonasa y la codificación GRD.
+  - Nuevo: seguimiento de los pagadores vecinos y búsqueda de oportunidades nuevas ([investigación](<03 - Verificaciones e investigaciones/Investigacion - pagadores vecinos y licencias medicas - 2026-12-21.md>)). Corrige el punto anterior: la licitación de Fonasa de 2021 quedó desierta, así que Fonasa sale como comprador vecino y queda solo la codificación GRD. Las aseguradoras complementarias revisan la cuenta después de la isapre, pero no encontré que paguen a terceros. Apareció una pista nueva, el control de licencias médicas para isapres (Circular 3895 de la Suseso), que queda abierta y fuera del ranking. Se sumaron dos ideas descartadas. El orden no cambió.
+  - Nuevo: ¿se puede competir con Finapsys? ([investigación](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>)). Copiarla no es viable: trabaja con clínicas grandes, crece 10 % al mes y ofrece piloto gratis sin integración. Su sitio no ofrece revisión clínica. Corrige "el comprador ya paga": se apoyaba en Finapsys, que vende el ciclo de cobro, y por la revisión clínica previa no hay pagos a terceros probados, salvo la codificación GRD. El orden no cambió, pero la alternativa 1 queda primera por menos margen.
