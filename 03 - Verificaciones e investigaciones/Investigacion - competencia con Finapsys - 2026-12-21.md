@@ -1,6 +1,8 @@
 # Investigación: ¿se puede competir con Finapsys?
 
 > **Nota posterior.** Las cifras de Finapsys de este archivo son de noviembre de 2025. En mayo de 2026 tenía más de 40 instituciones y levantó US$ 1 millón. La [revisión crítica](<Revision critica del proyecto - 2026-12-21.md>) corrige además la Norma 267, que no es una exigencia nueva, y encontró especialistas en codificación GRD y un proveedor que audita cuentas.
+>
+> **Segunda nota, 21-dic-2026.** Este archivo dice que no hay datos sobre cuánto del mercado tiene Finapsys. Su sitio muestra 22 logos de clientes, que no miré entonces, y entre ellos están 7 de los 17 compradores posibles de la alternativa 1 ([conteo de clínicas](<Investigacion - clinicas independientes - 2026-12-21.md>)).
 
 21 de diciembre de 2026. Responde a una duda del usuario sobre la alternativa 1 del [informe](<../01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>): si es viable competir con Finapsys sin una innovación, cuando Finapsys ya concentraría gran parte del mercado.
 

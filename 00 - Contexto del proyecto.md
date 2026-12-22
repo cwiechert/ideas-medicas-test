@@ -10,7 +10,8 @@
 - El orden cambió el 21-dic-2026 con la [revisión crítica](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>), que encontró errores en los apoyos del orden anterior. El usuario aprobó sus correcciones y están aplicadas en el informe, los archivos de proyecto, las presentaciones, las figuras y este índice.
 - Las alternativas 1 a 4 tienen carpeta propia, con archivo de información crítica y presentación en HTML y PDF. La 5 solo tiene su investigación, en la carpeta 03 (ítem 17).
 - **La alternativa 5 entró el 21-dic-2026 y sigue tercera después de revisar las [auditorías municipales](<03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>).** Tiene la mejor prueba de pago y la deuda es real, pero compite por precio y buena parte está trabada en la Compin. El veredicto la descarta, y el pedido de transparencia que faltaba ya no se hace.
-- **Lo que decide está afuera:** conversar con isapres y clínicas, tarea del usuario. Desde el escritorio quedan dos cosas útiles: contar las clínicas independientes y preparar las entrevistas (sección 7).
+- **Primera pregunta respondida:** quedan 17 compradores posibles, con 29 clínicas, y Finapsys ya muestra como clientes a 7 ([conteo de clínicas](<03 - Verificaciones e investigaciones/Investigacion - clinicas independientes - 2026-12-21.md>)). Pasa el umbral, pero la alternativa 1 queda más débil: el empate con la 4 se apoyaba en tener muchos más clientes.
+- **Lo que decide está afuera:** conversar con isapres y clínicas, tarea del usuario. Desde el escritorio queda preparar esas entrevistas (sección 7).
 - La historia de los cambios está al final del informe, en "Cambios".
 
 ## 2. Cómo trabajar en este proyecto
@@ -80,7 +81,7 @@ Orden por evidencia. El trabajo actual es solo la alternativa 1 (sección 1).
 
 | Lugar | Alternativa | Prueba de que alguien paga | A favor | En contra |
 | --- | --- | --- | --- | --- |
-| 1, empate | 1. Auditoría de cuentas hospitalarias antes del envío | Codificación GRD: fuerte (licitación de Carabineros de 2024, Mutual). Revisión clínica previa: débil | Paquetes PAD desde el 1-dic-2026 y más compras públicas a privados en 2027. Más compradores que la 4 | Acceso a la ficha (art. 13 de la Ley 20.584). Hasta 71 clínicas, menos los grupos grandes. Finapsys, con más de 40 instituciones, podría sumar la revisión clínica. No se sabe cuánto les objetan a las clínicas privadas |
+| 1, empate | 1. Auditoría de cuentas hospitalarias antes del envío | Codificación GRD: fuerte (licitación de Carabineros de 2024, Mutual). Revisión clínica previa: débil | Paquetes PAD desde el 1-dic-2026 y más compras públicas a privados en 2027 | Acceso a la ficha (art. 13 de la Ley 20.584). Quedan 17 compradores, con 29 clínicas, fuera de los grupos grandes. Finapsys, con más de 40 instituciones, ya muestra a 7 de ellos y podría sumar la revisión clínica. No se sabe cuánto les objetan a las clínicas privadas |
 | 1, empate | 4. Control de licencias médicas para isapres | Fuerte para peritajes: siete isapres usan o usaron proveedores externos, y la Compin del Biobío pagó $ 74.000 por peritaje. De software, una sola mención | $ 712.135 millones de gasto en 2025. La Circular 3895 exige análisis de datos y controles al 31-dic-2026 | Diez compradores, cuatro con el 78,2 %. Ya hay proveedores y el Estado tiene su propia IA (VigIA). El gasto cayó 16,2 % en 2025 y 22 % en el primer semestre de 2026 |
 | 3 | 5. Recuperación de subsidios de licencias para empleadores públicos | Fuerte: Vallenar pagó 15 % y Castro 15 % a 18 %. Seis compradores más licitaron entre 2024 y 2026 | 398 municipios y corporaciones. Contraloría aceptó la externalización y audita el tema desde septiembre de 2025 | Gana la comisión más baja. Lo antiguo casi no se recupera. Las reglas van hacia el pago automático. Parte de la deuda está trabada en la Compin, que no paga a tiempo |
 | 4 | 2. Preparación para la acreditación obligatoria de 2028 | Débil: tres consultoras dicen venderla | Fecha firme: 1-jul-2028 (DS 29 de 2025, art. 15). Casi nadie acreditado en los segmentos nuevos | Montos chicos y apoyo gratis del Estado. Entre los privados, 2028 solo suma odontología y anatomía patológica |
@@ -208,6 +209,13 @@ Están en el informe y en los archivos de cada proyecto. Los ítems 1 a 14 se es
    - **En contra.** Compite por precio, el software cuesta unos US$ 3 mil al año, hay un proyecto de ley de pago automático (boletín 17.678-11) y el caso de Castro está en Fiscalía. Choca con la alternativa 4.
    - **Corrección.** El archivo del proyecto 4 decía que no había licitaciones con comisión: sí las hay.
 
+18. **Clínicas independientes** ([conteo de clínicas](<03 - Verificaciones e investigaciones/Investigacion - clinicas independientes - 2026-12-21.md>)). Responde la pregunta 1 del veredicto.
+   - **Cuántas.** De las 71 acreditadas, 34 son de los seis grupos grandes, 16 de cinco grupos medianos, 13 de doce dueños sueltos y 8 no parecen clientes. Quedan 17 compradores posibles.
+   - **Finapsys** muestra en su sitio 22 logos de clientes, entre ellos 7 de los 17. Corrige el ítem 12, que decía que no había datos sobre su peso: el usuario lo había advertido.
+   - **Tamaño** [Supuesto]. US$ 0,9 a 2,9 millones al año, en vez de US$ 2,1 a 7,1 millones. Corrige el ítem 15.
+   - **Se están juntando.** Desde 2024, al menos cinco clínicas pasaron a un grupo.
+   - **A quién entrevistar primero:** Andes Salud, Interclínica, Clínicas del Cobre (Fusat), Isamédica y Clínica Alemana de Osorno.
+
 ## 5. Mapa de archivos
 
 ```
@@ -234,7 +242,7 @@ ideas-medicas-test/
 | Archivo | Qué contiene |
 | --- | --- |
 | [00 - Hoja de datos.md](<00 - Hoja de datos.md>) | Cada cifra que se repite en varios archivos, con fecha, fuente, el matiz que no se puede perder y dónde aparece |
-| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 3.3: contexto del sector, las cinco alternativas con actores y FODA, áreas operativas, requisitos de entrada, comparación con una sola vara, prueba de seis semanas y lista de cambios. Es la versión de referencia. El nombre conserva "Tres alternativas" para no romper enlaces |
+| [01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md](<01 - Informe - Tres alternativas para emprender en salud - 2026-12-21.md>) | Informe, versión 3.4: contexto del sector, las cinco alternativas con actores y FODA, áreas operativas, requisitos de entrada, comparación con una sola vara, prueba de seis semanas y lista de cambios. Es la versión de referencia. El nombre conserva "Tres alternativas" para no romper enlaces |
 | [Figura del recorrido de una prestación](<01 - Informe - figuras/recorrido-de-una-prestacion.png>) | Imagen que usa el informe: los ocho pasos de una prestación y dónde entra cada alternativa. Su fuente es el .html de la misma carpeta |
 | [Figura del recorrido de una licencia médica](<01 - Informe - figuras/recorrido-de-una-licencia.png>) | Los ocho pasos de una licencia, dónde entran las alternativas 4 y 5 y quién ya vende algo parecido. Su fuente es el .html de la misma carpeta |
 | Proyecto 1: [información crítica](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - informacion critica.md>), [presentación](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.html>) y [PDF](<02 - Proyectos/Proyecto 1 - Auditoria de cuentas/Proyecto 1 - Auditoria de cuentas - presentacion.pdf>) | Canales de pago, reglas de cobro de Fonasa e isapres, acceso a datos, deuda, compradores, competencia, precio, capital de trabajo, equipo y preguntas abiertas. Presentación de 16 láminas, con el recorrido de una prestación |
@@ -249,6 +257,7 @@ ideas-medicas-test/
 | [Investigacion - competencia con Finapsys - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - competencia con Finapsys - 2026-12-21.md>) | Qué vende Finapsys, si concentra el mercado, la revisión clínica como espacio propio de la alternativa 1 y los cambios a su prueba. Sus cifras son de 2025: las de mayo de 2026 están en la revisión crítica |
 | [Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - recuperacion de subsidios para empleadores publicos - 2026-12-21.md>) | Base de la alternativa 5: cómo se mueve la plata, las seis preguntas, licitaciones, cuánto falta por cobrar, tamaño y cómo probarla con datos públicos |
 | [Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - auditorias municipales de licencias medicas - 2026-12-21.md>) | Cuánto tienen pendiente diez municipios, quién lo debe, la cifra nacional, dos correcciones y qué pedir por transparencia |
+| [Investigacion - clinicas independientes - 2026-12-21.md](<03 - Verificaciones e investigaciones/Investigacion - clinicas independientes - 2026-12-21.md>) | Las 71 clínicas acreditadas por dueño, los 17 compradores posibles de la alternativa 1, cuáles muestra Finapsys como clientes y a quién entrevistar primero |
 | [Revision critica del proyecto - 2026-12-21.md](<03 - Verificaciones e investigaciones/Revision critica del proyecto - 2026-12-21.md>) | Sesgos, errores, puntos ciegos, las cuatro opciones comparadas con la misma vara, una prueba corregida y la lista de correcciones, ya aplicadas |
 | [04 - Fuentes primarias/README.md](<04 - Fuentes primarias/README.md>) | Índice de las copias de fuentes primarias (50 textos y 1 imagen) y de las que no se pudieron guardar |
 | [05 - Veredicto.md](<05 - Veredicto.md>) | Opinión sobre cada alternativa, por qué el foco es la 1, qué hay que comprobar, cuándo abandonarla y una tabla para anotar resultados |
@@ -269,7 +278,7 @@ Desde el 21-dic-2026 solo se prueba la alternativa 1. Las siete preguntas, con s
 | Paso | De quién es | Estado |
 | --- | --- | --- |
 | Escribir media página con la plata, los meses y el tamaño mínimo de negocio | Usuario | Pendiente |
-| Contar cuántas de las 71 clínicas acreditadas no son de los grandes grupos (pregunta 1) | Se puede hacer desde el escritorio | Pendiente |
+| Contar cuántas de las 71 clínicas acreditadas no son de los grandes grupos (pregunta 1) | Escritorio | **Hecho:** 29 clínicas, 17 compradores |
 | Preparar la guía de entrevistas y el mensaje para pedir reuniones | Se puede hacer desde el escritorio | Pendiente |
 | Conversar con 4 o 5 isapres y después con 5 clínicas medianas (preguntas 2 y 3) | Usuario | Pendiente |
 | Propuesta escrita con precio y, en paralelo, la consulta al abogado (preguntas 4 y 5) | Usuario, con borradores preparados aquí | Pendiente |

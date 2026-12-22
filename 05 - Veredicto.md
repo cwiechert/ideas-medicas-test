@@ -75,4 +75,4 @@ Aquí se anota, con fecha, lo que responda cada pregunta. Lo de arriba no se ree
 
 | Fecha | Pregunta | Resultado |
 | --- | --- | --- |
-| | | Todavía ninguno |
+| 21-dic-2026 | 1. ¿Quedan suficientes clínicas? | **Pasa el umbral, pero debilita la idea.** Quedan 29 clínicas fuera de los grupos grandes, y el mínimo era 20. Son solo 17 compradores, y Finapsys ya muestra como clientes a 7. El techo en Chile baja a US$ 0,9 a 2,9 millones al año; con un 10 % serían US$ 0,09 a 0,29 millones [Supuesto], menos de la mitad de lo que dice este archivo más arriba. El umbral estaba mal planteado, porque contaba clínicas y no compradores. Detalle: [conteo de clínicas](<03 - Verificaciones e investigaciones/Investigacion - clinicas independientes - 2026-12-21.md>) |
